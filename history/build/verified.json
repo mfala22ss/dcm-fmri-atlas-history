@@ -1,0 +1,6013 @@
+[
+ {
+  "key": "roy1890",
+  "doi": "10.1113/jphysiol.1890.sp000321",
+  "status": "OK",
+  "exp_author": "Roy",
+  "exp_year": "1890",
+  "cr_author": "Roy",
+  "authors": "Roy, C. S.; Sherrington, C. S.",
+  "years": [
+   1890
+  ],
+  "title": "On the Regulation of the Blood‐supply of the Brain",
+  "journal": "The Journal of Physiology",
+  "volume": "11",
+  "issue": "1-2",
+  "page": "85-158",
+  "online": [
+   1890,
+   1
+  ],
+  "print": [
+   1890,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "pauling1936",
+  "doi": "10.1073/pnas.22.4.210",
+  "status": "OK",
+  "exp_author": "Pauling",
+  "exp_year": "1936",
+  "cr_author": "Pauling",
+  "authors": "Pauling, Linus; Coryell, Charles D.",
+  "years": [
+   1936
+  ],
+  "title": "The Magnetic Properties and Structure of Hemoglobin, Oxyhemoglobin and Carbonmonoxyhemoglobin",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "22",
+  "issue": "4",
+  "page": "210-216",
+  "online": [
+   1936,
+   4
+  ],
+  "print": [
+   1936,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "bloch1946",
+  "doi": "10.1103/PhysRev.70.460",
+  "status": "OK",
+  "exp_author": "Bloch",
+  "exp_year": "1946",
+  "cr_author": "Bloch",
+  "authors": "Bloch, F.",
+  "years": [
+   1946
+  ],
+  "title": "Nuclear Induction",
+  "journal": "Physical Review",
+  "volume": "70",
+  "issue": "7-8",
+  "page": "460-474",
+  "online": [
+   1946,
+   10,
+   1
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "purcell1946",
+  "doi": "10.1103/PhysRev.69.37",
+  "status": "OK",
+  "exp_author": "Purcell",
+  "exp_year": "1946",
+  "cr_author": "Purcell",
+  "authors": "Purcell, E. M.; Torrey, H. C.; Pound, R. V.",
+  "years": [
+   1946
+  ],
+  "title": "Resonance Absorption by Nuclear Magnetic Moments in a Solid",
+  "journal": "Physical Review",
+  "volume": "69",
+  "issue": "1-2",
+  "page": "37-38",
+  "online": [
+   1946,
+   1,
+   1
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "damadian1971",
+  "doi": "10.1126/science.171.3976.1151",
+  "status": "OK",
+  "exp_author": "Damadian",
+  "exp_year": "1971",
+  "cr_author": "Damadian",
+  "authors": "Damadian, Raymond",
+  "years": [
+   1971
+  ],
+  "title": "Tumor Detection by Nuclear Magnetic Resonance",
+  "journal": "Science",
+  "volume": "171",
+  "issue": "3976",
+  "page": "1151-1153",
+  "online": [
+   null
+  ],
+  "print": [
+   1971,
+   3,
+   19
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "lauterbur1973",
+  "doi": "10.1038/242190a0",
+  "status": "OK",
+  "exp_author": "Lauterbur",
+  "exp_year": "1973",
+  "cr_author": "LAUTERBUR",
+  "authors": "LAUTERBUR, P. C.",
+  "years": [
+   1973
+  ],
+  "title": "Image Formation by Induced Local Interactions: Examples Employing Nuclear Magnetic Resonance",
+  "journal": "Nature",
+  "volume": "242",
+  "issue": "5394",
+  "page": "190-191",
+  "online": [
+   null
+  ],
+  "print": [
+   1973,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "mansfield1973",
+  "doi": "10.1088/0022-3719/6/22/007",
+  "status": "OK",
+  "exp_author": "Mansfield",
+  "exp_year": "1973",
+  "cr_author": "Mansfield",
+  "authors": "Mansfield, P; Grannell, P K",
+  "years": [
+   1973,
+   2001
+  ],
+  "title": "NMR 'diffraction' in solids?",
+  "journal": "Journal of Physics C: Solid State Physics",
+  "volume": "6",
+  "issue": "22",
+  "page": "L422-L426",
+  "online": [
+   2001,
+   3,
+   14
+  ],
+  "print": [
+   1973,
+   11,
+   13
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kumar1975",
+  "doi": "10.1016/0022-2364(75)90224-3",
+  "status": "OK",
+  "exp_author": "Kumar",
+  "exp_year": "1975",
+  "cr_author": "Kumar",
+  "authors": "Kumar, Anil; Welti, Dieter; Ernst, Richard R",
+  "years": [
+   1975
+  ],
+  "title": "NMR Fourier zeugmatography",
+  "journal": "Journal of Magnetic Resonance (1969)",
+  "volume": "18",
+  "issue": "1",
+  "page": "69-83",
+  "online": [
+   null
+  ],
+  "print": [
+   1975,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "mansfield1977",
+  "doi": "10.1088/0022-3719/10/3/004",
+  "status": "OK",
+  "exp_author": "Mansfield",
+  "exp_year": "1977",
+  "cr_author": "Mansfield",
+  "authors": "Mansfield, P",
+  "years": [
+   1977,
+   2001
+  ],
+  "title": "Multi-planar image formation using NMR spin echoes",
+  "journal": "Journal of Physics C: Solid State Physics",
+  "volume": "10",
+  "issue": "3",
+  "page": "L55-L58",
+  "online": [
+   2001,
+   2,
+   5
+  ],
+  "print": [
+   1977,
+   2,
+   14
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "thulborn1982",
+  "doi": "10.1016/0304-4165(82)90333-6",
+  "status": "OK",
+  "exp_author": "Thulborn",
+  "exp_year": "1982",
+  "cr_author": "Thulborn",
+  "authors": "Thulborn, Keith R.; Waterton, John C.; Matthews, Paul M.; Radda, George K.",
+  "years": [
+   1982
+  ],
+  "title": "Oxygenation dependence of the transverse relaxation time of water protons in whole blood at high field",
+  "journal": "Biochimica et Biophysica Acta (BBA) - General Subjects",
+  "volume": "714",
+  "issue": "2",
+  "page": "265-270",
+  "online": [
+   null
+  ],
+  "print": [
+   1982,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fox1986",
+  "doi": "10.1073/pnas.83.4.1140",
+  "status": "OK",
+  "exp_author": "Fox",
+  "exp_year": "1986",
+  "cr_author": "Fox",
+  "authors": "Fox, P T; Raichle, M E",
+  "years": [
+   1986
+  ],
+  "title": "Focal physiological uncoupling of cerebral blood flow and oxidative metabolism during somatosensory stimulation in human subjects.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "83",
+  "issue": "4",
+  "page": "1140-1144",
+  "online": [
+   1986,
+   2
+  ],
+  "print": [
+   1986,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fox1988",
+  "doi": "10.1126/science.3260686",
+  "status": "OK",
+  "exp_author": "Fox",
+  "exp_year": "1988",
+  "cr_author": "Fox",
+  "authors": "Fox, Peter T.; Raichle, Marcus E.; Mintun, Mark A.; Dence, Carmen",
+  "years": [
+   1988
+  ],
+  "title": "Nonoxidative Glucose Consumption During Focal Physiologic Neural Activity",
+  "journal": "Science",
+  "volume": "241",
+  "issue": "4864",
+  "page": "462-464",
+  "online": [
+   null
+  ],
+  "print": [
+   1988,
+   7,
+   22
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ogawa1990a",
+  "doi": "10.1073/pnas.87.24.9868",
+  "status": "OK",
+  "exp_author": "Ogawa",
+  "exp_year": "1990",
+  "cr_author": "Ogawa",
+  "authors": "Ogawa, S; Lee, T M; Kay, A R; Tank, D W",
+  "years": [
+   1990
+  ],
+  "title": "Brain magnetic resonance imaging with contrast dependent on blood oxygenation.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "87",
+  "issue": "24",
+  "page": "9868-9872",
+  "online": [
+   1990,
+   12
+  ],
+  "print": [
+   1990,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ogawa1990b",
+  "doi": "10.1002/mrm.1910140108",
+  "status": "OK",
+  "exp_author": "Ogawa",
+  "exp_year": "1990",
+  "cr_author": "Ogawa",
+  "authors": "Ogawa, Seiji; Lee, Tso‐Ming; Nayak, Asha S.; Glynn, Paul",
+  "years": [
+   1990,
+   2005
+  ],
+  "title": "Oxygenation‐sensitive contrast in magnetic resonance image of rodent brain at high magnetic fields",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "14",
+  "issue": "1",
+  "page": "68-78",
+  "online": [
+   2005,
+   11,
+   18
+  ],
+  "print": [
+   1990,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ogawa1990c",
+  "doi": "10.1002/mrm.1910160103",
+  "status": "OK",
+  "exp_author": "Ogawa",
+  "exp_year": "1990",
+  "cr_author": "Ogawa",
+  "authors": "Ogawa, Seiji; Lee, Tso‐Ming",
+  "years": [
+   1990,
+   2005
+  ],
+  "title": "Magnetic resonance imaging of blood vessels at high fields:\n                    <i>In vivo</i>\n                    and\n                    <i>in vitro</i>\n                    measurements and image simulation",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "16",
+  "issue": "1",
+  "page": "9-18",
+  "online": [
+   2005,
+   11,
+   18
+  ],
+  "print": [
+   1990,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "belliveau1991",
+  "doi": "10.1126/science.1948051",
+  "status": "OK",
+  "exp_author": "Belliveau",
+  "exp_year": "1991",
+  "cr_author": "Belliveau",
+  "authors": "Belliveau, J. W.; Kennedy, D. N.; McKinstry, R. C.; Buchbinder, B. R.; Weisskoff, R. M.; Cohen, M. S.; Vevea, J. M.; Brady, T. J.; Rosen, B. R.",
+  "years": [
+   1991
+  ],
+  "title": "Functional Mapping of the Human Visual Cortex by Magnetic Resonance Imaging",
+  "journal": "Science",
+  "volume": "254",
+  "issue": "5032",
+  "page": "716-719",
+  "online": [
+   null
+  ],
+  "print": [
+   1991,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "stehling1991",
+  "doi": "10.1126/science.1925560",
+  "status": "OK",
+  "exp_author": "Stehling",
+  "exp_year": "1991",
+  "cr_author": "Stehling",
+  "authors": "Stehling, Michael K.; Turner, Robert; Mansfield, Peter",
+  "years": [
+   1991
+  ],
+  "title": "Echo-Planar Imaging: Magnetic Resonance Imaging in a Fraction of a Second",
+  "journal": "Science",
+  "volume": "254",
+  "issue": "5028",
+  "page": "43-50",
+  "online": [
+   null
+  ],
+  "print": [
+   1991,
+   10,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "turner1991",
+  "doi": "10.1002/mrm.1910220117",
+  "status": "OK",
+  "exp_author": "Turner",
+  "exp_year": "1991",
+  "cr_author": "Turner",
+  "authors": "Turner, Robert; Bihan, Denis Le; Moonen, Chrit T. W.; Despres, Daryl; Frank, Joseph",
+  "years": [
+   1991,
+   2005
+  ],
+  "title": "Echo‐planar time course MRI of cat brain oxygenation changes",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "22",
+  "issue": "1",
+  "page": "159-166",
+  "online": [
+   2005,
+   11,
+   18
+  ],
+  "print": [
+   1991,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1991",
+  "doi": "10.1038/jcbfm.1991.122",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1991",
+  "cr_author": "Friston",
+  "authors": "Friston, K. J.; Frith, C. D.; Liddle, P. F.; Frackowiak, R. S. J.",
+  "years": [
+   1991
+  ],
+  "title": "Comparing Functional (PET) Images: The Assessment of Significant Change",
+  "journal": "Journal of Cerebral Blood Flow &amp; Metabolism",
+  "volume": "11",
+  "issue": "4",
+  "page": "690-699",
+  "online": [
+   1991,
+   7,
+   1
+  ],
+  "print": [
+   1991,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kwong1992",
+  "doi": "10.1073/pnas.89.12.5675",
+  "status": "OK",
+  "exp_author": "Kwong",
+  "exp_year": "1992",
+  "cr_author": "Kwong",
+  "authors": "Kwong, K K; Belliveau, J W; Chesler, D A; Goldberg, I E; Weisskoff, R M; Poncelet, B P; Kennedy, D N; Hoppel, B E; Cohen, M S; Turner, R",
+  "years": [
+   1992
+  ],
+  "title": "Dynamic magnetic resonance imaging of human brain activity during primary sensory stimulation.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "89",
+  "issue": "12",
+  "page": "5675-5679",
+  "online": [
+   1992,
+   6,
+   15
+  ],
+  "print": [
+   1992,
+   6,
+   15
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ogawa1992",
+  "doi": "10.1073/pnas.89.13.5951",
+  "status": "OK",
+  "exp_author": "Ogawa",
+  "exp_year": "1992",
+  "cr_author": "Ogawa",
+  "authors": "Ogawa, S; Tank, D W; Menon, R; Ellermann, J M; Kim, S G; Merkle, H; Ugurbil, K",
+  "years": [
+   1992
+  ],
+  "title": "Intrinsic signal changes accompanying sensory stimulation: functional brain mapping with magnetic resonance imaging.",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "89",
+  "issue": "13",
+  "page": "5951-5955",
+  "online": [
+   1992,
+   7
+  ],
+  "print": [
+   1992,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "bandettini1992",
+  "doi": "10.1002/mrm.1910250220",
+  "status": "OK",
+  "exp_author": "Bandettini",
+  "exp_year": "1992",
+  "cr_author": "Bandettini",
+  "authors": "Bandettini, Peter A.; Wong, Eric C.; Hinks, R. Scott; Tikofsky, Ronald S.; Hyde, James S.",
+  "years": [
+   1992,
+   2005
+  ],
+  "title": "Time course EPI of human brain function during task activation",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "25",
+  "issue": "2",
+  "page": "390-397",
+  "online": [
+   2005,
+   12,
+   12
+  ],
+  "print": [
+   1992,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "evans1993",
+  "doi": "10.1109/NSSMIC.1993.373602",
+  "status": "MISMATCH",
+  "exp_author": "Evans",
+  "exp_year": "1993",
+  "cr_author": "Evans",
+  "authors": "Evans, A.C.; Collins, D.L.; Mills, S.R.; Brown, E.D.; Kelly, R.L.; Peters, T.M.",
+  "years": [],
+  "title": "3D statistical neuroanatomical models from 305 MRI volumes",
+  "journal": "1993 IEEE Conference Record Nuclear Science Symposium and Medical Imaging Conference",
+  "volume": "",
+  "issue": "",
+  "page": "1813-1817",
+  "online": [
+   null
+  ],
+  "print": [
+   null
+  ],
+  "type": "proceedings-article"
+ },
+ {
+  "key": "friston1994fc",
+  "doi": "10.1002/hbm.460020107",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1994",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.",
+  "years": [
+   1994,
+   2004
+  ],
+  "title": "Functional and effective connectivity in neuroimaging: A synthesis",
+  "journal": "Human Brain Mapping",
+  "volume": "2",
+  "issue": "1-2",
+  "page": "56-78",
+  "online": [
+   2004,
+   10,
+   13
+  ],
+  "print": [
+   1994,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1994spm",
+  "doi": "10.1002/hbm.460020402",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1994",
+  "cr_author": "Friston",
+  "authors": "Friston, K. J.; Holmes, A. P.; Worsley, K. J.; Poline, J.‐P.; Frith, C. D.; Frackowiak, R. S. J.",
+  "years": [
+   1994,
+   2004
+  ],
+  "title": "Statistical parametric maps in functional imaging: A general linear approach",
+  "journal": "Human Brain Mapping",
+  "volume": "2",
+  "issue": "4",
+  "page": "189-210",
+  "online": [
+   2004,
+   10,
+   13
+  ],
+  "print": [
+   1994,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "mcintosh1994",
+  "doi": "10.1002/hbm.460020104",
+  "status": "MISMATCH",
+  "exp_author": "McIntosh",
+  "exp_year": "1994",
+  "cr_author": "McLntosh",
+  "authors": "McLntosh, A. R.; Gonzalez‐Lima, F.",
+  "years": [
+   1994,
+   2004
+  ],
+  "title": "Structural equation modeling and its application to network analysis in functional brain imaging",
+  "journal": "Human Brain Mapping",
+  "volume": "2",
+  "issue": "1-2",
+  "page": "2-22",
+  "online": [
+   2004,
+   10,
+   13
+  ],
+  "print": [
+   1994,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "collins1994",
+  "doi": "10.1097/00004728-199403000-00005",
+  "status": "OK",
+  "exp_author": "Collins",
+  "exp_year": "1994",
+  "cr_author": "Collins",
+  "authors": "Collins, D. Louis; Neelin, Peter; Peters, Terrence M.; Evans, Alan C.",
+  "years": [
+   1994
+  ],
+  "title": "Automatic 3D Intersubject Registration of MR Volumetric Data in Standardized Talairach Space",
+  "journal": "Journal of Computer Assisted Tomography",
+  "volume": "18",
+  "issue": "2",
+  "page": "192-205",
+  "online": [
+   null
+  ],
+  "print": [
+   1994,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "biswal1995",
+  "doi": "10.1002/mrm.1910340409",
+  "status": "OK",
+  "exp_author": "Biswal",
+  "exp_year": "1995",
+  "cr_author": "Biswal",
+  "authors": "Biswal, Bharat; Zerrin Yetkin, F.; Haughton, Victor M.; Hyde, James S.",
+  "years": [
+   1995,
+   2005
+  ],
+  "title": "Functional connectivity in the motor cortex of resting human brain using echo‐planar mri",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "34",
+  "issue": "4",
+  "page": "537-541",
+  "online": [
+   2005,
+   11,
+   21
+  ],
+  "print": [
+   1995,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1995ts",
+  "doi": "10.1006/nimg.1995.1007",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1995",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.; Holmes, A.P.; Poline, J-B.; Grasby, P.J.; Williams, S.C.R.; Frackowiak, R.S.J.; Turner, R.",
+  "years": [
+   1995
+  ],
+  "title": "Analysis of fMRI Time-Series Revisited",
+  "journal": "NeuroImage",
+  "volume": "2",
+  "issue": "1",
+  "page": "45-53",
+  "online": [
+   null
+  ],
+  "print": [
+   1995,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "worsley1995",
+  "doi": "10.1006/nimg.1995.1023",
+  "status": "OK",
+  "exp_author": "Worsley",
+  "exp_year": "1995",
+  "cr_author": "Worsley",
+  "authors": "Worsley, K.J.; Friston, K.J.",
+  "years": [
+   1995
+  ],
+  "title": "Analysis of fMRI Time-Series Revisited—Again",
+  "journal": "NeuroImage",
+  "volume": "2",
+  "issue": "3",
+  "page": "173-181",
+  "online": [
+   null
+  ],
+  "print": [
+   1995,
+   9
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1995reg",
+  "doi": "10.1002/hbm.460030303",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1995",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl. J.; Ashburner, J.; Frith, C. D.; Poline, J.‐B.; Heather, J. D.; Frackowiak, R. S. J.",
+  "years": [
+   1995,
+   2004
+  ],
+  "title": "Spatial registration and normalization of images",
+  "journal": "Human Brain Mapping",
+  "volume": "3",
+  "issue": "3",
+  "page": "165-189",
+  "online": [
+   2004,
+   10,
+   13
+  ],
+  "print": [
+   1995,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "mazziotta1995",
+  "doi": "10.1006/nimg.1995.1012",
+  "status": "OK",
+  "exp_author": "Mazziotta",
+  "exp_year": "1995",
+  "cr_author": "Mazziotta",
+  "authors": "Mazziotta, John C.; Toga, Arthur W.; Evans, Alan; Fox, Peter; Lancaster, Jack",
+  "years": [
+   1995
+  ],
+  "title": "A Probabilistic Atlas of the Human Brain: Theory and Rationale for Its Development",
+  "journal": "NeuroImage",
+  "volume": "2",
+  "issue": "2",
+  "page": "89-101",
+  "online": [
+   null
+  ],
+  "print": [
+   1995,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "jezzard1995",
+  "doi": "10.1002/mrm.1910340111",
+  "status": "OK",
+  "exp_author": "Jezzard",
+  "exp_year": "1995",
+  "cr_author": "Jezzard",
+  "authors": "Jezzard, Peter; Balaban, Robert S.",
+  "years": [
+   1995,
+   2005
+  ],
+  "title": "Correction for geometric distortion in echo planar images from B<i>0</i> field variations",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "34",
+  "issue": "1",
+  "page": "65-73",
+  "online": [
+   2005,
+   11,
+   18
+  ],
+  "print": [
+   1995,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "cox1996",
+  "doi": "10.1006/cbmr.1996.0014",
+  "status": "OK",
+  "exp_author": "Cox",
+  "exp_year": "1996",
+  "cr_author": "Cox",
+  "authors": "Cox, Robert W.",
+  "years": [
+   1996
+  ],
+  "title": "AFNI: Software for Analysis and Visualization of Functional Magnetic Resonance Neuroimages",
+  "journal": "Computers and Biomedical Research",
+  "volume": "29",
+  "issue": "3",
+  "page": "162-173",
+  "online": [
+   null
+  ],
+  "print": [
+   1996,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1996mov",
+  "doi": "10.1002/mrm.1910350312",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1996",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.; Williams, Steven; Howard, Robert; Frackowiak, Richard S. J.; Turner, Robert",
+  "years": [
+   1996,
+   2011
+  ],
+  "title": "Movement‐Related effects in fMRI time‐series",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "35",
+  "issue": "3",
+  "page": "346-355",
+  "online": [
+   2011,
+   2,
+   3
+  ],
+  "print": [
+   1996,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "boynton1996",
+  "doi": "10.1523/JNEUROSCI.16-13-04207.1996",
+  "status": "OK",
+  "exp_author": "Boynton",
+  "exp_year": "1996",
+  "cr_author": "Boynton",
+  "authors": "Boynton, Geoffrey M.; Engel, Stephen A.; Glover, Gary H.; Heeger, David J.",
+  "years": [
+   1996
+  ],
+  "title": "Linear Systems Analysis of Functional Magnetic Resonance Imaging in Human V1",
+  "journal": "The Journal of Neuroscience",
+  "volume": "16",
+  "issue": "13",
+  "page": "4207-4221",
+  "online": [
+   1996,
+   7,
+   1
+  ],
+  "print": [
+   1996,
+   7,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "buckner1996",
+  "doi": "10.1073/pnas.93.25.14878",
+  "status": "OK",
+  "exp_author": "Buckner",
+  "exp_year": "1996",
+  "cr_author": "Buckner",
+  "authors": "Buckner, Randy L.; Bandettini, Peter A.; O’Craven, Kathleen M.; Savoy, Robert L.; Petersen, Steven E.; Raichle, Marcus E.; Rosen, Bruce R.",
+  "years": [
+   1996
+  ],
+  "title": "Detection of cortical activation during averaged single trials of a cognitive task using functional magnetic resonance imaging",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "93",
+  "issue": "25",
+  "page": "14878-14883",
+  "online": [
+   1996,
+   12,
+   10
+  ],
+  "print": [
+   1996,
+   12,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "josephs1997",
+  "doi": "10.1002/(SICI)1097-0193(1997)5:4<243::AID-HBM7>3.0.CO;2-3",
+  "status": "OK",
+  "exp_author": "Josephs",
+  "exp_year": "1997",
+  "cr_author": "Josephs",
+  "authors": "Josephs, Oliver; Turner, Robert; Friston, Karl",
+  "years": [
+   1997,
+   1998
+  ],
+  "title": "Event-related f MRI",
+  "journal": "Human Brain Mapping",
+  "volume": "5",
+  "issue": "4",
+  "page": "243-248",
+  "online": [
+   1998,
+   12,
+   7
+  ],
+  "print": [
+   1997
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1997ppi",
+  "doi": "10.1006/nimg.1997.0291",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1997",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J; Buechel, C; Fink, G.R; Morris, J; Rolls, E; Dolan, R.J",
+  "years": [
+   1997
+  ],
+  "title": "Psychophysiological and Modulatory Interactions in Neuroimaging",
+  "journal": "NeuroImage",
+  "volume": "6",
+  "issue": "3",
+  "page": "218-229",
+  "online": [
+   null
+  ],
+  "print": [
+   1997,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "buchel1997",
+  "doi": "10.1093/cercor/7.8.768",
+  "status": "OK",
+  "exp_author": "Büchel",
+  "exp_year": "1997",
+  "cr_author": "Buchel",
+  "authors": "Buchel, C",
+  "years": [
+   1997
+  ],
+  "title": "Modulation of connectivity in visual pathways by attention: cortical interactions evaluated with structural equation modelling and fMRI",
+  "journal": "Cerebral Cortex",
+  "volume": "7",
+  "issue": "8",
+  "page": "768-778",
+  "online": [
+   null
+  ],
+  "print": [
+   1997,
+   12,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "shulman1997",
+  "doi": "10.1162/jocn.1997.9.5.648",
+  "status": "OK",
+  "exp_author": "Shulman",
+  "exp_year": "1997",
+  "cr_author": "Shulman",
+  "authors": "Shulman, Gordon L.; Fiez, Julie A.; Corbetta, Maurizio; Buckner, Randy L.; Miezin, Francis M.; Raichle, Marcus E.; Petersen, Steven E.",
+  "years": [
+   1997
+  ],
+  "title": "Common Blood Flow Changes across Visual Tasks: II. Decreases in Cerebral Cortex",
+  "journal": "Journal of Cognitive Neuroscience",
+  "volume": "9",
+  "issue": "5",
+  "page": "648-663",
+  "online": [
+   1997,
+   10,
+   1
+  ],
+  "print": [
+   1997,
+   10,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "buxton1998",
+  "doi": "10.1002/mrm.1910390602",
+  "status": "OK",
+  "exp_author": "Buxton",
+  "exp_year": "1998",
+  "cr_author": "Buxton",
+  "authors": "Buxton, Richard B.; Wong, Eric C.; Frank, Lawrence R.",
+  "years": [
+   1998,
+   2005
+  ],
+  "title": "Dynamics of blood flow and oxygenation changes during brain activation: The balloon model",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "39",
+  "issue": "6",
+  "page": "855-864",
+  "online": [
+   2005,
+   12,
+   12
+  ],
+  "print": [
+   1998,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1998erf",
+  "doi": "10.1006/nimg.1997.0306",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1998",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.; Fletcher, P.; Josephs, O.; Holmes, A.; Rugg, M.D.; Turner, R.",
+  "years": [
+   1998
+  ],
+  "title": "Event-Related fMRI: Characterizing Differential Responses",
+  "journal": "NeuroImage",
+  "volume": "7",
+  "issue": "1",
+  "page": "30-40",
+  "online": [
+   null
+  ],
+  "print": [
+   1998,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston1998dis",
+  "doi": "10.1016/S0920-9964(97)00140-0",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "1998",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.",
+  "years": [
+   1998
+  ],
+  "title": "The disconnection hypothesis",
+  "journal": "Schizophrenia Research",
+  "volume": "30",
+  "issue": "2",
+  "page": "115-125",
+  "online": [
+   null
+  ],
+  "print": [
+   1998,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "mckeown1998",
+  "doi": "10.1002/(SICI)1097-0193(1998)6:3<160::AID-HBM5>3.0.CO;2-1",
+  "status": "OK",
+  "exp_author": "McKeown",
+  "exp_year": "1998",
+  "cr_author": "Mckeown",
+  "authors": "Mckeown, Martin J.; Makeig, Scott; Brown, Greg G.; Jung, Tzyy-Ping; Kindermann, Sandra S.; Bell, Anthony J.; Sejnowski, Terrence J.",
+  "years": [
+   1998
+  ],
+  "title": "Analysis of fMRI data by blind separation into independent spatial components",
+  "journal": "Human Brain Mapping",
+  "volume": "6",
+  "issue": "3",
+  "page": "160-188",
+  "online": [
+   1998,
+   12,
+   7
+  ],
+  "print": [
+   1998
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "holmes1998",
+  "doi": "10.1097/00004728-199803000-00032",
+  "status": "OK",
+  "exp_author": "Holmes",
+  "exp_year": "1998",
+  "cr_author": "Holmes",
+  "authors": "Holmes, Colin J.; Hoge, Rick; Collins, Louis; Woods, Roger; Toga, Arthur W.; Evans, Alan C.",
+  "years": [
+   1998
+  ],
+  "title": "Enhancement of MR Images Using Registration for Signal Averaging",
+  "journal": "Journal of Computer Assisted Tomography",
+  "volume": "22",
+  "issue": "2",
+  "page": "324-333",
+  "online": [
+   null
+  ],
+  "print": [
+   1998,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "dale1999",
+  "doi": "10.1006/nimg.1998.0395",
+  "status": "OK",
+  "exp_author": "Dale",
+  "exp_year": "1999",
+  "cr_author": "Dale",
+  "authors": "Dale, Anders M.; Fischl, Bruce; Sereno, Martin I.",
+  "years": [
+   1999
+  ],
+  "title": "Cortical Surface-Based Analysis",
+  "journal": "NeuroImage",
+  "volume": "9",
+  "issue": "2",
+  "page": "179-194",
+  "online": [
+   null
+  ],
+  "print": [
+   1999,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "glover1999",
+  "doi": "10.1006/nimg.1998.0419",
+  "status": "OK",
+  "exp_author": "Glover",
+  "exp_year": "1999",
+  "cr_author": "Glover",
+  "authors": "Glover, Gary H.",
+  "years": [
+   1999
+  ],
+  "title": "Deconvolution of Impulse Response in Event-Related BOLD fMRI1",
+  "journal": "NeuroImage",
+  "volume": "9",
+  "issue": "4",
+  "page": "416-429",
+  "online": [
+   null
+  ],
+  "print": [
+   1999,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "pruessmann1999",
+  "doi": "10.1002/(SICI)1522-2594(199911)42:5<952::AID-MRM16>3.0.CO;2-S",
+  "status": "OK",
+  "exp_author": "Pruessmann",
+  "exp_year": "1999",
+  "cr_author": "Pruessmann",
+  "authors": "Pruessmann, Klaas P.; Weiger, Markus; Scheidegger, Markus B.; Boesiger, Peter",
+  "years": [
+   1999
+  ],
+  "title": "SENSE: Sensitivity encoding for fast MRI",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "42",
+  "issue": "5",
+  "page": "952-962",
+  "online": [
+   null
+  ],
+  "print": [
+   1999,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2000balloon",
+  "doi": "10.1006/nimg.2000.0630",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2000",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.; Mechelli, A.; Turner, R.; Price, C.J.",
+  "years": [
+   2000
+  ],
+  "title": "Nonlinear Responses in fMRI: The Balloon Model, Volterra Kernels, and Other Hemodynamics",
+  "journal": "NeuroImage",
+  "volume": "12",
+  "issue": "4",
+  "page": "466-477",
+  "online": [
+   null
+  ],
+  "print": [
+   2000,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2000pnas",
+  "doi": "10.1073/pnas.97.13.7591",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2000",
+  "cr_author": "Friston",
+  "authors": "Friston, K. J.; Büchel, C.",
+  "years": [
+   2000
+  ],
+  "title": "Attentional modulation of effective connectivity from V2 to V5/MT in humans",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "97",
+  "issue": "13",
+  "page": "7591-7596",
+  "online": [
+   2000,
+   6,
+   20
+  ],
+  "print": [
+   2000,
+   6,
+   20
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "glover2000",
+  "doi": "10.1002/1522-2594(200007)44:1<162::AID-MRM23>3.0.CO;2-E",
+  "status": "OK",
+  "exp_author": "Glover",
+  "exp_year": "2000",
+  "cr_author": "Glover",
+  "authors": "Glover, Gary H.; Li, Tie-Qiang; Ress, David",
+  "years": [
+   2000
+  ],
+  "title": "Image-based method for retrospective correction of physiological motion effects in fMRI: RETROICOR",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "44",
+  "issue": "1",
+  "page": "162-167",
+  "online": [
+   2000
+  ],
+  "print": [
+   2000,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "lancaster2000",
+  "doi": "10.1002/1097-0193(200007)10:3<120::AID-HBM30>3.0.CO;2-8",
+  "status": "OK",
+  "exp_author": "Lancaster",
+  "exp_year": "2000",
+  "cr_author": "Lancaster",
+  "authors": "Lancaster, Jack L.; Woldorff, Marty G.; Parsons, Lawrence M.; Liotti, Mario; Freitas, Catarina S.; Rainey, Lacy; Kochunov, Peter V.; Nickerson, Dan; Mikiten, Shawn A.; Fox, Peter T.",
+  "years": [
+   2000
+  ],
+  "title": "Automated Talairach Atlas labels for functional brain mapping",
+  "journal": "Human Brain Mapping",
+  "volume": "10",
+  "issue": "3",
+  "page": "120-131",
+  "online": [
+   2000
+  ],
+  "print": [
+   2000,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "logothetis2001",
+  "doi": "10.1038/35084005",
+  "status": "OK",
+  "exp_author": "Logothetis",
+  "exp_year": "2001",
+  "cr_author": "Logothetis",
+  "authors": "Logothetis, Nikos K.; Pauls, Jon; Augath, Mark; Trinath, Torsten; Oeltermann, Axel",
+  "years": [
+   2001
+  ],
+  "title": "Neurophysiological investigation of the basis of the fMRI signal",
+  "journal": "Nature",
+  "volume": "412",
+  "issue": "6843",
+  "page": "150-157",
+  "online": [
+   null
+  ],
+  "print": [
+   2001,
+   7,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "raichle2001",
+  "doi": "10.1073/pnas.98.2.676",
+  "status": "OK",
+  "exp_author": "Raichle",
+  "exp_year": "2001",
+  "cr_author": "Raichle",
+  "authors": "Raichle, Marcus E.; MacLeod, Ann Mary; Snyder, Abraham Z.; Powers, William J.; Gusnard, Debra A.; Shulman, Gordon L.",
+  "years": [
+   2001
+  ],
+  "title": "A default mode of brain function",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "98",
+  "issue": "2",
+  "page": "676-682",
+  "online": [
+   2001,
+   1,
+   16
+  ],
+  "print": [
+   2001,
+   1,
+   16
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "jenkinson2001",
+  "doi": "10.1016/S1361-8415(01)00036-6",
+  "status": "OK",
+  "exp_author": "Jenkinson",
+  "exp_year": "2001",
+  "cr_author": "Jenkinson",
+  "authors": "Jenkinson, Mark; Smith, Stephen",
+  "years": [
+   2001
+  ],
+  "title": "A global optimisation method for robust affine registration of brain images",
+  "journal": "Medical Image Analysis",
+  "volume": "5",
+  "issue": "2",
+  "page": "143-156",
+  "online": [
+   null
+  ],
+  "print": [
+   2001,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "woolrich2001",
+  "doi": "10.1006/nimg.2001.0931",
+  "status": "OK",
+  "exp_author": "Woolrich",
+  "exp_year": "2001",
+  "cr_author": "Woolrich",
+  "authors": "Woolrich, Mark W.; Ripley, Brian D.; Brady, Michael; Smith, Stephen M.",
+  "years": [
+   2001
+  ],
+  "title": "Temporal Autocorrelation in Univariate Linear Modeling of FMRI Data",
+  "journal": "NeuroImage",
+  "volume": "14",
+  "issue": "6",
+  "page": "1370-1386",
+  "online": [
+   null
+  ],
+  "print": [
+   2001,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "mazziotta2001",
+  "doi": "10.1098/rstb.2001.0915",
+  "status": "OK",
+  "exp_author": "Mazziotta",
+  "exp_year": "2001",
+  "cr_author": "Mazziotta",
+  "authors": "Mazziotta, John; Toga, Arthur; Evans, Alan; Fox, Peter; Lancaster, Jack; Zilles, Karl; Woods, Roger; Paus, Tomas; Simpson, Gregory; Pike, Bruce; Holmes, Colin; Collins, Louis; Thompson, Paul; MacDonald, David; Iacoboni, Marco; Schormann, Thorsten; Amunts, Katrin; Palomero-Gallagher, Nicola; Geyer, Stefan; Parsons, Larry; Narr, Katherine; Kabani, Noor; Goualher, Georges Le; Boomsma, Dorret; Cannon, Tyrone; Kawashima, Ryuta; Mazoyer, Bernard",
+  "years": [
+   2001
+  ],
+  "title": "A probabilistic atlas and reference system for the human brain: International Consortium for Brain Mapping (ICBM)",
+  "journal": "Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences",
+  "volume": "356",
+  "issue": "1412",
+  "page": "1293-1322",
+  "online": [
+   2001,
+   8,
+   29
+  ],
+  "print": [
+   2001,
+   8,
+   29
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "larkman2001",
+  "doi": "10.1002/1522-2586(200102)13:2<313::AID-JMRI1045>3.0.CO;2-W",
+  "status": "OK",
+  "exp_author": "Larkman",
+  "exp_year": "2001",
+  "cr_author": "Larkman",
+  "authors": "Larkman, David J.; Hajnal, Joseph V.; Herlihy, Amy H.; Coutts, Glyn A.; Young, Ian R.; Ehnholm, G�sta",
+  "years": [
+   2001
+  ],
+  "title": "Use of multicoil arrays for separation of signal from multiple slices simultaneously excited",
+  "journal": "Journal of Magnetic Resonance Imaging",
+  "volume": "13",
+  "issue": "2",
+  "page": "313-317",
+  "online": [
+   2001
+  ],
+  "print": [
+   2001,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2002bayes",
+  "doi": "10.1006/nimg.2001.1044",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2002",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.",
+  "years": [
+   2002
+  ],
+  "title": "Bayesian Estimation of Dynamical Systems: An Application to fMRI",
+  "journal": "NeuroImage",
+  "volume": "16",
+  "issue": "2",
+  "page": "513-530",
+  "online": [
+   null
+  ],
+  "print": [
+   2002,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "tzourio2002",
+  "doi": "10.1006/nimg.2001.0978",
+  "status": "OK",
+  "exp_author": "Tzourio-Mazoyer",
+  "exp_year": "2002",
+  "cr_author": "Tzourio-Mazoyer",
+  "authors": "Tzourio-Mazoyer, N.; Landeau, B.; Papathanassiou, D.; Crivello, F.; Etard, O.; Delcroix, N.; Mazoyer, B.; Joliot, M.",
+  "years": [
+   2002
+  ],
+  "title": "Automated Anatomical Labeling of Activations in SPM Using a Macroscopic Anatomical Parcellation of the MNI MRI Single-Subject Brain",
+  "journal": "NeuroImage",
+  "volume": "15",
+  "issue": "1",
+  "page": "273-289",
+  "online": [
+   null
+  ],
+  "print": [
+   2002,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "brett2002",
+  "doi": "10.1038/nrn756",
+  "status": "OK",
+  "exp_author": "Brett",
+  "exp_year": "2002",
+  "cr_author": "Brett",
+  "authors": "Brett, Matthew; Johnsrude, Ingrid S.; Owen, Adrian M.",
+  "years": [
+   2002
+  ],
+  "title": "The problem of functional localization in the human brain",
+  "journal": "Nature Reviews Neuroscience",
+  "volume": "3",
+  "issue": "3",
+  "page": "243-249",
+  "online": [
+   null
+  ],
+  "print": [
+   2002,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "worsley2002",
+  "doi": "10.1006/nimg.2001.0933",
+  "status": "OK",
+  "exp_author": "Worsley",
+  "exp_year": "2002",
+  "cr_author": "Worsley",
+  "authors": "Worsley, K.J.; Liao, C.H.; Aston, J.; Petre, V.; Duncan, G.H.; Morales, F.; Evans, A.C.",
+  "years": [
+   2002
+  ],
+  "title": "A General Statistical Analysis for fMRI Data",
+  "journal": "NeuroImage",
+  "volume": "15",
+  "issue": "1",
+  "page": "1-15",
+  "online": [
+   null
+  ],
+  "print": [
+   2002,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "griswold2002",
+  "doi": "10.1002/mrm.10171",
+  "status": "OK",
+  "exp_author": "Griswold",
+  "exp_year": "2002",
+  "cr_author": "Griswold",
+  "authors": "Griswold, Mark A.; Jakob, Peter M.; Heidemann, Robin M.; Nittka, Mathias; Jellus, Vladimir; Wang, Jianmin; Kiefer, Berthold; Haase, Axel",
+  "years": [
+   2002
+  ],
+  "title": "Generalized autocalibrating partially parallel acquisitions (GRAPPA)",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "47",
+  "issue": "6",
+  "page": "1202-1210",
+  "online": [
+   2002,
+   6,
+   7
+  ],
+  "print": [
+   2002,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "jenkinson2002",
+  "doi": "10.1006/nimg.2002.1132",
+  "status": "OK",
+  "exp_author": "Jenkinson",
+  "exp_year": "2002",
+  "cr_author": "Jenkinson",
+  "authors": "Jenkinson, Mark; Bannister, Peter; Brady, Michael; Smith, Stephen",
+  "years": [
+   2002
+  ],
+  "title": "Improved Optimization for the Robust and Accurate Linear Registration and Motion Correction of Brain Images",
+  "journal": "NeuroImage",
+  "volume": "17",
+  "issue": "2",
+  "page": "825-841",
+  "online": [
+   null
+  ],
+  "print": [
+   2002,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "foxlancaster2002",
+  "doi": "10.1038/nrn789",
+  "status": "OK",
+  "exp_author": "Fox",
+  "exp_year": "2002",
+  "cr_author": "Fox",
+  "authors": "Fox, Peter T.; Lancaster, Jack L.",
+  "years": [
+   2002
+  ],
+  "title": "Mapping context and content: the BrainMap model",
+  "journal": "Nature Reviews Neuroscience",
+  "volume": "3",
+  "issue": "4",
+  "page": "319-321",
+  "online": [
+   null
+  ],
+  "print": [
+   2002,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2003dcm",
+  "doi": "10.1016/S1053-8119(03)00202-7",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2003",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.; Harrison, L.; Penny, W.",
+  "years": [
+   2003
+  ],
+  "title": "Dynamic causal modelling",
+  "journal": "NeuroImage",
+  "volume": "19",
+  "issue": "4",
+  "page": "1273-1302",
+  "online": [
+   null
+  ],
+  "print": [
+   2003,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "david2003",
+  "doi": "10.1016/j.neuroimage.2003.07.015",
+  "status": "OK",
+  "exp_author": "David",
+  "exp_year": "2003",
+  "cr_author": "David",
+  "authors": "David, Olivier; Friston, Karl J.",
+  "years": [
+   2003
+  ],
+  "title": "A neural mass model for MEG/EEG:",
+  "journal": "NeuroImage",
+  "volume": "20",
+  "issue": "3",
+  "page": "1743-1755",
+  "online": [
+   null
+  ],
+  "print": [
+   2003,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "greicius2003",
+  "doi": "10.1073/pnas.0135058100",
+  "status": "OK",
+  "exp_author": "Greicius",
+  "exp_year": "2003",
+  "cr_author": "Greicius",
+  "authors": "Greicius, Michael D.; Krasnow, Ben; Reiss, Allan L.; Menon, Vinod",
+  "years": [
+   2002,
+   2003
+  ],
+  "title": "Functional connectivity in the resting brain: A network analysis of the default mode hypothesis",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "100",
+  "issue": "1",
+  "page": "253-258",
+  "online": [
+   2002,
+   12,
+   27
+  ],
+  "print": [
+   2003,
+   1,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "andersson2003",
+  "doi": "10.1016/S1053-8119(03)00336-7",
+  "status": "OK",
+  "exp_author": "Andersson",
+  "exp_year": "2003",
+  "cr_author": "Andersson",
+  "authors": "Andersson, Jesper L.R.; Skare, Stefan; Ashburner, John",
+  "years": [
+   2003
+  ],
+  "title": "How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging",
+  "journal": "NeuroImage",
+  "volume": "20",
+  "issue": "2",
+  "page": "870-888",
+  "online": [
+   null
+  ],
+  "print": [
+   2003,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "penny2004",
+  "doi": "10.1016/j.neuroimage.2004.03.026",
+  "status": "OK",
+  "exp_author": "Penny",
+  "exp_year": "2004",
+  "cr_author": "Penny",
+  "authors": "Penny, W.D.; Stephan, K.E.; Mechelli, A.; Friston, K.J.",
+  "years": [
+   2004
+  ],
+  "title": "Comparing dynamic causal models",
+  "journal": "NeuroImage",
+  "volume": "22",
+  "issue": "3",
+  "page": "1157-1172",
+  "online": [
+   null
+  ],
+  "print": [
+   2004,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "smith2004",
+  "doi": "10.1016/j.neuroimage.2004.07.051",
+  "status": "OK",
+  "exp_author": "Smith",
+  "exp_year": "2004",
+  "cr_author": "Smith",
+  "authors": "Smith, Stephen M.; Jenkinson, Mark; Woolrich, Mark W.; Beckmann, Christian F.; Behrens, Timothy E.J.; Johansen-Berg, Heidi; Bannister, Peter R.; De Luca, Marilena; Drobnjak, Ivana; Flitney, David E.; Niazy, Rami K.; Saunders, James; Vickers, John; Zhang, Yongyue; De Stefano, Nicola; Brady, J. Michael; Matthews, Paul M.",
+  "years": [
+   2004
+  ],
+  "title": "Advances in functional and structural MR image analysis and implementation as FSL",
+  "journal": "NeuroImage",
+  "volume": "23",
+  "issue": "",
+  "page": "S208-S219",
+  "online": [
+   null
+  ],
+  "print": [
+   2004,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fischl2004",
+  "doi": "10.1093/cercor/bhg087",
+  "status": "OK",
+  "exp_author": "Fischl",
+  "exp_year": "2004",
+  "cr_author": "Fischl",
+  "authors": "Fischl, B.",
+  "years": [
+   2004
+  ],
+  "title": "Automatically Parcellating the Human Cerebral Cortex",
+  "journal": "Cerebral Cortex",
+  "volume": "14",
+  "issue": "1",
+  "page": "11-22",
+  "online": [
+   null
+  ],
+  "print": [
+   2004,
+   1,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "zang2004",
+  "doi": "10.1016/j.neuroimage.2003.12.030",
+  "status": "OK",
+  "exp_author": "Zang",
+  "exp_year": "2004",
+  "cr_author": "Zang",
+  "authors": "Zang, Yufeng; Jiang, Tianzi; Lu, Yingli; He, Yong; Tian, Lixia",
+  "years": [
+   2004
+  ],
+  "title": "Regional homogeneity approach to fMRI data analysis",
+  "journal": "NeuroImage",
+  "volume": "22",
+  "issue": "1",
+  "page": "394-400",
+  "online": [
+   null
+  ],
+  "print": [
+   2004,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fox2005",
+  "doi": "10.1073/pnas.0504136102",
+  "status": "OK",
+  "exp_author": "Fox",
+  "exp_year": "2005",
+  "cr_author": "Fox",
+  "authors": "Fox, Michael D.; Snyder, Abraham Z.; Vincent, Justin L.; Corbetta, Maurizio; Van Essen, David C.; Raichle, Marcus E.",
+  "years": [
+   2005
+  ],
+  "title": "The human brain is intrinsically organized into dynamic, anticorrelated functional networks",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "102",
+  "issue": "27",
+  "page": "9673-9678",
+  "online": [
+   2005,
+   6,
+   23
+  ],
+  "print": [
+   2005,
+   7,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "beckmann2005",
+  "doi": "10.1098/rstb.2005.1634",
+  "status": "OK",
+  "exp_author": "Beckmann",
+  "exp_year": "2005",
+  "cr_author": "Beckmann",
+  "authors": "Beckmann, Christian F; DeLuca, Marilena; Devlin, Joseph T; Smith, Stephen M",
+  "years": [
+   2005
+  ],
+  "title": "Investigations into resting-state connectivity using independent component analysis",
+  "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+  "volume": "360",
+  "issue": "1457",
+  "page": "1001-1013",
+  "online": [
+   2005,
+   5,
+   29
+  ],
+  "print": [
+   2005,
+   5,
+   29
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ashburner2005",
+  "doi": "10.1016/j.neuroimage.2005.02.018",
+  "status": "OK",
+  "exp_author": "Ashburner",
+  "exp_year": "2005",
+  "cr_author": "Ashburner",
+  "authors": "Ashburner, John; Friston, Karl J.",
+  "years": [
+   2005
+  ],
+  "title": "Unified segmentation",
+  "journal": "NeuroImage",
+  "volume": "26",
+  "issue": "3",
+  "page": "839-851",
+  "online": [
+   null
+  ],
+  "print": [
+   2005,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "roebroeck2005",
+  "doi": "10.1016/j.neuroimage.2004.11.017",
+  "status": "OK",
+  "exp_author": "Roebroeck",
+  "exp_year": "2005",
+  "cr_author": "Roebroeck",
+  "authors": "Roebroeck, Alard; Formisano, Elia; Goebel, Rainer",
+  "years": [
+   2005
+  ],
+  "title": "Mapping directed influence over the brain using Granger causality and fMRI",
+  "journal": "NeuroImage",
+  "volume": "25",
+  "issue": "1",
+  "page": "230-242",
+  "online": [
+   null
+  ],
+  "print": [
+   2005,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "eickhoff2005",
+  "doi": "10.1016/j.neuroimage.2004.12.034",
+  "status": "OK",
+  "exp_author": "Eickhoff",
+  "exp_year": "2005",
+  "cr_author": "Eickhoff",
+  "authors": "Eickhoff, Simon B.; Stephan, Klaas E.; Mohlberg, Hartmut; Grefkes, Christian; Fink, Gereon R.; Amunts, Katrin; Zilles, Karl",
+  "years": [
+   2005
+  ],
+  "title": "A new SPM toolbox for combining probabilistic cytoarchitectonic maps and functional imaging data",
+  "journal": "NeuroImage",
+  "volume": "25",
+  "issue": "4",
+  "page": "1325-1335",
+  "online": [
+   null
+  ],
+  "print": [
+   2005,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "frazier2005",
+  "doi": "10.1176/appi.ajp.162.7.1256",
+  "status": "OK",
+  "exp_author": "Frazier",
+  "exp_year": "2005",
+  "cr_author": "Frazier",
+  "authors": "Frazier, Jean A.; Chiu, Sufen; Breeze, Janis L.; Makris, Nikos; Lange, Nicholas; Kennedy, David N.; Herbert, Martha R.; Bent, Eileen K.; Koneru, Vamsi K.; Dieterich, Megan E.; Hodge, Steven M.; Rauch, Scott L.; Grant, P. Ellen; Cohen, Bruce M.; Seidman, Larry J.; Caviness, Verne S.; Biederman, Joseph",
+  "years": [
+   2005
+  ],
+  "title": "Structural Brain Magnetic Resonance Imaging of Limbic and Thalamic Volumes in Pediatric Bipolar Disorder",
+  "journal": "American Journal of Psychiatry",
+  "volume": "162",
+  "issue": "7",
+  "page": "1256-1265",
+  "online": [
+   null
+  ],
+  "print": [
+   2005,
+   7,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "sporns2005",
+  "doi": "10.1371/journal.pcbi.0010042",
+  "status": "OK",
+  "exp_author": "Sporns",
+  "exp_year": "2005",
+  "cr_author": "Sporns",
+  "authors": "Sporns, Olaf; Tononi, Giulio; Kötter, Rolf",
+  "years": [
+   2005
+  ],
+  "title": "The Human Connectome: A Structural Description of the Human Brain",
+  "journal": "PLoS Computational Biology",
+  "volume": "1",
+  "issue": "4",
+  "page": "e42",
+  "online": [
+   null
+  ],
+  "print": [
+   2005
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "vanessen2005",
+  "doi": "10.1016/j.neuroimage.2005.06.058",
+  "status": "OK",
+  "exp_author": "Van Essen",
+  "exp_year": "2005",
+  "cr_author": "Van Essen",
+  "authors": "Van Essen, David C.",
+  "years": [
+   2005
+  ],
+  "title": "A Population-Average, Landmark- and Surface-based (PALS) atlas of human cerebral cortex",
+  "journal": "NeuroImage",
+  "volume": "28",
+  "issue": "3",
+  "page": "635-662",
+  "online": [
+   null
+  ],
+  "print": [
+   2005,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "david2006",
+  "doi": "10.1016/j.neuroimage.2005.10.045",
+  "status": "OK",
+  "exp_author": "David",
+  "exp_year": "2006",
+  "cr_author": "David",
+  "authors": "David, Olivier; Kiebel, Stefan J.; Harrison, Lee M.; Mattout, Jérémie; Kilner, James M.; Friston, Karl J.",
+  "years": [
+   2006
+  ],
+  "title": "Dynamic causal modeling of evoked responses in EEG and MEG",
+  "journal": "NeuroImage",
+  "volume": "30",
+  "issue": "4",
+  "page": "1255-1272",
+  "online": [
+   null
+  ],
+  "print": [
+   2006,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kiebel2006",
+  "doi": "10.1016/j.neuroimage.2005.12.055",
+  "status": "OK",
+  "exp_author": "Kiebel",
+  "exp_year": "2006",
+  "cr_author": "Kiebel",
+  "authors": "Kiebel, Stefan J.; David, Olivier; Friston, Karl J.",
+  "years": [
+   2006
+  ],
+  "title": "Dynamic causal modelling of evoked responses in EEG/MEG with lead field parameterization",
+  "journal": "NeuroImage",
+  "volume": "30",
+  "issue": "4",
+  "page": "1273-1284",
+  "online": [
+   null
+  ],
+  "print": [
+   2006,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "desikan2006",
+  "doi": "10.1016/j.neuroimage.2006.01.021",
+  "status": "OK",
+  "exp_author": "Desikan",
+  "exp_year": "2006",
+  "cr_author": "Desikan",
+  "authors": "Desikan, Rahul S.; Ségonne, Florent; Fischl, Bruce; Quinn, Brian T.; Dickerson, Bradford C.; Blacker, Deborah; Buckner, Randy L.; Dale, Anders M.; Maguire, R. Paul; Hyman, Bradley T.; Albert, Marilyn S.; Killiany, Ronald J.",
+  "years": [
+   2006
+  ],
+  "title": "An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest",
+  "journal": "NeuroImage",
+  "volume": "31",
+  "issue": "3",
+  "page": "968-980",
+  "online": [
+   null
+  ],
+  "print": [
+   2006,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "makris2006",
+  "doi": "10.1016/j.schres.2005.11.020",
+  "status": "OK",
+  "exp_author": "Makris",
+  "exp_year": "2006",
+  "cr_author": "Makris",
+  "authors": "Makris, Nikos; Goldstein, Jill M.; Kennedy, David; Hodge, Steven M.; Caviness, Verne S.; Faraone, Stephen V.; Tsuang, Ming T.; Seidman, Larry J.",
+  "years": [
+   2006
+  ],
+  "title": "Decreased volume of left and total anterior insular lobule in schizophrenia",
+  "journal": "Schizophrenia Research",
+  "volume": "83",
+  "issue": "2-3",
+  "page": "155-171",
+  "online": [
+   null
+  ],
+  "print": [
+   2006,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "damoiseaux2006",
+  "doi": "10.1073/pnas.0601417103",
+  "status": "OK",
+  "exp_author": "Damoiseaux",
+  "exp_year": "2006",
+  "cr_author": "Damoiseaux",
+  "authors": "Damoiseaux, J. S.; Rombouts, S. A. R. B.; Barkhof, F.; Scheltens, P.; Stam, C. J.; Smith, S. M.; Beckmann, C. F.",
+  "years": [
+   2006
+  ],
+  "title": "Consistent resting-state networks across healthy subjects",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "103",
+  "issue": "37",
+  "page": "13848-13853",
+  "online": [
+   2006,
+   9,
+   12
+  ],
+  "print": [
+   2006,
+   9,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "birn2006",
+  "doi": "10.1016/j.neuroimage.2006.02.048",
+  "status": "OK",
+  "exp_author": "Birn",
+  "exp_year": "2006",
+  "cr_author": "Birn",
+  "authors": "Birn, Rasmus M.; Diamond, Jason B.; Smith, Monica A.; Bandettini, Peter A.",
+  "years": [
+   2006
+  ],
+  "title": "Separating respiratory-variation-related fluctuations from neuronal-activity-related fluctuations in fMRI",
+  "journal": "NeuroImage",
+  "volume": "31",
+  "issue": "4",
+  "page": "1536-1548",
+  "online": [
+   null
+  ],
+  "print": [
+   2006,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "diedrichsen2006",
+  "doi": "10.1016/j.neuroimage.2006.05.056",
+  "status": "OK",
+  "exp_author": "Diedrichsen",
+  "exp_year": "2006",
+  "cr_author": "Diedrichsen",
+  "authors": "Diedrichsen, Jörn",
+  "years": [
+   2006
+  ],
+  "title": "A spatially unbiased atlas template of the human cerebellum",
+  "journal": "NeuroImage",
+  "volume": "33",
+  "issue": "1",
+  "page": "127-138",
+  "online": [
+   null
+  ],
+  "print": [
+   2006,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "grabner2006",
+  "doi": "10.1007/11866763_8",
+  "status": "OK",
+  "exp_author": "Grabner",
+  "exp_year": "2006",
+  "cr_author": "Grabner",
+  "authors": "Grabner, Günther; Janke, Andrew L.; Budge, Marc M.; Smith, David; Pruessner, Jens; Collins, D. Louis",
+  "years": [
+   2006
+  ],
+  "title": "Symmetric Atlasing and Model Based Segmentation: An Application to the Hippocampus in Older Adults",
+  "journal": "Lecture Notes in Computer Science",
+  "volume": "",
+  "issue": "",
+  "page": "58-66",
+  "online": [
+   null
+  ],
+  "print": [
+   2006
+  ],
+  "type": "book-chapter"
+ },
+ {
+  "key": "friston2007vl",
+  "doi": "10.1016/j.neuroimage.2006.08.035",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2007",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl; Mattout, Jérémie; Trujillo-Barreto, Nelson; Ashburner, John; Penny, Will",
+  "years": [
+   2007
+  ],
+  "title": "Variational free energy and the Laplace approximation",
+  "journal": "NeuroImage",
+  "volume": "34",
+  "issue": "1",
+  "page": "220-234",
+  "online": [
+   null
+  ],
+  "print": [
+   2007,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "stephan2007",
+  "doi": "10.1016/j.neuroimage.2007.07.040",
+  "status": "OK",
+  "exp_author": "Stephan",
+  "exp_year": "2007",
+  "cr_author": "Stephan",
+  "authors": "Stephan, Klaas Enno; Weiskopf, Nikolaus; Drysdale, Peter M.; Robinson, Peter A.; Friston, Karl J.",
+  "years": [
+   2007
+  ],
+  "title": "Comparing hemodynamic models with DCM",
+  "journal": "NeuroImage",
+  "volume": "38",
+  "issue": "3",
+  "page": "387-401",
+  "online": [
+   null
+  ],
+  "print": [
+   2007,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "behzadi2007",
+  "doi": "10.1016/j.neuroimage.2007.04.042",
+  "status": "OK",
+  "exp_author": "Behzadi",
+  "exp_year": "2007",
+  "cr_author": "Behzadi",
+  "authors": "Behzadi, Yashar; Restom, Khaled; Liau, Joy; Liu, Thomas T.",
+  "years": [
+   2007
+  ],
+  "title": "A component based noise correction method (CompCor) for BOLD and perfusion based fMRI",
+  "journal": "NeuroImage",
+  "volume": "37",
+  "issue": "1",
+  "page": "90-101",
+  "online": [
+   null
+  ],
+  "print": [
+   2007,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ashburner2007",
+  "doi": "10.1016/j.neuroimage.2007.07.007",
+  "status": "OK",
+  "exp_author": "Ashburner",
+  "exp_year": "2007",
+  "cr_author": "Ashburner",
+  "authors": "Ashburner, John",
+  "years": [
+   2007
+  ],
+  "title": "A fast diffeomorphic image registration algorithm",
+  "journal": "NeuroImage",
+  "volume": "38",
+  "issue": "1",
+  "page": "95-113",
+  "online": [
+   null
+  ],
+  "print": [
+   2007,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "lancaster2007",
+  "doi": "10.1002/hbm.20345",
+  "status": "OK",
+  "exp_author": "Lancaster",
+  "exp_year": "2007",
+  "cr_author": "Lancaster",
+  "authors": "Lancaster, Jack L.; Tordesillas‐Gutiérrez, Diana; Martinez, Michael; Salinas, Felipe; Evans, Alan; Zilles, Karl; Mazziotta, John C.; Fox, Peter T.",
+  "years": [
+   2007
+  ],
+  "title": "Bias between MNI and Talairach coordinates analyzed using the ICBM‐152 brain template",
+  "journal": "Human Brain Mapping",
+  "volume": "28",
+  "issue": "11",
+  "page": "1194-1205",
+  "online": [
+   2007,
+   1,
+   31
+  ],
+  "print": [
+   2007,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "zang2007",
+  "doi": "10.1016/j.braindev.2006.07.002",
+  "status": "MISMATCH",
+  "exp_author": "Zang",
+  "exp_year": "2007",
+  "cr_author": "Yu-Feng",
+  "authors": "Yu-Feng, Zang; Yong, He; Chao-Zhe, Zhu; Qing-Jiu, Cao; Man-Qiu, Sui; Meng, Liang; Li-Xia, Tian; Tian-Zi, Jiang; Yu-Feng, Wang",
+  "years": [
+   2007
+  ],
+  "title": "Altered baseline brain activity in children with ADHD revealed by resting-state functional MRI",
+  "journal": "Brain and Development",
+  "volume": "29",
+  "issue": "2",
+  "page": "83-91",
+  "online": [
+   null
+  ],
+  "print": [
+   2007,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "goldstein2007",
+  "doi": "10.1016/j.biopsych.2006.06.027",
+  "status": "OK",
+  "exp_author": "Goldstein",
+  "exp_year": "2007",
+  "cr_author": "Goldstein",
+  "authors": "Goldstein, Jill M.; Seidman, Larry J.; Makris, Nikos; Ahern, Todd; O’Brien, Liam M.; Caviness, Verne S.; Kennedy, David N.; Faraone, Stephen V.; Tsuang, Ming T.",
+  "years": [
+   2007
+  ],
+  "title": "Hypothalamic Abnormalities in Schizophrenia: Sex Effects and Genetic Vulnerability",
+  "journal": "Biological Psychiatry",
+  "volume": "61",
+  "issue": "8",
+  "page": "935-945",
+  "online": [
+   null
+  ],
+  "print": [
+   2007,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "marreiros2008",
+  "doi": "10.1016/j.neuroimage.2007.08.019",
+  "status": "OK",
+  "exp_author": "Marreiros",
+  "exp_year": "2008",
+  "cr_author": "Marreiros",
+  "authors": "Marreiros, A.C.; Kiebel, S.J.; Friston, K.J.",
+  "years": [
+   2008
+  ],
+  "title": "Dynamic causal modelling for fMRI: A two-state model",
+  "journal": "NeuroImage",
+  "volume": "39",
+  "issue": "1",
+  "page": "269-278",
+  "online": [
+   null
+  ],
+  "print": [
+   2008,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "stephan2008",
+  "doi": "10.1016/j.neuroimage.2008.04.262",
+  "status": "OK",
+  "exp_author": "Stephan",
+  "exp_year": "2008",
+  "cr_author": "Stephan",
+  "authors": "Stephan, Klaas Enno; Kasper, Lars; Harrison, Lee M.; Daunizeau, Jean; den Ouden, Hanneke E.M.; Breakspear, Michael; Friston, Karl J.",
+  "years": [
+   2008
+  ],
+  "title": "Nonlinear dynamic causal models for fMRI",
+  "journal": "NeuroImage",
+  "volume": "42",
+  "issue": "2",
+  "page": "649-662",
+  "online": [
+   null
+  ],
+  "print": [
+   2008,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2008dem",
+  "doi": "10.1016/j.neuroimage.2008.02.054",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2008",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.; Trujillo-Barreto, N.; Daunizeau, J.",
+  "years": [
+   2008
+  ],
+  "title": "DEM: A variational treatment of dynamic systems",
+  "journal": "NeuroImage",
+  "volume": "41",
+  "issue": "3",
+  "page": "849-885",
+  "online": [
+   null
+  ],
+  "print": [
+   2008,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "buckner2008",
+  "doi": "10.1196/annals.1440.011",
+  "status": "OK",
+  "exp_author": "Buckner",
+  "exp_year": "2008",
+  "cr_author": "Buckner",
+  "authors": "Buckner, Randy L.; Andrews‐Hanna, Jessica R.; Schacter, Daniel L.",
+  "years": [
+   2008
+  ],
+  "title": "<i>The Brain's Default Network</i>",
+  "journal": "Annals of the New York Academy of Sciences",
+  "volume": "1124",
+  "issue": "1",
+  "page": "1-38",
+  "online": [
+   2008,
+   4,
+   3
+  ],
+  "print": [
+   2008,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "avants2008",
+  "doi": "10.1016/j.media.2007.06.004",
+  "status": "OK",
+  "exp_author": "Avants",
+  "exp_year": "2008",
+  "cr_author": "AVANTS",
+  "authors": "AVANTS, B; EPSTEIN, C; GROSSMAN, M; GEE, J",
+  "years": [
+   2008
+  ],
+  "title": "Symmetric diffeomorphic image registration with cross-correlation: Evaluating automated labeling of elderly and neurodegenerative brain",
+  "journal": "Medical Image Analysis",
+  "volume": "12",
+  "issue": "1",
+  "page": "26-41",
+  "online": [
+   null
+  ],
+  "print": [
+   2008,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "hagmann2008",
+  "doi": "10.1371/journal.pbio.0060159",
+  "status": "OK",
+  "exp_author": "Hagmann",
+  "exp_year": "2008",
+  "cr_author": "Hagmann",
+  "authors": "Hagmann, Patric; Cammoun, Leila; Gigandet, Xavier; Meuli, Reto; Honey, Christopher J; Wedeen, Van J; Sporns, Olaf",
+  "years": [
+   2008
+  ],
+  "title": "Mapping the Structural Core of Human Cerebral Cortex",
+  "journal": "PLoS Biology",
+  "volume": "6",
+  "issue": "7",
+  "page": "e159",
+  "online": [
+   2008,
+   7,
+   1
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "stephan2009bms",
+  "doi": "10.1016/j.neuroimage.2009.03.025",
+  "status": "OK",
+  "exp_author": "Stephan",
+  "exp_year": "2009",
+  "cr_author": "Stephan",
+  "authors": "Stephan, Klaas Enno; Penny, Will D.; Daunizeau, Jean; Moran, Rosalyn J.; Friston, Karl J.",
+  "years": [
+   2009
+  ],
+  "title": "Bayesian model selection for group studies",
+  "journal": "NeuroImage",
+  "volume": "46",
+  "issue": "4",
+  "page": "1004-1017",
+  "online": [
+   null
+  ],
+  "print": [
+   2009,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "stephan2009schz",
+  "doi": "10.1093/schbul/sbn176",
+  "status": "OK",
+  "exp_author": "Stephan",
+  "exp_year": "2009",
+  "cr_author": "Stephan",
+  "authors": "Stephan, K. E.; Friston, K. J.; Frith, C. D.",
+  "years": [
+   2009
+  ],
+  "title": "Dysconnection in Schizophrenia: From Abnormal Synaptic Plasticity to Failures of Self-monitoring",
+  "journal": "Schizophrenia Bulletin",
+  "volume": "35",
+  "issue": "3",
+  "page": "509-527",
+  "online": [
+   2009,
+   3,
+   30
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "moran2009",
+  "doi": "10.1016/j.neuroimage.2008.09.048",
+  "status": "OK",
+  "exp_author": "Moran",
+  "exp_year": "2009",
+  "cr_author": "Moran",
+  "authors": "Moran, R.J.; Stephan, K.E.; Seidenbecher, T.; Pape, H.-C.; Dolan, R.J.; Friston, K.J.",
+  "years": [
+   2009
+  ],
+  "title": "Dynamic causal models of steady-state responses",
+  "journal": "NeuroImage",
+  "volume": "44",
+  "issue": "3",
+  "page": "796-811",
+  "online": [
+   null
+  ],
+  "print": [
+   2009,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2009plos",
+  "doi": "10.1371/journal.pbio.1000033",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2009",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl",
+  "years": [
+   2009
+  ],
+  "title": "Causal Modelling and Brain Connectivity in Functional Magnetic Resonance Imaging",
+  "journal": "PLoS Biology",
+  "volume": "7",
+  "issue": "2",
+  "page": "e1000033",
+  "online": [
+   2009,
+   2,
+   17
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "murphy2009",
+  "doi": "10.1016/j.neuroimage.2008.09.036",
+  "status": "OK",
+  "exp_author": "Murphy",
+  "exp_year": "2009",
+  "cr_author": "Murphy",
+  "authors": "Murphy, Kevin; Birn, Rasmus M.; Handwerker, Daniel A.; Jones, Tyler B.; Bandettini, Peter A.",
+  "years": [
+   2009
+  ],
+  "title": "The impact of global signal regression on resting state correlations: Are anti-correlated networks introduced?",
+  "journal": "NeuroImage",
+  "volume": "44",
+  "issue": "3",
+  "page": "893-905",
+  "online": [
+   null
+  ],
+  "print": [
+   2009,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "greve2009",
+  "doi": "10.1016/j.neuroimage.2009.06.060",
+  "status": "OK",
+  "exp_author": "Greve",
+  "exp_year": "2009",
+  "cr_author": "Greve",
+  "authors": "Greve, Douglas N.; Fischl, Bruce",
+  "years": [
+   2009
+  ],
+  "title": "Accurate and robust brain image alignment using boundary-based registration",
+  "journal": "NeuroImage",
+  "volume": "48",
+  "issue": "1",
+  "page": "63-72",
+  "online": [
+   null
+  ],
+  "print": [
+   2009,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "smith2009",
+  "doi": "10.1073/pnas.0905267106",
+  "status": "OK",
+  "exp_author": "Smith",
+  "exp_year": "2009",
+  "cr_author": "Smith",
+  "authors": "Smith, Stephen M.; Fox, Peter T.; Miller, Karla L.; Glahn, David C.; Fox, P. Mickle; Mackay, Clare E.; Filippini, Nicola; Watkins, Kate E.; Toro, Roberto; Laird, Angela R.; Beckmann, Christian F.",
+  "years": [
+   2009
+  ],
+  "title": "Correspondence of the brain's functional architecture during activation and rest",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "106",
+  "issue": "31",
+  "page": "13040-13045",
+  "online": [
+   2009,
+   8,
+   4
+  ],
+  "print": [
+   2009,
+   8,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "diedrichsen2009",
+  "doi": "10.1016/j.neuroimage.2009.01.045",
+  "status": "OK",
+  "exp_author": "Diedrichsen",
+  "exp_year": "2009",
+  "cr_author": "Diedrichsen",
+  "authors": "Diedrichsen, Jörn; Balsters, Joshua H.; Flavell, Jonathan; Cussans, Emma; Ramnani, Narender",
+  "years": [
+   2009
+  ],
+  "title": "A probabilistic MR atlas of the human cerebellum",
+  "journal": "NeuroImage",
+  "volume": "46",
+  "issue": "1",
+  "page": "39-46",
+  "online": [
+   null
+  ],
+  "print": [
+   2009,
+   5,
+   15
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "bohland2009",
+  "doi": "10.1371/journal.pone.0007200",
+  "status": "OK",
+  "exp_author": "Bohland",
+  "exp_year": "2009",
+  "cr_author": "Bohland",
+  "authors": "Bohland, Jason W.; Bokil, Hemant; Allen, Cara B.; Mitra, Partha P.",
+  "years": [
+   2009
+  ],
+  "title": "The Brain Atlas Concordance Problem: Quantitative Comparison of Anatomical Parcellations",
+  "journal": "PLoS ONE",
+  "volume": "4",
+  "issue": "9",
+  "page": "e7200",
+  "online": [
+   2009,
+   9,
+   29
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "krauth2010",
+  "doi": "10.1016/j.neuroimage.2009.10.042",
+  "status": "OK",
+  "exp_author": "Krauth",
+  "exp_year": "2010",
+  "cr_author": "Krauth",
+  "authors": "Krauth, Axel; Blanc, Remi; Poveda, Alejandra; Jeanmonod, Daniel; Morel, Anne; Székely, Gábor",
+  "years": [
+   2010
+  ],
+  "title": "A mean three-dimensional atlas of the human thalamus: Generation from multiple histological data",
+  "journal": "NeuroImage",
+  "volume": "49",
+  "issue": "3",
+  "page": "2053-2062",
+  "online": [
+   null
+  ],
+  "print": [
+   2010,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "stephan2010",
+  "doi": "10.1016/j.neuroimage.2009.11.015",
+  "status": "OK",
+  "exp_author": "Stephan",
+  "exp_year": "2010",
+  "cr_author": "Stephan",
+  "authors": "Stephan, K.E.; Penny, W.D.; Moran, R.J.; den Ouden, H.E.M.; Daunizeau, J.; Friston, K.J.",
+  "years": [
+   2010
+  ],
+  "title": "Ten simple rules for dynamic causal modeling",
+  "journal": "NeuroImage",
+  "volume": "49",
+  "issue": "4",
+  "page": "3099-3109",
+  "online": [
+   null
+  ],
+  "print": [
+   2010,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "penny2010",
+  "doi": "10.1371/journal.pcbi.1000709",
+  "status": "OK",
+  "exp_author": "Penny",
+  "exp_year": "2010",
+  "cr_author": "Penny",
+  "authors": "Penny, Will D.; Stephan, Klaas E.; Daunizeau, Jean; Rosa, Maria J.; Friston, Karl J.; Schofield, Thomas M.; Leff, Alex P.",
+  "years": [
+   2010
+  ],
+  "title": "Comparing Families of Dynamic Causal Models",
+  "journal": "PLoS Computational Biology",
+  "volume": "6",
+  "issue": "3",
+  "page": "e1000709",
+  "online": [
+   2010,
+   3,
+   12
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "biswal2010",
+  "doi": "10.1073/pnas.0911855107",
+  "status": "OK",
+  "exp_author": "Biswal",
+  "exp_year": "2010",
+  "cr_author": "Biswal",
+  "authors": "Biswal, Bharat B.; Mennes, Maarten; Zuo, Xi-Nian; Gohel, Suril; Kelly, Clare; Smith, Steve M.; Beckmann, Christian F.; Adelstein, Jonathan S.; Buckner, Randy L.; Colcombe, Stan; Dogonowski, Anne-Marie; Ernst, Monique; Fair, Damien; Hampson, Michelle; Hoptman, Matthew J.; Hyde, James S.; Kiviniemi, Vesa J.; Kötter, Rolf; Li, Shi-Jiang; Lin, Ching-Po; Lowe, Mark J.; Mackay, Clare; Madden, David J.; Madsen, Kristoffer H.; Margulies, Daniel S.; Mayberg, Helen S.; McMahon, Katie; Monk, Christopher S.; Mostofsky, Stewart H.; Nagel, Bonnie J.; Pekar, James J.; Peltier, Scott J.; Petersen, Steven E.; Riedl, Valentin; Rombouts, Serge A. R. B.; Rypma, Bart; Schlaggar, Bradley L.; Schmidt, Sein; Seidler, Rachael D.; Siegle, Greg J.; Sorg, Christian; Teng, Gao-Jun; Veijola, Juha; Villringer, Arno; Walter, Martin; Wang, Lihong; Weng, Xu-Chu; Whitfield-Gabrieli, Susan; Williamson, Peter; Windischberger, Christian; Zang, Yu-Feng; Zhang, Hong-Ying; Castellanos, F. Xavier; Milham, Michael P.",
+  "years": [
+   2010
+  ],
+  "title": "Toward discovery science of human brain function",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "107",
+  "issue": "10",
+  "page": "4734-4739",
+  "online": [
+   2010,
+   3,
+   9
+  ],
+  "print": [
+   2010,
+   3,
+   9
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "feinberg2010",
+  "doi": "10.1371/journal.pone.0015710",
+  "status": "OK",
+  "exp_author": "Feinberg",
+  "exp_year": "2010",
+  "cr_author": "Feinberg",
+  "authors": "Feinberg, David A.; Moeller, Steen; Smith, Stephen M.; Auerbach, Edward; Ramanna, Sudhir; Glasser, Matt F.; Miller, Karla L.; Ugurbil, Kamil; Yacoub, Essa",
+  "years": [
+   2010
+  ],
+  "title": "Multiplexed Echo Planar Imaging for Sub-Second Whole Brain FMRI and Fast Diffusion Imaging",
+  "journal": "PLoS ONE",
+  "volume": "5",
+  "issue": "12",
+  "page": "e15710",
+  "online": [
+   2010,
+   12,
+   20
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "moeller2010",
+  "doi": "10.1002/mrm.22361",
+  "status": "OK",
+  "exp_author": "Moeller",
+  "exp_year": "2010",
+  "cr_author": "Moeller",
+  "authors": "Moeller, Steen; Yacoub, Essa; Olman, Cheryl A.; Auerbach, Edward; Strupp, John; Harel, Noam; Uğurbil, Kâmil",
+  "years": [
+   2010
+  ],
+  "title": "Multiband multislice GE‐EPI at 7 tesla, with 16‐fold acceleration using partial parallel imaging with application to high spatial and temporal whole‐brain fMRI",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "63",
+  "issue": "5",
+  "page": "1144-1153",
+  "online": [
+   2010,
+   4,
+   23
+  ],
+  "print": [
+   2010,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "destrieux2010",
+  "doi": "10.1016/j.neuroimage.2010.06.010",
+  "status": "OK",
+  "exp_author": "Destrieux",
+  "exp_year": "2010",
+  "cr_author": "Destrieux",
+  "authors": "Destrieux, Christophe; Fischl, Bruce; Dale, Anders; Halgren, Eric",
+  "years": [
+   2010
+  ],
+  "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+  "journal": "NeuroImage",
+  "volume": "53",
+  "issue": "1",
+  "page": "1-15",
+  "online": [
+   null
+  ],
+  "print": [
+   2010,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "chang2010",
+  "doi": "10.1016/j.neuroimage.2009.12.011",
+  "status": "OK",
+  "exp_author": "Chang",
+  "exp_year": "2010",
+  "cr_author": "Chang",
+  "authors": "Chang, Catie; Glover, Gary H.",
+  "years": [
+   2010
+  ],
+  "title": "Time–frequency dynamics of resting-state brain connectivity measured with fMRI",
+  "journal": "NeuroImage",
+  "volume": "50",
+  "issue": "1",
+  "page": "81-98",
+  "online": [
+   null
+  ],
+  "print": [
+   2010,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "yan2010",
+  "doi": "10.3389/fnsys.2010.00013",
+  "status": "OK",
+  "exp_author": "Yan",
+  "exp_year": "2010",
+  "cr_author": "Yan",
+  "authors": "Yan",
+  "years": [
+   2010
+  ],
+  "title": "DPARSF: a MATLAB toolbox for “pipeline” data analysis of resting-state fMRI",
+  "journal": "Frontiers in System Neuroscience",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "online": [
+   null
+  ],
+  "print": [
+   2010
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ramsey2010",
+  "doi": "10.1016/j.neuroimage.2009.08.065",
+  "status": "OK",
+  "exp_author": "Ramsey",
+  "exp_year": "2010",
+  "cr_author": "Ramsey",
+  "authors": "Ramsey, J.D.; Hanson, S.J.; Hanson, C.; Halchenko, Y.O.; Poldrack, R.A.; Glymour, C.",
+  "years": [
+   2010
+  ],
+  "title": "Six problems for causal inference from fMRI",
+  "journal": "NeuroImage",
+  "volume": "49",
+  "issue": "2",
+  "page": "1545-1558",
+  "online": [
+   null
+  ],
+  "print": [
+   2010,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "dosenbach2010",
+  "doi": "10.1126/science.1194144",
+  "status": "OK",
+  "exp_author": "Dosenbach",
+  "exp_year": "2010",
+  "cr_author": "Dosenbach",
+  "authors": "Dosenbach, Nico U. F.; Nardos, Binyam; Cohen, Alexander L.; Fair, Damien A.; Power, Jonathan D.; Church, Jessica A.; Nelson, Steven M.; Wig, Gagan S.; Vogel, Alecia C.; Lessov-Schlaggar, Christina N.; Barnes, Kelly Anne; Dubis, Joseph W.; Feczko, Eric; Coalson, Rebecca S.; Pruett, John R.; Barch, Deanna M.; Petersen, Steven E.; Schlaggar, Bradley L.",
+  "years": [
+   2010
+  ],
+  "title": "Prediction of Individual Brain Maturity Using fMRI",
+  "journal": "Science",
+  "volume": "329",
+  "issue": "5997",
+  "page": "1358-1361",
+  "online": [
+   null
+  ],
+  "print": [
+   2010,
+   9,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fonov2011",
+  "doi": "10.1016/j.neuroimage.2010.07.033",
+  "status": "OK",
+  "exp_author": "Fonov",
+  "exp_year": "2011",
+  "cr_author": "Fonov",
+  "authors": "Fonov, Vladimir; Evans, Alan C.; Botteron, Kelly; Almli, C. Robert; McKinstry, Robert C.; Collins, D. Louis",
+  "years": [
+   2011
+  ],
+  "title": "Unbiased average age-appropriate atlases for pediatric studies",
+  "journal": "NeuroImage",
+  "volume": "54",
+  "issue": "1",
+  "page": "313-327",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fonov2009",
+  "doi": "10.1016/S1053-8119(09)70884-5",
+  "status": "OK",
+  "exp_author": "Fonov",
+  "exp_year": "2009",
+  "cr_author": "Fonov",
+  "authors": "Fonov, VS; Evans, AC; McKinstry, RC; Almli, CR; Collins, DL",
+  "years": [
+   2009
+  ],
+  "title": "Unbiased nonlinear average age-appropriate brain templates from birth to adulthood",
+  "journal": "NeuroImage",
+  "volume": "47",
+  "issue": "",
+  "page": "S102",
+  "online": [
+   null
+  ],
+  "print": [
+   2009,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "li2011",
+  "doi": "10.1016/j.neuroimage.2011.01.085",
+  "status": "OK",
+  "exp_author": "Li",
+  "exp_year": "2011",
+  "cr_author": "Li",
+  "authors": "Li, Baojuan; Daunizeau, Jean; Stephan, Klaas E.; Penny, Will; Hu, Dewen; Friston, Karl",
+  "years": [
+   2011
+  ],
+  "title": "Generalised filtering and stochastic DCM for fMRI",
+  "journal": "NeuroImage",
+  "volume": "58",
+  "issue": "2",
+  "page": "442-457",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   9
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2011disc",
+  "doi": "10.1016/j.neuroimage.2010.12.039",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2011",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.; Li, Baojuan; Daunizeau, Jean; Stephan, Klaas E.",
+  "years": [
+   2011
+  ],
+  "title": "Network discovery with DCM",
+  "journal": "NeuroImage",
+  "volume": "56",
+  "issue": "3",
+  "page": "1202-1221",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2011rev",
+  "doi": "10.1089/brain.2011.0008",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2011",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.",
+  "years": [
+   2011
+  ],
+  "title": "Functional and Effective Connectivity: A Review",
+  "journal": "Brain Connectivity",
+  "volume": "1",
+  "issue": "1",
+  "page": "13-36",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "daunizeau2011",
+  "doi": "10.1016/j.neuroimage.2009.11.062",
+  "status": "OK",
+  "exp_author": "Daunizeau",
+  "exp_year": "2011",
+  "cr_author": "Daunizeau",
+  "authors": "Daunizeau, J.; David, O.; Stephan, K.E.",
+  "years": [
+   2011
+  ],
+  "title": "Dynamic causal modelling: A critical review of the biophysical and statistical foundations",
+  "journal": "NeuroImage",
+  "volume": "58",
+  "issue": "2",
+  "page": "312-322",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   9
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2011post",
+  "doi": "10.1016/j.neuroimage.2011.03.062",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2011",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl; Penny, Will",
+  "years": [
+   2011
+  ],
+  "title": "Post hoc Bayesian model selection",
+  "journal": "NeuroImage",
+  "volume": "56",
+  "issue": "4",
+  "page": "2089-2099",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "smith2011",
+  "doi": "10.1016/j.neuroimage.2010.08.063",
+  "status": "OK",
+  "exp_author": "Smith",
+  "exp_year": "2011",
+  "cr_author": "Smith",
+  "authors": "Smith, Stephen M.; Miller, Karla L.; Salimi-Khorshidi, Gholamreza; Webster, Matthew; Beckmann, Christian F.; Nichols, Thomas E.; Ramsey, Joseph D.; Woolrich, Mark W.",
+  "years": [
+   2011
+  ],
+  "title": "Network modelling methods for FMRI",
+  "journal": "NeuroImage",
+  "volume": "54",
+  "issue": "2",
+  "page": "875-891",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "gorgolewski2011",
+  "doi": "10.3389/fninf.2011.00013",
+  "status": "OK",
+  "exp_author": "Gorgolewski",
+  "exp_year": "2011",
+  "cr_author": "Gorgolewski",
+  "authors": "Gorgolewski, Krzysztof; Burns, Christopher D.; Madison, Cindee; Clark, Dav; Halchenko, Yaroslav O.; Waskom, Michael L.; Ghosh, Satrajit S.",
+  "years": [
+   2011
+  ],
+  "title": "Nipype: A Flexible, Lightweight and Extensible Neuroimaging Data Processing Framework in Python",
+  "journal": "Frontiers in Neuroinformatics",
+  "volume": "5",
+  "issue": "",
+  "page": "",
+  "online": [
+   2011
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "yeo2011",
+  "doi": "10.1152/jn.00338.2011",
+  "status": "OK",
+  "exp_author": "Yeo",
+  "exp_year": "2011",
+  "cr_author": "Thomas Yeo",
+  "authors": "Thomas Yeo, B. T.; Krienen, Fenna M.; Sepulcre, Jorge; Sabuncu, Mert R.; Lashkari, Danial; Hollinshead, Marisa; Roffman, Joshua L.; Smoller, Jordan W.; Zöllei, Lilla; Polimeni, Jonathan R.; Fischl, Bruce; Liu, Hesheng; Buckner, Randy L.",
+  "years": [
+   2011
+  ],
+  "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+  "journal": "Journal of Neurophysiology",
+  "volume": "106",
+  "issue": "3",
+  "page": "1125-1165",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   9
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "power2011",
+  "doi": "10.1016/j.neuron.2011.09.006",
+  "status": "OK",
+  "exp_author": "Power",
+  "exp_year": "2011",
+  "cr_author": "Power",
+  "authors": "Power, Jonathan D.; Cohen, Alexander L.; Nelson, Steven M.; Wig, Gagan S.; Barnes, Kelly Anne; Church, Jessica A.; Vogel, Alecia C.; Laumann, Timothy O.; Miezin, Fran M.; Schlaggar, Bradley L.; Petersen, Steven E.",
+  "years": [
+   2011
+  ],
+  "title": "Functional Network Organization of the Human Brain",
+  "journal": "Neuron",
+  "volume": "72",
+  "issue": "4",
+  "page": "665-678",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "buckner2011",
+  "doi": "10.1152/jn.00339.2011",
+  "status": "OK",
+  "exp_author": "Buckner",
+  "exp_year": "2011",
+  "cr_author": "Buckner",
+  "authors": "Buckner, Randy L.; Krienen, Fenna M.; Castellanos, Angela; Diaz, Julio C.; Yeo, B. T. Thomas",
+  "years": [
+   2011
+  ],
+  "title": "The organization of the human cerebellum estimated by intrinsic functional connectivity",
+  "journal": "Journal of Neurophysiology",
+  "volume": "106",
+  "issue": "5",
+  "page": "2322-2345",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "sladky2011",
+  "doi": "10.1016/j.neuroimage.2011.06.078",
+  "status": "OK",
+  "exp_author": "Sladky",
+  "exp_year": "2011",
+  "cr_author": "Sladky",
+  "authors": "Sladky, Ronald; Friston, Karl J.; Tröstl, Jasmin; Cunnington, Ross; Moser, Ewald; Windischberger, Christian",
+  "years": [
+   2011
+  ],
+  "title": "Slice-timing effects and their correction in functional MRI",
+  "journal": "NeuroImage",
+  "volume": "58",
+  "issue": "2",
+  "page": "588-594",
+  "online": [
+   null
+  ],
+  "print": [
+   2011,
+   9
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "yarkoni2011",
+  "doi": "10.1038/nmeth.1635",
+  "status": "OK",
+  "exp_author": "Yarkoni",
+  "exp_year": "2011",
+  "cr_author": "Yarkoni",
+  "authors": "Yarkoni, Tal; Poldrack, Russell A; Nichols, Thomas E; Van Essen, David C; Wager, Tor D",
+  "years": [
+   2011
+  ],
+  "title": "Large-scale automated synthesis of human functional neuroimaging data",
+  "journal": "Nature Methods",
+  "volume": "8",
+  "issue": "8",
+  "page": "665-670",
+  "online": [
+   2011,
+   6,
+   26
+  ],
+  "print": [
+   2011,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2012csd",
+  "doi": "10.1016/j.neuroimage.2011.07.048",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2012",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.; Bastos, A.; Litvak, V.; Stephan, K.E.; Fries, P.; Moran, R.J.",
+  "years": [
+   2012
+  ],
+  "title": "DCM for complex-valued data: Cross-spectra, coherence and phase-delays",
+  "journal": "NeuroImage",
+  "volume": "59",
+  "issue": "1",
+  "page": "439-455",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "daunizeau2012",
+  "doi": "10.1016/j.neuroimage.2012.04.061",
+  "status": "OK",
+  "exp_author": "Daunizeau",
+  "exp_year": "2012",
+  "cr_author": "Daunizeau",
+  "authors": "Daunizeau, J.; Stephan, K.E.; Friston, K.J.",
+  "years": [
+   2012
+  ],
+  "title": "Stochastic dynamic causal modelling of fMRI data: Should we care about neural noise?",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "1",
+  "page": "464-481",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "lohmann2012",
+  "doi": "10.1016/j.neuroimage.2011.09.025",
+  "status": "OK",
+  "exp_author": "Lohmann",
+  "exp_year": "2012",
+  "cr_author": "Lohmann",
+  "authors": "Lohmann, Gabriele; Erfurth, Kerstin; Müller, Karsten; Turner, Robert",
+  "years": [
+   2012
+  ],
+  "title": "Critical comments on dynamic causal modelling",
+  "journal": "NeuroImage",
+  "volume": "59",
+  "issue": "3",
+  "page": "2322-2329",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "power2012",
+  "doi": "10.1016/j.neuroimage.2011.10.018",
+  "status": "OK",
+  "exp_author": "Power",
+  "exp_year": "2012",
+  "cr_author": "Power",
+  "authors": "Power, Jonathan D.; Barnes, Kelly A.; Snyder, Abraham Z.; Schlaggar, Bradley L.; Petersen, Steven E.",
+  "years": [
+   2012
+  ],
+  "title": "Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion",
+  "journal": "NeuroImage",
+  "volume": "59",
+  "issue": "3",
+  "page": "2142-2154",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "vandijk2012",
+  "doi": "10.1016/j.neuroimage.2011.07.044",
+  "status": "OK",
+  "exp_author": "Van Dijk",
+  "exp_year": "2012",
+  "cr_author": "Van Dijk",
+  "authors": "Van Dijk, Koene R.A.; Sabuncu, Mert R.; Buckner, Randy L.",
+  "years": [
+   2012
+  ],
+  "title": "The influence of head motion on intrinsic functional connectivity MRI",
+  "journal": "NeuroImage",
+  "volume": "59",
+  "issue": "1",
+  "page": "431-438",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "satterthwaite2012",
+  "doi": "10.1016/j.neuroimage.2011.12.063",
+  "status": "OK",
+  "exp_author": "Satterthwaite",
+  "exp_year": "2012",
+  "cr_author": "Satterthwaite",
+  "authors": "Satterthwaite, Theodore D.; Wolf, Daniel H.; Loughead, James; Ruparel, Kosha; Elliott, Mark A.; Hakonarson, Hakon; Gur, Ruben C.; Gur, Raquel E.",
+  "years": [
+   2012
+  ],
+  "title": "Impact of in-scanner head motion on multiple measures of functional connectivity: Relevance for studies of neurodevelopment in youth",
+  "journal": "NeuroImage",
+  "volume": "60",
+  "issue": "1",
+  "page": "623-632",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "setsompop2012",
+  "doi": "10.1002/mrm.23097",
+  "status": "OK",
+  "exp_author": "Setsompop",
+  "exp_year": "2012",
+  "cr_author": "Setsompop",
+  "authors": "Setsompop, Kawin; Gagoski, Borjan A.; Polimeni, Jonathan R.; Witzel, Thomas; Wedeen, Van J.; Wald, Lawrence L.",
+  "years": [
+   2011,
+   2012
+  ],
+  "title": "Blipped‐controlled aliasing in parallel imaging for simultaneous multislice echo planar imaging with reduced\n                    <i>g</i>\n                    ‐factor penalty",
+  "journal": "Magnetic Resonance in Medicine",
+  "volume": "67",
+  "issue": "5",
+  "page": "1210-1224",
+  "online": [
+   2011,
+   8,
+   19
+  ],
+  "print": [
+   2012,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kundu2012",
+  "doi": "10.1016/j.neuroimage.2011.12.028",
+  "status": "OK",
+  "exp_author": "Kundu",
+  "exp_year": "2012",
+  "cr_author": "Kundu",
+  "authors": "Kundu, Prantik; Inati, Souheil J.; Evans, Jennifer W.; Luh, Wen-Ming; Bandettini, Peter A.",
+  "years": [
+   2012
+  ],
+  "title": "Differentiating BOLD and non-BOLD signals in fMRI time series using multi-echo EPI",
+  "journal": "NeuroImage",
+  "volume": "60",
+  "issue": "3",
+  "page": "1759-1770",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "jenkinson2012",
+  "doi": "10.1016/j.neuroimage.2011.09.015",
+  "status": "OK",
+  "exp_author": "Jenkinson",
+  "exp_year": "2012",
+  "cr_author": "Jenkinson",
+  "authors": "Jenkinson, Mark; Beckmann, Christian F.; Behrens, Timothy E.J.; Woolrich, Mark W.; Smith, Stephen M.",
+  "years": [
+   2012
+  ],
+  "title": "FSL",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "782-790",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fischl2012",
+  "doi": "10.1016/j.neuroimage.2012.01.021",
+  "status": "OK",
+  "exp_author": "Fischl",
+  "exp_year": "2012",
+  "cr_author": "Fischl",
+  "authors": "Fischl, Bruce",
+  "years": [
+   2012
+  ],
+  "title": "FreeSurfer",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "774-781",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "craddock2012",
+  "doi": "10.1002/hbm.21333",
+  "status": "OK",
+  "exp_author": "Craddock",
+  "exp_year": "2012",
+  "cr_author": "Craddock",
+  "authors": "Craddock, R. Cameron; James, G.Andrew; Holtzheimer, Paul E.; Hu, Xiaoping P.; Mayberg, Helen S.",
+  "years": [
+   2011,
+   2012
+  ],
+  "title": "A whole brain fMRI atlas generated via spatially constrained spectral clustering",
+  "journal": "Human Brain Mapping",
+  "volume": "33",
+  "issue": "8",
+  "page": "1914-1928",
+  "online": [
+   2011,
+   7,
+   18
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "klein2012",
+  "doi": "10.3389/fnins.2012.00171",
+  "status": "OK",
+  "exp_author": "Klein",
+  "exp_year": "2012",
+  "cr_author": "Klein",
+  "authors": "Klein, Arno; Tourville, Jason",
+  "years": [
+   2012
+  ],
+  "title": "101 Labeled Brain Images and a Consistent Human Cortical Labeling Protocol",
+  "journal": "Frontiers in Neuroscience",
+  "volume": "6",
+  "issue": "",
+  "page": "",
+  "online": [
+   2012
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "choi2012",
+  "doi": "10.1152/jn.00270.2012",
+  "status": "OK",
+  "exp_author": "Choi",
+  "exp_year": "2012",
+  "cr_author": "Choi",
+  "authors": "Choi, Eun Young; Yeo, B. T. Thomas; Buckner, Randy L.",
+  "years": [
+   2012
+  ],
+  "title": "The organization of the human striatum estimated by intrinsic functional connectivity",
+  "journal": "Journal of Neurophysiology",
+  "volume": "108",
+  "issue": "8",
+  "page": "2242-2263",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   10,
+   15
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "evans2012",
+  "doi": "10.1016/j.neuroimage.2012.01.024",
+  "status": "OK",
+  "exp_author": "Evans",
+  "exp_year": "2012",
+  "cr_author": "Evans",
+  "authors": "Evans, Alan C.; Janke, Andrew L.; Collins, D. Louis; Baillet, Sylvain",
+  "years": [
+   2012
+  ],
+  "title": "Brain templates and atlases",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "911-922",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "vanessen2012",
+  "doi": "10.1093/cercor/bhr291",
+  "status": "OK",
+  "exp_author": "Van Essen",
+  "exp_year": "2012",
+  "cr_author": "Van Essen",
+  "authors": "Van Essen, D. C.; Glasser, M. F.; Dierker, D. L.; Harwell, J.; Coalson, T.",
+  "years": [
+   2011,
+   2012
+  ],
+  "title": "Parcellations and Hemispheric Asymmetries of Human Cerebral Cortex Analyzed on Surface-Based Atlases",
+  "journal": "Cerebral Cortex",
+  "volume": "22",
+  "issue": "10",
+  "page": "2241-2262",
+  "online": [
+   2011,
+   11,
+   2
+  ],
+  "print": [
+   2012,
+   10,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "hawrylycz2012",
+  "doi": "10.1038/nature11405",
+  "status": "OK",
+  "exp_author": "Hawrylycz",
+  "exp_year": "2012",
+  "cr_author": "Hawrylycz",
+  "authors": "Hawrylycz, Michael J.; Lein, Ed S.; Guillozet-Bongaarts, Angela L.; Shen, Elaine H.; Ng, Lydia; Miller, Jeremy A.; van de Lagemaat, Louie N.; Smith, Kimberly A.; Ebbert, Amanda; Riley, Zackery L.; Abajian, Chris; Beckmann, Christian F.; Bernard, Amy; Bertagnolli, Darren; Boe, Andrew F.; Cartagena, Preston M.; Chakravarty, M. Mallar; Chapin, Mike; Chong, Jimmy; Dalley, Rachel A.; Daly, Barry David; Dang, Chinh; Datta, Suvro; Dee, Nick; Dolbeare, Tim A.; Faber, Vance; Feng, David; Fowler, David R.; Goldy, Jeff; Gregor, Benjamin W.; Haradon, Zeb; Haynor, David R.; Hohmann, John G.; Horvath, Steve; Howard, Robert E.; Jeromin, Andreas; Jochim, Jayson M.; Kinnunen, Marty; Lau, Christopher; Lazarz, Evan T.; Lee, Changkyu; Lemon, Tracy A.; Li, Ling; Li, Yang; Morris, John A.; Overly, Caroline C.; Parker, Patrick D.; Parry, Sheana E.; Reding, Melissa; Royall, Joshua J.; Schulkin, Jay; Sequeira, Pedro Adolfo; Slaughterbeck, Clifford R.; Smith, Simon C.; Sodt, Andy J.; Sunkin, Susan M.; Swanson, Beryl E.; Vawter, Marquis P.; Williams, Derric; Wohnoutka, Paul; Zielke, H. Ronald; Geschwind, Daniel H.; Hof, Patrick R.; Smith, Stephen M.; Koch, Christof; Grant, Seth G. N.; Jones, Allan R.",
+  "years": [
+   2012
+  ],
+  "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+  "journal": "Nature",
+  "volume": "489",
+  "issue": "7416",
+  "page": "391-399",
+  "online": [
+   2012,
+   9,
+   19
+  ],
+  "print": [
+   2012,
+   9
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "whitfield2012",
+  "doi": "10.1089/brain.2012.0073",
+  "status": "OK",
+  "exp_author": "Whitfield-Gabrieli",
+  "exp_year": "2012",
+  "cr_author": "Whitfield-Gabrieli",
+  "authors": "Whitfield-Gabrieli, Susan; Nieto-Castanon, Alfonso",
+  "years": [
+   2012
+  ],
+  "title": "<i>Conn</i>\n                    : A Functional Connectivity Toolbox for Correlated and Anticorrelated Brain Networks",
+  "journal": "Brain Connectivity",
+  "volume": "2",
+  "issue": "3",
+  "page": "125-141",
+  "online": [
+   2012,
+   6,
+   1
+  ],
+  "print": [
+   2012,
+   6
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ashburner2012",
+  "doi": "10.1016/j.neuroimage.2011.10.025",
+  "status": "OK",
+  "exp_author": "Ashburner",
+  "exp_year": "2012",
+  "cr_author": "Ashburner",
+  "authors": "Ashburner, John",
+  "years": [
+   2012
+  ],
+  "title": "SPM: A history",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "791-800",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "cox2012",
+  "doi": "10.1016/j.neuroimage.2011.08.056",
+  "status": "OK",
+  "exp_author": "Cox",
+  "exp_year": "2012",
+  "cr_author": "Cox",
+  "authors": "Cox, Robert W.",
+  "years": [
+   2012
+  ],
+  "title": "AFNI: What a long strange trip it's been",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "743-747",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "bandettini2012",
+  "doi": "10.1016/j.neuroimage.2012.04.026",
+  "status": "OK",
+  "exp_author": "Bandettini",
+  "exp_year": "2012",
+  "cr_author": "Bandettini",
+  "authors": "Bandettini, Peter A.",
+  "years": [
+   2012
+  ],
+  "title": "Twenty years of functional MRI: The science and the stories",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "575-588",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kwong2012",
+  "doi": "10.1016/j.neuroimage.2011.07.089",
+  "status": "OK",
+  "exp_author": "Kwong",
+  "exp_year": "2012",
+  "cr_author": "Kwong",
+  "authors": "Kwong, Kenneth K.",
+  "years": [
+   2012
+  ],
+  "title": "Record of a single fMRI experiment in May of 1991",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "610-612",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ogawa2012",
+  "doi": "10.1016/j.neuroimage.2012.01.091",
+  "status": "OK",
+  "exp_author": "Ogawa",
+  "exp_year": "2012",
+  "cr_author": "Ogawa",
+  "authors": "Ogawa, Seiji",
+  "years": [
+   2012
+  ],
+  "title": "Finding the BOLD effect in brain images",
+  "journal": "NeuroImage",
+  "volume": "62",
+  "issue": "2",
+  "page": "608-609",
+  "online": [
+   null
+  ],
+  "print": [
+   2012,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "seghier2013",
+  "doi": "10.1016/j.neuroimage.2012.12.005",
+  "status": "OK",
+  "exp_author": "Seghier",
+  "exp_year": "2013",
+  "cr_author": "Seghier",
+  "authors": "Seghier, Mohamed L.; Friston, Karl J.",
+  "years": [
+   2013
+  ],
+  "title": "Network discovery with large DCMs",
+  "journal": "NeuroImage",
+  "volume": "68",
+  "issue": "",
+  "page": "181-191",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2013gc",
+  "doi": "10.1016/j.conb.2012.11.010",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2013",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl; Moran, Rosalyn; Seth, Anil K",
+  "years": [
+   2013
+  ],
+  "title": "Analysing connectivity with Granger causality and dynamic causal modelling",
+  "journal": "Current Opinion in Neurobiology",
+  "volume": "23",
+  "issue": "2",
+  "page": "172-178",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kahan2013",
+  "doi": "10.1016/j.neuroimage.2013.07.008",
+  "status": "OK",
+  "exp_author": "Kahan",
+  "exp_year": "2013",
+  "cr_author": "Kahan",
+  "authors": "Kahan, Joshua; Foltynie, Tom",
+  "years": [
+   2013
+  ],
+  "title": "Understanding DCM: Ten simple rules for the clinician",
+  "journal": "NeuroImage",
+  "volume": "83",
+  "issue": "",
+  "page": "542-549",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "satterthwaite2013",
+  "doi": "10.1016/j.neuroimage.2012.08.052",
+  "status": "OK",
+  "exp_author": "Satterthwaite",
+  "exp_year": "2013",
+  "cr_author": "Satterthwaite",
+  "authors": "Satterthwaite, Theodore D.; Elliott, Mark A.; Gerraty, Raphael T.; Ruparel, Kosha; Loughead, James; Calkins, Monica E.; Eickhoff, Simon B.; Hakonarson, Hakon; Gur, Ruben C.; Gur, Raquel E.; Wolf, Daniel H.",
+  "years": [
+   2013
+  ],
+  "title": "An improved framework for confound regression and filtering for control of motion artifact in the preprocessing of resting-state functional connectivity data",
+  "journal": "NeuroImage",
+  "volume": "64",
+  "issue": "",
+  "page": "240-256",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "glasser2013",
+  "doi": "10.1016/j.neuroimage.2013.04.127",
+  "status": "OK",
+  "exp_author": "Glasser",
+  "exp_year": "2013",
+  "cr_author": "Glasser",
+  "authors": "Glasser, Matthew F.; Sotiropoulos, Stamatios N.; Wilson, J. Anthony; Coalson, Timothy S.; Fischl, Bruce; Andersson, Jesper L.; Xu, Junqian; Jbabdi, Saad; Webster, Matthew; Polimeni, Jonathan R.; Van Essen, David C.; Jenkinson, Mark",
+  "years": [
+   2013
+  ],
+  "title": "The minimal preprocessing pipelines for the Human Connectome Project",
+  "journal": "NeuroImage",
+  "volume": "80",
+  "issue": "",
+  "page": "105-124",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "vanessen2013",
+  "doi": "10.1016/j.neuroimage.2013.05.041",
+  "status": "OK",
+  "exp_author": "Van Essen",
+  "exp_year": "2013",
+  "cr_author": "Van Essen",
+  "authors": "Van Essen, David C.; Smith, Stephen M.; Barch, Deanna M.; Behrens, Timothy E.J.; Yacoub, Essa; Ugurbil, Kamil",
+  "years": [
+   2013
+  ],
+  "title": "The WU-Minn Human Connectome Project: An overview",
+  "journal": "NeuroImage",
+  "volume": "80",
+  "issue": "",
+  "page": "62-79",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "hutchison2013",
+  "doi": "10.1016/j.neuroimage.2013.05.079",
+  "status": "OK",
+  "exp_author": "Hutchison",
+  "exp_year": "2013",
+  "cr_author": "Hutchison",
+  "authors": "Hutchison, R. Matthew; Womelsdorf, Thilo; Allen, Elena A.; Bandettini, Peter A.; Calhoun, Vince D.; Corbetta, Maurizio; Della Penna, Stefania; Duyn, Jeff H.; Glover, Gary H.; Gonzalez-Castillo, Javier; Handwerker, Daniel A.; Keilholz, Shella; Kiviniemi, Vesa; Leopold, David A.; de Pasquale, Francesco; Sporns, Olaf; Walter, Martin; Chang, Catie",
+  "years": [
+   2013
+  ],
+  "title": "Dynamic functional connectivity: Promise, issues, and interpretations",
+  "journal": "NeuroImage",
+  "volume": "80",
+  "issue": "",
+  "page": "360-378",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "amunts2013",
+  "doi": "10.1126/science.1235381",
+  "status": "OK",
+  "exp_author": "Amunts",
+  "exp_year": "2013",
+  "cr_author": "Amunts",
+  "authors": "Amunts, Katrin; Lepage, Claude; Borgeat, Louis; Mohlberg, Hartmut; Dickscheid, Timo; Rousseau, Marc-Étienne; Bludau, Sebastian; Bazin, Pierre-Louis; Lewis, Lindsay B.; Oros-Peusquens, Ana-Maria; Shah, Nadim J.; Lippert, Thomas; Zilles, Karl; Evans, Alan C.",
+  "years": [
+   2013
+  ],
+  "title": "BigBrain: An Ultrahigh-Resolution 3D Human Brain Model",
+  "journal": "Science",
+  "volume": "340",
+  "issue": "6139",
+  "page": "1472-1475",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   6,
+   21
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "shen2013",
+  "doi": "10.1016/j.neuroimage.2013.05.081",
+  "status": "OK",
+  "exp_author": "Shen",
+  "exp_year": "2013",
+  "cr_author": "Shen",
+  "authors": "Shen, X.; Tokoglu, F.; Papademetris, X.; Constable, R.T.",
+  "years": [
+   2013
+  ],
+  "title": "Groupwise whole-brain parcellation from resting-state fMRI data for network node identification",
+  "journal": "NeuroImage",
+  "volume": "82",
+  "issue": "",
+  "page": "403-415",
+  "online": [
+   null
+  ],
+  "print": [
+   2013,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "poldrack2013",
+  "doi": "10.3389/fninf.2013.00012",
+  "status": "OK",
+  "exp_author": "Poldrack",
+  "exp_year": "2013",
+  "cr_author": "Poldrack",
+  "authors": "Poldrack, Russell A.; Barch, Deanna M.; Mitchell, Jason P.; Wager, Tor D.; Wagner, Anthony D.; Devlin, Joseph T.; Cumba, Chad; Koyejo, Oluwasanmi; Milham, Michael P.",
+  "years": [
+   2013
+  ],
+  "title": "Toward open sharing of task-based fMRI data: the OpenfMRI project",
+  "journal": "Frontiers in Neuroinformatics",
+  "volume": "7",
+  "issue": "",
+  "page": "",
+  "online": [
+   2013
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2014spdcm",
+  "doi": "10.1016/j.neuroimage.2013.12.009",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2014",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.; Kahan, Joshua; Biswal, Bharat; Razi, Adeel",
+  "years": [
+   2014
+  ],
+  "title": "A DCM for resting state fMRI",
+  "journal": "NeuroImage",
+  "volume": "94",
+  "issue": "",
+  "page": "396-407",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2014nodes",
+  "doi": "10.1016/j.neuroimage.2014.05.056",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2014",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.; Kahan, Joshua; Razi, Adeel; Stephan, Klaas Enno; Sporns, Olaf",
+  "years": [
+   2014
+  ],
+  "title": "On nodes and modes in resting state fMRI",
+  "journal": "NeuroImage",
+  "volume": "99",
+  "issue": "",
+  "page": "533-547",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "di2014",
+  "doi": "10.1016/j.neuroimage.2013.07.071",
+  "status": "OK",
+  "exp_author": "Di",
+  "exp_year": "2014",
+  "cr_author": "Di",
+  "authors": "Di, Xin; Biswal, Bharat B.",
+  "years": [
+   2014
+  ],
+  "title": "Identifying the default mode network structure using dynamic causal modeling on resting-state functional magnetic resonance imaging",
+  "journal": "NeuroImage",
+  "volume": "86",
+  "issue": "",
+  "page": "53-59",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "rigoux2014",
+  "doi": "10.1016/j.neuroimage.2013.08.065",
+  "status": "OK",
+  "exp_author": "Rigoux",
+  "exp_year": "2014",
+  "cr_author": "Rigoux",
+  "authors": "Rigoux, L.; Stephan, K.E.; Friston, K.J.; Daunizeau, J.",
+  "years": [
+   2014
+  ],
+  "title": "Bayesian model selection for group studies — Revisited",
+  "journal": "NeuroImage",
+  "volume": "84",
+  "issue": "",
+  "page": "971-985",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "power2014",
+  "doi": "10.1016/j.neuroimage.2013.08.048",
+  "status": "OK",
+  "exp_author": "Power",
+  "exp_year": "2014",
+  "cr_author": "Power",
+  "authors": "Power, Jonathan D.; Mitra, Anish; Laumann, Timothy O.; Snyder, Abraham Z.; Schlaggar, Bradley L.; Petersen, Steven E.",
+  "years": [
+   2014
+  ],
+  "title": "Methods to detect, characterize, and remove motion artifact in resting state fMRI",
+  "journal": "NeuroImage",
+  "volume": "84",
+  "issue": "",
+  "page": "320-341",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "salimi2014",
+  "doi": "10.1016/j.neuroimage.2013.11.046",
+  "status": "OK",
+  "exp_author": "Salimi-Khorshidi",
+  "exp_year": "2014",
+  "cr_author": "Salimi-Khorshidi",
+  "authors": "Salimi-Khorshidi, Gholamreza; Douaud, Gwenaëlle; Beckmann, Christian F.; Glasser, Matthew F.; Griffanti, Ludovica; Smith, Stephen M.",
+  "years": [
+   2014
+  ],
+  "title": "Automatic denoising of functional MRI data: Combining independent component analysis and hierarchical fusion of classifiers",
+  "journal": "NeuroImage",
+  "volume": "90",
+  "issue": "",
+  "page": "449-468",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "griffanti2014",
+  "doi": "10.1016/j.neuroimage.2014.03.034",
+  "status": "OK",
+  "exp_author": "Griffanti",
+  "exp_year": "2014",
+  "cr_author": "Griffanti",
+  "authors": "Griffanti, Ludovica; Salimi-Khorshidi, Gholamreza; Beckmann, Christian F.; Auerbach, Edward J.; Douaud, Gwenaëlle; Sexton, Claire E.; Zsoldos, Enikő; Ebmeier, Klaus P.; Filippini, Nicola; Mackay, Clare E.; Moeller, Steen; Xu, Junqian; Yacoub, Essa; Baselli, Giuseppe; Ugurbil, Kamil; Miller, Karla L.; Smith, Stephen M.",
+  "years": [
+   2014
+  ],
+  "title": "ICA-based artefact removal and accelerated fMRI acquisition for improved resting state network imaging",
+  "journal": "NeuroImage",
+  "volume": "95",
+  "issue": "",
+  "page": "232-247",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "abraham2014",
+  "doi": "10.3389/fninf.2014.00014",
+  "status": "OK",
+  "exp_author": "Abraham",
+  "exp_year": "2014",
+  "cr_author": "Abraham",
+  "authors": "Abraham, Alexandre; Pedregosa, Fabian; Eickenberg, Michael; Gervais, Philippe; Mueller, Andreas; Kossaifi, Jean; Gramfort, Alexandre; Thirion, Bertrand; Varoquaux, Gaël",
+  "years": [
+   2014
+  ],
+  "title": "Machine learning for neuroimaging with scikit-learn",
+  "journal": "Frontiers in Neuroinformatics",
+  "volume": "8",
+  "issue": "",
+  "page": "",
+  "online": [
+   2014
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "robinson2014",
+  "doi": "10.1016/j.neuroimage.2014.05.069",
+  "status": "OK",
+  "exp_author": "Robinson",
+  "exp_year": "2014",
+  "cr_author": "Robinson",
+  "authors": "Robinson, Emma C.; Jbabdi, Saad; Glasser, Matthew F.; Andersson, Jesper; Burgess, Gregory C.; Harms, Michael P.; Smith, Stephen M.; Van Essen, David C.; Jenkinson, Mark",
+  "years": [
+   2014
+  ],
+  "title": "MSM: A new flexible framework for Multimodal Surface Matching",
+  "journal": "NeuroImage",
+  "volume": "100",
+  "issue": "",
+  "page": "414-426",
+  "online": [
+   null
+  ],
+  "print": [
+   2014,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "razi2015",
+  "doi": "10.1016/j.neuroimage.2014.11.027",
+  "status": "OK",
+  "exp_author": "Razi",
+  "exp_year": "2015",
+  "cr_author": "Razi",
+  "authors": "Razi, Adeel; Kahan, Joshua; Rees, Geraint; Friston, Karl J.",
+  "years": [
+   2015
+  ],
+  "title": "Construct validation of a DCM for resting state fMRI",
+  "journal": "NeuroImage",
+  "volume": "106",
+  "issue": "",
+  "page": "1-14",
+  "online": [
+   null
+  ],
+  "print": [
+   2015,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "havlicek2015",
+  "doi": "10.1016/j.neuroimage.2015.07.078",
+  "status": "OK",
+  "exp_author": "Havlicek",
+  "exp_year": "2015",
+  "cr_author": "Havlicek",
+  "authors": "Havlicek, Martin; Roebroeck, Alard; Friston, Karl; Gardumi, Anna; Ivanov, Dimo; Uludag, Kamil",
+  "years": [
+   2015
+  ],
+  "title": "Physiologically informed dynamic causal modeling of fMRI data",
+  "journal": "NeuroImage",
+  "volume": "122",
+  "issue": "",
+  "page": "355-372",
+  "online": [
+   null
+  ],
+  "print": [
+   2015,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "pruim2015",
+  "doi": "10.1016/j.neuroimage.2015.02.064",
+  "status": "OK",
+  "exp_author": "Pruim",
+  "exp_year": "2015",
+  "cr_author": "Pruim",
+  "authors": "Pruim, Raimon H.R.; Mennes, Maarten; van Rooij, Daan; Llera, Alberto; Buitelaar, Jan K.; Beckmann, Christian F.",
+  "years": [
+   2015
+  ],
+  "title": "ICA-AROMA: A robust ICA-based strategy for removing motion artifacts from fMRI data",
+  "journal": "NeuroImage",
+  "volume": "112",
+  "issue": "",
+  "page": "267-277",
+  "online": [
+   null
+  ],
+  "print": [
+   2015,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "rolls2015",
+  "doi": "10.1016/j.neuroimage.2015.07.075",
+  "status": "OK",
+  "exp_author": "Rolls",
+  "exp_year": "2015",
+  "cr_author": "Rolls",
+  "authors": "Rolls, Edmund T.; Joliot, Marc; Tzourio-Mazoyer, Nathalie",
+  "years": [
+   2015
+  ],
+  "title": "Implementation of a new parcellation of the orbitofrontal cortex in the automated anatomical labeling atlas",
+  "journal": "NeuroImage",
+  "volume": "122",
+  "issue": "",
+  "page": "1-5",
+  "online": [
+   null
+  ],
+  "print": [
+   2015,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "bianciardi2015",
+  "doi": "10.1089/brain.2015.0347",
+  "status": "OK",
+  "exp_author": "Bianciardi",
+  "exp_year": "2015",
+  "cr_author": "Bianciardi",
+  "authors": "Bianciardi, Marta; Toschi, Nicola; Edlow, Brian L.; Eichner, Cornelius; Setsompop, Kawin; Polimeni, Jonathan R.; Brown, Emery N.; Kinney, Hannah C.; Rosen, Bruce R.; Wald, Lawrence L.",
+  "years": [
+   2015
+  ],
+  "title": "Toward an\n                    <i>In Vivo</i>\n                    Neuroimaging Template of Human Brainstem Nuclei of the Ascending Arousal, Autonomic, and Motor Systems",
+  "journal": "Brain Connectivity",
+  "volume": "5",
+  "issue": "10",
+  "page": "597-607",
+  "online": [
+   null
+  ],
+  "print": [
+   2015,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "seth2015",
+  "doi": "10.1523/JNEUROSCI.4399-14.2015",
+  "status": "OK",
+  "exp_author": "Seth",
+  "exp_year": "2015",
+  "cr_author": "Seth",
+  "authors": "Seth, Anil K.; Barrett, Adam B.; Barnett, Lionel",
+  "years": [
+   2015
+  ],
+  "title": "Granger Causality Analysis in Neuroscience and Neuroimaging",
+  "journal": "The Journal of Neuroscience",
+  "volume": "35",
+  "issue": "8",
+  "page": "3293-3297",
+  "online": [
+   2015,
+   2,
+   25
+  ],
+  "print": [
+   2015,
+   2,
+   25
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2016peb",
+  "doi": "10.1016/j.neuroimage.2015.11.015",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2016",
+  "cr_author": "Friston",
+  "authors": "Friston, Karl J.; Litvak, Vladimir; Oswal, Ashwini; Razi, Adeel; Stephan, Klaas E.; van Wijk, Bernadette C.M.; Ziegler, Gabriel; Zeidman, Peter",
+  "years": [
+   2016
+  ],
+  "title": "Bayesian model reduction and empirical Bayes for group (DCM) studies",
+  "journal": "NeuroImage",
+  "volume": "128",
+  "issue": "",
+  "page": "413-431",
+  "online": [
+   null
+  ],
+  "print": [
+   2016,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "sharaev2016",
+  "doi": "10.3389/fnhum.2016.00014",
+  "status": "OK",
+  "exp_author": "Sharaev",
+  "exp_year": "2016",
+  "cr_author": "Sharaev",
+  "authors": "Sharaev, Maksim G.; Zavyalova, Viktoria V.; Ushakov, Vadim L.; Kartashov, Sergey I.; Velichkovsky, Boris M.",
+  "years": [
+   2016
+  ],
+  "title": "Effective Connectivity within the Default Mode Network: Dynamic Causal Modeling of Resting-State fMRI Data",
+  "journal": "Frontiers in Human Neuroscience",
+  "volume": "10",
+  "issue": "",
+  "page": "",
+  "online": [
+   2016,
+   2,
+   1
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "gilson2016",
+  "doi": "10.1371/journal.pcbi.1004762",
+  "status": "OK",
+  "exp_author": "Gilson",
+  "exp_year": "2016",
+  "cr_author": "Gilson",
+  "authors": "Gilson, Matthieu; Moreno-Bote, Ruben; Ponce-Alvarez, Adrián; Ritter, Petra; Deco, Gustavo",
+  "years": [
+   2016
+  ],
+  "title": "Estimation of Directed Effective Connectivity from fMRI Functional Connectivity Hints at Asymmetries of Cortical Connectome",
+  "journal": "PLOS Computational Biology",
+  "volume": "12",
+  "issue": "3",
+  "page": "e1004762",
+  "online": [
+   2016,
+   3,
+   16
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "eklund2016",
+  "doi": "10.1073/pnas.1602413113",
+  "status": "OK",
+  "exp_author": "Eklund",
+  "exp_year": "2016",
+  "cr_author": "Eklund",
+  "authors": "Eklund, Anders; Nichols, Thomas E.; Knutsson, Hans",
+  "years": [
+   2016
+  ],
+  "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "113",
+  "issue": "28",
+  "page": "7900-7905",
+  "online": [
+   2016,
+   6,
+   28
+  ],
+  "print": [
+   2016,
+   7,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "gorgolewski2016",
+  "doi": "10.1038/sdata.2016.44",
+  "status": "OK",
+  "exp_author": "Gorgolewski",
+  "exp_year": "2016",
+  "cr_author": "Gorgolewski",
+  "authors": "Gorgolewski, Krzysztof J.; Auer, Tibor; Calhoun, Vince D.; Craddock, R. Cameron; Das, Samir; Duff, Eugene P.; Flandin, Guillaume; Ghosh, Satrajit S.; Glatard, Tristan; Halchenko, Yaroslav O.; Handwerker, Daniel A.; Hanke, Michael; Keator, David; Li, Xiangrui; Michael, Zachary; Maumet, Camille; Nichols, B. Nolan; Nichols, Thomas E.; Pellman, John; Poline, Jean-Baptiste; Rokem, Ariel; Schaefer, Gunnar; Sochat, Vanessa; Triplett, William; Turner, Jessica A.; Varoquaux, Gaël; Poldrack, Russell A.",
+  "years": [
+   2016
+  ],
+  "title": "The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments",
+  "journal": "Scientific Data",
+  "volume": "3",
+  "issue": "1",
+  "page": "",
+  "online": [
+   2016,
+   6,
+   21
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "poldrack2016",
+  "doi": "10.1038/sdata.2016.110",
+  "status": "OK",
+  "exp_author": "Poldrack",
+  "exp_year": "2016",
+  "cr_author": "Poldrack",
+  "authors": "Poldrack, R.A.; Congdon, E.; Triplett, W.; Gorgolewski, K.J.; Karlsgodt, K.H.; Mumford, J.A.; Sabb, F.W.; Freimer, N.B.; London, E.D.; Cannon, T.D.; Bilder, R.M.",
+  "years": [
+   2016
+  ],
+  "title": "A phenome-wide examination of neural and cognitive function",
+  "journal": "Scientific Data",
+  "volume": "3",
+  "issue": "1",
+  "page": "",
+  "online": [
+   2016,
+   12,
+   6
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "glasser2016",
+  "doi": "10.1038/nature18933",
+  "status": "OK",
+  "exp_author": "Glasser",
+  "exp_year": "2016",
+  "cr_author": "Glasser",
+  "authors": "Glasser, Matthew F.; Coalson, Timothy S.; Robinson, Emma C.; Hacker, Carl D.; Harwell, John; Yacoub, Essa; Ugurbil, Kamil; Andersson, Jesper; Beckmann, Christian F.; Jenkinson, Mark; Smith, Stephen M.; Van Essen, David C.",
+  "years": [
+   2016
+  ],
+  "title": "A multi-modal parcellation of human cerebral cortex",
+  "journal": "Nature",
+  "volume": "536",
+  "issue": "7615",
+  "page": "171-178",
+  "online": [
+   2016,
+   7,
+   20
+  ],
+  "print": [
+   2016,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "fan2016",
+  "doi": "10.1093/cercor/bhw157",
+  "status": "OK",
+  "exp_author": "Fan",
+  "exp_year": "2016",
+  "cr_author": "Fan",
+  "authors": "Fan, Lingzhong; Li, Hai; Zhuo, Junjie; Zhang, Yu; Wang, Jiaojian; Chen, Liangfu; Yang, Zhengyi; Chu, Congying; Xie, Sangma; Laird, Angela R.; Fox, Peter T.; Eickhoff, Simon B.; Yu, Chunshui; Jiang, Tianzi",
+  "years": [
+   2016
+  ],
+  "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+  "journal": "Cerebral Cortex",
+  "volume": "26",
+  "issue": "8",
+  "page": "3508-3526",
+  "online": [
+   2016,
+   5,
+   26
+  ],
+  "print": [
+   2016,
+   8
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "gordon2016",
+  "doi": "10.1093/cercor/bhu239",
+  "status": "OK",
+  "exp_author": "Gordon",
+  "exp_year": "2016",
+  "cr_author": "Gordon",
+  "authors": "Gordon, Evan M.; Laumann, Timothy O.; Adeyemo, Babatunde; Huckins, Jeremy F.; Kelley, William M.; Petersen, Steven E.",
+  "years": [
+   2014,
+   2016
+  ],
+  "title": "Generation and Evaluation of a Cortical Area Parcellation from Resting-State Correlations",
+  "journal": "Cerebral Cortex",
+  "volume": "26",
+  "issue": "1",
+  "page": "288-303",
+  "online": [
+   2014,
+   10,
+   14
+  ],
+  "print": [
+   2016,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ding2016",
+  "doi": "10.1002/cne.24080",
+  "status": "OK",
+  "exp_author": "Ding",
+  "exp_year": "2016",
+  "cr_author": "Ding",
+  "authors": "Ding, Song‐Lin; Royall, Joshua J.; Sunkin, Susan M.; Ng, Lydia; Facer, Benjamin A.C.; Lesnar, Phil; Guillozet‐Bongaarts, Angie; McMurray, Bergen; Szafer, Aaron; Dolbeare, Tim A.; Stevens, Allison; Tirrell, Lee; Benner, Thomas; Caldejon, Shiella; Dalley, Rachel A.; Dee, Nick; Lau, Christopher; Nyhus, Julie; Reding, Melissa; Riley, Zackery L.; Sandman, David; Shen, Elaine; van der Kouwe, Andre; Varjabedian, Ani; Write, Michelle; Zollei, Lilla; Dang, Chinh; Knowles, James A.; Koch, Christof; Phillips, John W.; Sestan, Nenad; Wohnoutka, Paul; Zielke, H. Ronald; Hohmann, John G.; Jones, Allan R.; Bernard, Amy; Hawrylycz, Michael J.; Hof, Patrick R.; Fischl, Bruce; Lein, Ed S.",
+  "years": [
+   2016
+  ],
+  "title": "Comprehensive cellular‐resolution atlas of the adult human brain",
+  "journal": "Journal of Comparative Neurology",
+  "volume": "524",
+  "issue": "16",
+  "page": "3127-3481",
+  "online": [
+   2016,
+   9,
+   15
+  ],
+  "print": [
+   2016,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "razi2017",
+  "doi": "10.1162/NETN_a_00015",
+  "status": "OK",
+  "exp_author": "Razi",
+  "exp_year": "2017",
+  "cr_author": "Razi",
+  "authors": "Razi, Adeel; Seghier, Mohamed L.; Zhou, Yuan; McColgan, Peter; Zeidman, Peter; Park, Hae-Jeong; Sporns, Olaf; Rees, Geraint; Friston, Karl J.",
+  "years": [
+   2017
+  ],
+  "title": "Large-scale DCMs for resting-state fMRI",
+  "journal": "Network Neuroscience",
+  "volume": "1",
+  "issue": "3",
+  "page": "222-241",
+  "online": [
+   null
+  ],
+  "print": [
+   2017,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "frassle2017",
+  "doi": "10.1016/j.neuroimage.2017.02.090",
+  "status": "OK",
+  "exp_author": "Frässle",
+  "exp_year": "2017",
+  "cr_author": "Frässle",
+  "authors": "Frässle, Stefan; Lomakina, Ekaterina I.; Razi, Adeel; Friston, Karl J.; Buhmann, Joachim M.; Stephan, Klaas E.",
+  "years": [
+   2017
+  ],
+  "title": "Regression DCM for fMRI",
+  "journal": "NeuroImage",
+  "volume": "155",
+  "issue": "",
+  "page": "406-421",
+  "online": [
+   null
+  ],
+  "print": [
+   2017,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kasper2017",
+  "doi": "10.1016/j.jneumeth.2016.10.019",
+  "status": "OK",
+  "exp_author": "Kasper",
+  "exp_year": "2017",
+  "cr_author": "Kasper",
+  "authors": "Kasper, Lars; Bollmann, Steffen; Diaconescu, Andreea O.; Hutton, Chloe; Heinzle, Jakob; Iglesias, Sandra; Hauser, Tobias U.; Sebold, Miriam; Manjaly, Zina-Mary; Pruessmann, Klaas P.; Stephan, Klaas E.",
+  "years": [
+   2017
+  ],
+  "title": "The PhysIO Toolbox for Modeling Physiological Noise in fMRI Data",
+  "journal": "Journal of Neuroscience Methods",
+  "volume": "276",
+  "issue": "",
+  "page": "56-72",
+  "online": [
+   null
+  ],
+  "print": [
+   2017,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ciric2017",
+  "doi": "10.1016/j.neuroimage.2017.03.020",
+  "status": "OK",
+  "exp_author": "Ciric",
+  "exp_year": "2017",
+  "cr_author": "Ciric",
+  "authors": "Ciric, Rastko; Wolf, Daniel H.; Power, Jonathan D.; Roalf, David R.; Baum, Graham L.; Ruparel, Kosha; Shinohara, Russell T.; Elliott, Mark A.; Eickhoff, Simon B.; Davatzikos, Christos; Gur, Ruben C.; Gur, Raquel E.; Bassett, Danielle S.; Satterthwaite, Theodore D.",
+  "years": [
+   2017
+  ],
+  "title": "Benchmarking of participant-level confound regression strategies for the control of motion artifact in studies of functional connectivity",
+  "journal": "NeuroImage",
+  "volume": "154",
+  "issue": "",
+  "page": "174-187",
+  "online": [
+   null
+  ],
+  "print": [
+   2017,
+   7
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "poldrack2017",
+  "doi": "10.1038/nrn.2016.167",
+  "status": "OK",
+  "exp_author": "Poldrack",
+  "exp_year": "2017",
+  "cr_author": "Poldrack",
+  "authors": "Poldrack, Russell A.; Baker, Chris I.; Durnez, Joke; Gorgolewski, Krzysztof J.; Matthews, Paul M.; Munafò, Marcus R.; Nichols, Thomas E.; Poline, Jean-Baptiste; Vul, Edward; Yarkoni, Tal",
+  "years": [
+   2017
+  ],
+  "title": "Scanning the horizon: towards transparent and reproducible neuroimaging research",
+  "journal": "Nature Reviews Neuroscience",
+  "volume": "18",
+  "issue": "2",
+  "page": "115-126",
+  "online": [
+   2017,
+   1,
+   5
+  ],
+  "print": [
+   2017,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "gorgolewski2017",
+  "doi": "10.12688/f1000research.11964.2",
+  "status": "OK",
+  "exp_author": "Gorgolewski",
+  "exp_year": "2017",
+  "cr_author": "Gorgolewski",
+  "authors": "Gorgolewski, Krzysztof J.; Durnez, Joke; Poldrack, Russell A.",
+  "years": [
+   2017
+  ],
+  "title": "Preprocessed Consortium for Neuropsychiatric Phenomics dataset",
+  "journal": "F1000Research",
+  "volume": "6",
+  "issue": "",
+  "page": "1262",
+  "online": [
+   2017,
+   9,
+   22
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "almgren2018",
+  "doi": "10.1016/j.neuroimage.2018.08.053",
+  "status": "OK",
+  "exp_author": "Almgren",
+  "exp_year": "2018",
+  "cr_author": "Almgren",
+  "authors": "Almgren, Hannes; Van de Steen, Frederik; Kühn, Simone; Razi, Adeel; Friston, Karl; Marinazzo, Daniele",
+  "years": [
+   2018
+  ],
+  "title": "Variability and reliability of effective connectivity within the core default mode network: A multi-site longitudinal spectral DCM study",
+  "journal": "NeuroImage",
+  "volume": "183",
+  "issue": "",
+  "page": "757-768",
+  "online": [
+   null
+  ],
+  "print": [
+   2018,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "parkes2018",
+  "doi": "10.1016/j.neuroimage.2017.12.073",
+  "status": "OK",
+  "exp_author": "Parkes",
+  "exp_year": "2018",
+  "cr_author": "Parkes",
+  "authors": "Parkes, Linden; Fulcher, Ben; Yücel, Murat; Fornito, Alex",
+  "years": [
+   2018
+  ],
+  "title": "An evaluation of the efficacy, reliability, and sensitivity of motion correction strategies for resting-state functional MRI",
+  "journal": "NeuroImage",
+  "volume": "171",
+  "issue": "",
+  "page": "415-436",
+  "online": [
+   null
+  ],
+  "print": [
+   2018,
+   5
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "schaefer2018",
+  "doi": "10.1093/cercor/bhx179",
+  "status": "OK",
+  "exp_author": "Schaefer",
+  "exp_year": "2018",
+  "cr_author": "Schaefer",
+  "authors": "Schaefer, Alexander; Kong, Ru; Gordon, Evan M; Laumann, Timothy O; Zuo, Xi-Nian; Holmes, Avram J; Eickhoff, Simon B; Yeo, B T Thomas",
+  "years": [
+   2017,
+   2018
+  ],
+  "title": "Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI",
+  "journal": "Cerebral Cortex",
+  "volume": "28",
+  "issue": "9",
+  "page": "3095-3114",
+  "online": [
+   2017,
+   7,
+   18
+  ],
+  "print": [
+   2018,
+   9,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "eickhoff2018",
+  "doi": "10.1038/s41583-018-0071-7",
+  "status": "OK",
+  "exp_author": "Eickhoff",
+  "exp_year": "2018",
+  "cr_author": "Eickhoff",
+  "authors": "Eickhoff, Simon B.; Yeo, B. T. Thomas; Genon, Sarah",
+  "years": [
+   2018
+  ],
+  "title": "Imaging-based parcellations of the human brain",
+  "journal": "Nature Reviews Neuroscience",
+  "volume": "19",
+  "issue": "11",
+  "page": "672-686",
+  "online": [
+   2018,
+   10,
+   9
+  ],
+  "print": [
+   2018,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "arslan2018",
+  "doi": "10.1016/j.neuroimage.2017.04.014",
+  "status": "OK",
+  "exp_author": "Arslan",
+  "exp_year": "2018",
+  "cr_author": "Arslan",
+  "authors": "Arslan, Salim; Ktena, Sofia Ira; Makropoulos, Antonios; Robinson, Emma C.; Rueckert, Daniel; Parisot, Sarah",
+  "years": [
+   2018
+  ],
+  "title": "Human brain mapping: A systematic comparison of parcellation methods for the human cerebral cortex",
+  "journal": "NeuroImage",
+  "volume": "170",
+  "issue": "",
+  "page": "5-30",
+  "online": [
+   null
+  ],
+  "print": [
+   2018,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "pauli2018",
+  "doi": "10.1038/sdata.2018.63",
+  "status": "OK",
+  "exp_author": "Pauli",
+  "exp_year": "2018",
+  "cr_author": "Pauli",
+  "authors": "Pauli, Wolfgang M.; Nili, Amanda N.; Tyszka, J. Michael",
+  "years": [
+   2018
+  ],
+  "title": "A high-resolution probabilistic in vivo atlas of human subcortical brain nuclei",
+  "journal": "Scientific Data",
+  "volume": "5",
+  "issue": "1",
+  "page": "",
+  "online": [
+   2018,
+   4,
+   17
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ewert2018",
+  "doi": "10.1016/j.neuroimage.2017.05.015",
+  "status": "OK",
+  "exp_author": "Ewert",
+  "exp_year": "2018",
+  "cr_author": "Ewert",
+  "authors": "Ewert, Siobhan; Plettig, Philip; Li, Ningfei; Chakravarty, M. Mallar; Collins, D. Louis; Herrington, Todd M.; Kühn, Andrea A.; Horn, Andreas",
+  "years": [
+   2018
+  ],
+  "title": "Toward defining deep brain stimulation targets in MNI space: A subcortical atlas based on multimodal MRI, histology and structural connectivity",
+  "journal": "NeuroImage",
+  "volume": "170",
+  "issue": "",
+  "page": "271-282",
+  "online": [
+   null
+  ],
+  "print": [
+   2018,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "iglesias2018",
+  "doi": "10.1016/j.neuroimage.2018.08.012",
+  "status": "OK",
+  "exp_author": "Iglesias",
+  "exp_year": "2018",
+  "cr_author": "Iglesias",
+  "authors": "Iglesias, Juan Eugenio; Insausti, Ricardo; Lerma-Usabiaga, Garikoitz; Bocchetta, Martina; Van Leemput, Koen; Greve, Douglas N.; van der Kouwe, Andre; Fischl, Bruce; Caballero-Gaudes, César; Paz-Alonso, Pedro M.",
+  "years": [
+   2018
+  ],
+  "title": "A probabilistic atlas of the human thalamic nuclei combining ex vivo MRI and histology",
+  "journal": "NeuroImage",
+  "volume": "183",
+  "issue": "",
+  "page": "314-326",
+  "online": [
+   null
+  ],
+  "print": [
+   2018,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "esteban2019",
+  "doi": "10.1038/s41592-018-0235-4",
+  "status": "OK",
+  "exp_author": "Esteban",
+  "exp_year": "2019",
+  "cr_author": "Esteban",
+  "authors": "Esteban, Oscar; Markiewicz, Christopher J.; Blair, Ross W.; Moodie, Craig A.; Isik, A. Ilkay; Erramuzpe, Asier; Kent, James D.; Goncalves, Mathias; DuPre, Elizabeth; Snyder, Madeleine; Oya, Hiroyuki; Ghosh, Satrajit S.; Wright, Jessey; Durnez, Joke; Poldrack, Russell A.; Gorgolewski, Krzysztof J.",
+  "years": [
+   2018,
+   2019
+  ],
+  "title": "fMRIPrep: a robust preprocessing pipeline for functional MRI",
+  "journal": "Nature Methods",
+  "volume": "16",
+  "issue": "1",
+  "page": "111-116",
+  "online": [
+   2018,
+   12,
+   10
+  ],
+  "print": [
+   2019,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "zeidman2019a",
+  "doi": "10.1016/j.neuroimage.2019.06.031",
+  "status": "OK",
+  "exp_author": "Zeidman",
+  "exp_year": "2019",
+  "cr_author": "Zeidman",
+  "authors": "Zeidman, Peter; Jafarian, Amirhossein; Corbin, Nadège; Seghier, Mohamed L.; Razi, Adeel; Price, Cathy J.; Friston, Karl J.",
+  "years": [
+   2019
+  ],
+  "title": "A guide to group effective connectivity analysis, part 1: First level analysis with DCM for fMRI",
+  "journal": "NeuroImage",
+  "volume": "200",
+  "issue": "",
+  "page": "174-190",
+  "online": [
+   null
+  ],
+  "print": [
+   2019,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "zeidman2019b",
+  "doi": "10.1016/j.neuroimage.2019.06.032",
+  "status": "OK",
+  "exp_author": "Zeidman",
+  "exp_year": "2019",
+  "cr_author": "Zeidman",
+  "authors": "Zeidman, Peter; Jafarian, Amirhossein; Seghier, Mohamed L.; Litvak, Vladimir; Cagnan, Hayriye; Price, Cathy J.; Friston, Karl J.",
+  "years": [
+   2019
+  ],
+  "title": "A guide to group effective connectivity analysis, part 2: Second level analysis with PEB",
+  "journal": "NeuroImage",
+  "volume": "200",
+  "issue": "",
+  "page": "12-25",
+  "online": [
+   null
+  ],
+  "print": [
+   2019,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "friston2019rev",
+  "doi": "10.1016/j.neuroimage.2017.02.045",
+  "status": "OK",
+  "exp_author": "Friston",
+  "exp_year": "2019",
+  "cr_author": "Friston",
+  "authors": "Friston, K.J.; Preller, Katrin H.; Mathys, Chris; Cagnan, Hayriye; Heinzle, Jakob; Razi, Adeel; Zeidman, Peter",
+  "years": [
+   2019
+  ],
+  "title": "Dynamic causal modelling revisited",
+  "journal": "NeuroImage",
+  "volume": "199",
+  "issue": "",
+  "page": "730-744",
+  "online": [
+   null
+  ],
+  "print": [
+   2019,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "kong2019",
+  "doi": "10.1093/cercor/bhy123",
+  "status": "OK",
+  "exp_author": "Kong",
+  "exp_year": "2019",
+  "cr_author": "Kong",
+  "authors": "Kong, Ru; Li, Jingwei; Orban, Csaba; Sabuncu, Mert R; Liu, Hesheng; Schaefer, Alexander; Sun, Nanbo; Zuo, Xi-Nian; Holmes, Avram J; Eickhoff, Simon B; Yeo, B T Thomas",
+  "years": [
+   2018,
+   2019
+  ],
+  "title": "Spatial Topography of Individual-Specific Cortical Networks Predicts Human Cognition, Personality, and Emotion",
+  "journal": "Cerebral Cortex",
+  "volume": "29",
+  "issue": "6",
+  "page": "2533-2551",
+  "online": [
+   2018,
+   5,
+   12
+  ],
+  "print": [
+   2019,
+   6,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "sanchez2019",
+  "doi": "10.1162/netn_a_00061",
+  "status": "OK",
+  "exp_author": "Sanchez-Romero",
+  "exp_year": "2019",
+  "cr_author": "Sanchez-Romero",
+  "authors": "Sanchez-Romero, Ruben; Ramsey, Joseph D.; Zhang, Kun; Glymour, Madelyn R. K.; Huang, Biwei; Glymour, Clark",
+  "years": [
+   2019
+  ],
+  "title": "Estimating feedforward and feedback effective connections from fMRI time series: Assessments of statistical methods",
+  "journal": "Network Neuroscience",
+  "volume": "3",
+  "issue": "2",
+  "page": "274-306",
+  "online": [
+   null
+  ],
+  "print": [
+   2019,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "prando2020",
+  "doi": "10.1016/j.neuroimage.2019.116367",
+  "status": "OK",
+  "exp_author": "Prando",
+  "exp_year": "2020",
+  "cr_author": "Prando",
+  "authors": "Prando, Giulia; Zorzi, Mattia; Bertoldo, Alessandra; Corbetta, Maurizio; Zorzi, Marco; Chiuso, Alessandro",
+  "years": [
+   2020
+  ],
+  "title": "Sparse DCM for whole-brain effective connectivity from resting-state fMRI data",
+  "journal": "NeuroImage",
+  "volume": "208",
+  "issue": "",
+  "page": "116367",
+  "online": [
+   null
+  ],
+  "print": [
+   2020,
+   3
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "rolls2020",
+  "doi": "10.1016/j.neuroimage.2019.116189",
+  "status": "OK",
+  "exp_author": "Rolls",
+  "exp_year": "2020",
+  "cr_author": "Rolls",
+  "authors": "Rolls, Edmund T.; Huang, Chu-Chung; Lin, Ching-Po; Feng, Jianfeng; Joliot, Marc",
+  "years": [
+   2020
+  ],
+  "title": "Automated anatomical labelling atlas 3",
+  "journal": "NeuroImage",
+  "volume": "206",
+  "issue": "",
+  "page": "116189",
+  "online": [
+   null
+  ],
+  "print": [
+   2020,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "seitzman2020",
+  "doi": "10.1016/j.neuroimage.2019.116290",
+  "status": "OK",
+  "exp_author": "Seitzman",
+  "exp_year": "2020",
+  "cr_author": "Seitzman",
+  "authors": "Seitzman, Benjamin A.; Gratton, Caterina; Marek, Scott; Raut, Ryan V.; Dosenbach, Nico U.F.; Schlaggar, Bradley L.; Petersen, Steven E.; Greene, Deanna J.",
+  "years": [
+   2020
+  ],
+  "title": "A set of functionally-defined brain regions with improved representation of the subcortex and cerebellum",
+  "journal": "NeuroImage",
+  "volume": "206",
+  "issue": "",
+  "page": "116290",
+  "online": [
+   null
+  ],
+  "print": [
+   2020,
+   2
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "amunts2020",
+  "doi": "10.1126/science.abb4588",
+  "status": "OK",
+  "exp_author": "Amunts",
+  "exp_year": "2020",
+  "cr_author": "Amunts",
+  "authors": "Amunts, Katrin; Mohlberg, Hartmut; Bludau, Sebastian; Zilles, Karl",
+  "years": [
+   2020
+  ],
+  "title": "Julich-Brain: A 3D probabilistic atlas of the human brain’s cytoarchitecture",
+  "journal": "Science",
+  "volume": "369",
+  "issue": "6506",
+  "page": "988-992",
+  "online": [
+   null
+  ],
+  "print": [
+   2020,
+   8,
+   21
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "tian2020",
+  "doi": "10.1038/s41593-020-00711-6",
+  "status": "OK",
+  "exp_author": "Tian",
+  "exp_year": "2020",
+  "cr_author": "Tian",
+  "authors": "Tian, Ye; Margulies, Daniel S.; Breakspear, Michael; Zalesky, Andrew",
+  "years": [
+   2020
+  ],
+  "title": "Topographic organization of the human subcortex unveiled with functional connectivity gradients",
+  "journal": "Nature Neuroscience",
+  "volume": "23",
+  "issue": "11",
+  "page": "1421-1432",
+  "online": [
+   2020,
+   9,
+   28
+  ],
+  "print": [
+   2020,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "dadi2020",
+  "doi": "10.1016/j.neuroimage.2020.117126",
+  "status": "OK",
+  "exp_author": "Dadi",
+  "exp_year": "2020",
+  "cr_author": "Dadi",
+  "authors": "Dadi, Kamalaker; Varoquaux, Gaël; Machlouzarides-Shalit, Antonia; Gorgolewski, Krzysztof J.; Wassermann, Demian; Thirion, Bertrand; Mensch, Arthur",
+  "years": [
+   2020
+  ],
+  "title": "Fine-grain atlases of functional modes for fMRI analysis",
+  "journal": "NeuroImage",
+  "volume": "221",
+  "issue": "",
+  "page": "117126",
+  "online": [
+   null
+  ],
+  "print": [
+   2020,
+   11
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "botvinik2020",
+  "doi": "10.1038/s41586-020-2314-9",
+  "status": "OK",
+  "exp_author": "Botvinik-Nezer",
+  "exp_year": "2020",
+  "cr_author": "Botvinik-Nezer",
+  "authors": "Botvinik-Nezer, Rotem; Holzmeister, Felix; Camerer, Colin F.; Dreber, Anna; Huber, Juergen; Johannesson, Magnus; Kirchler, Michael; Iwanir, Roni; Mumford, Jeanette A.; Adcock, R. Alison; Avesani, Paolo; Baczkowski, Blazej M.; Bajracharya, Aahana; Bakst, Leah; Ball, Sheryl; Barilari, Marco; Bault, Nadège; Beaton, Derek; Beitner, Julia; Benoit, Roland G.; Berkers, Ruud M. W. J.; Bhanji, Jamil P.; Biswal, Bharat B.; Bobadilla-Suarez, Sebastian; Bortolini, Tiago; Bottenhorn, Katherine L.; Bowring, Alexander; Braem, Senne; Brooks, Hayley R.; Brudner, Emily G.; Calderon, Cristian B.; Camilleri, Julia A.; Castrellon, Jaime J.; Cecchetti, Luca; Cieslik, Edna C.; Cole, Zachary J.; Collignon, Olivier; Cox, Robert W.; Cunningham, William A.; Czoschke, Stefan; Dadi, Kamalaker; Davis, Charles P.; Luca, Alberto De; Delgado, Mauricio R.; Demetriou, Lysia; Dennison, Jeffrey B.; Di, Xin; Dickie, Erin W.; Dobryakova, Ekaterina; Donnat, Claire L.; Dukart, Juergen; Duncan, Niall W.; Durnez, Joke; Eed, Amr; Eickhoff, Simon B.; Erhart, Andrew; Fontanesi, Laura; Fricke, G. Matthew; Fu, Shiguang; Galván, Adriana; Gau, Remi; Genon, Sarah; Glatard, Tristan; Glerean, Enrico; Goeman, Jelle J.; Golowin, Sergej A. E.; González-García, Carlos; Gorgolewski, Krzysztof J.; Grady, Cheryl L.; Green, Mikella A.; Guassi Moreira, João F.; Guest, Olivia; Hakimi, Shabnam; Hamilton, J. Paul; Hancock, Roeland; Handjaras, Giacomo; Harry, Bronson B.; Hawco, Colin; Herholz, Peer; Herman, Gabrielle; Heunis, Stephan; Hoffstaedter, Felix; Hogeveen, Jeremy; Holmes, Susan; Hu, Chuan-Peng; Huettel, Scott A.; Hughes, Matthew E.; Iacovella, Vittorio; Iordan, Alexandru D.; Isager, Peder M.; Isik, Ayse I.; Jahn, Andrew; Johnson, Matthew R.; Johnstone, Tom; Joseph, Michael J. E.; Juliano, Anthony C.; Kable, Joseph W.; Kassinopoulos, Michalis; Koba, Cemal; Kong, Xiang-Zhen; Koscik, Timothy R.; Kucukboyaci, Nuri Erkut; Kuhl, Brice A.; Kupek, Sebastian; Laird, Angela R.; Lamm, Claus; Langner, Robert; Lauharatanahirun, Nina; Lee, Hongmi; Lee, Sangil; Leemans, Alexander; Leo, Andrea; Lesage, Elise; Li, Flora; Li, Monica Y. C.; Lim, Phui Cheng; Lintz, Evan N.; Liphardt, Schuyler W.; Losecaat Vermeer, Annabel B.; Love, Bradley C.; Mack, Michael L.; Malpica, Norberto; Marins, Theo; Maumet, Camille; McDonald, Kelsey; McGuire, Joseph T.; Melero, Helena; Méndez Leal, Adriana S.; Meyer, Benjamin; Meyer, Kristin N.; Mihai, Glad; Mitsis, Georgios D.; Moll, Jorge; Nielson, Dylan M.; Nilsonne, Gustav; Notter, Michael P.; Olivetti, Emanuele; Onicas, Adrian I.; Papale, Paolo; Patil, Kaustubh R.; Peelle, Jonathan E.; Pérez, Alexandre; Pischedda, Doris; Poline, Jean-Baptiste; Prystauka, Yanina; Ray, Shruti; Reuter-Lorenz, Patricia A.; Reynolds, Richard C.; Ricciardi, Emiliano; Rieck, Jenny R.; Rodriguez-Thompson, Anais M.; Romyn, Anthony; Salo, Taylor; Samanez-Larkin, Gregory R.; Sanz-Morales, Emilio; Schlichting, Margaret L.; Schultz, Douglas H.; Shen, Qiang; Sheridan, Margaret A.; Silvers, Jennifer A.; Skagerlund, Kenny; Smith, Alec; Smith, David V.; Sokol-Hessner, Peter; Steinkamp, Simon R.; Tashjian, Sarah M.; Thirion, Bertrand; Thorp, John N.; Tinghög, Gustav; Tisdall, Loreen; Tompson, Steven H.; Toro-Serey, Claudio; Torre Tresols, Juan Jesus; Tozzi, Leonardo; Truong, Vuong; Turella, Luca; van ‘t Veer, Anna E.; Verguts, Tom; Vettel, Jean M.; Vijayarajah, Sagana; Vo, Khoi; Wall, Matthew B.; Weeda, Wouter D.; Weis, Susanne; White, David J.; Wisniewski, David; Xifra-Porxas, Alba; Yearling, Emily A.; Yoon, Sangsuk; Yuan, Rui; Yuen, Kenneth S. L.; Zhang, Lei; Zhang, Xu; Zosky, Joshua E.; Nichols, Thomas E.; Poldrack, Russell A.; Schonberg, Tom",
+  "years": [
+   2020
+  ],
+  "title": "Variability in the analysis of a single neuroimaging dataset by many teams",
+  "journal": "Nature",
+  "volume": "582",
+  "issue": "7810",
+  "page": "84-88",
+  "online": [
+   2020,
+   5,
+   20
+  ],
+  "print": [
+   2020,
+   6,
+   4
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "frassle2021rdcm",
+  "doi": "10.1016/j.neuroimage.2020.117491",
+  "status": "OK",
+  "exp_author": "Frässle",
+  "exp_year": "2021",
+  "cr_author": "Frässle",
+  "authors": "Frässle, Stefan; Manjaly, Zina M.; Do, Cao T.; Kasper, Lars; Pruessmann, Klaas P.; Stephan, Klaas E.",
+  "years": [
+   2021
+  ],
+  "title": "Whole-brain estimates of directed connectivity for human connectomics",
+  "journal": "NeuroImage",
+  "volume": "225",
+  "issue": "",
+  "page": "117491",
+  "online": [
+   null
+  ],
+  "print": [
+   2021,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "frassle2021tapas",
+  "doi": "10.3389/fpsyt.2021.680811",
+  "status": "OK",
+  "exp_author": "Frässle",
+  "exp_year": "2021",
+  "cr_author": "Frässle",
+  "authors": "Frässle, Stefan; Aponte, Eduardo A.; Bollmann, Saskia; Brodersen, Kay H.; Do, Cao T.; Harrison, Olivia K.; Harrison, Samuel J.; Heinzle, Jakob; Iglesias, Sandra; Kasper, Lars; Lomakina, Ekaterina I.; Mathys, Christoph; Müller-Schrader, Matthias; Pereira, Inês; Petzschner, Frederike H.; Raman, Sudhir; Schöbi, Dario; Toussaint, Birte; Weber, Lilian A.; Yao, Yu; Stephan, Klaas E.",
+  "years": [
+   2021
+  ],
+  "title": "TAPAS: An Open-Source Software Package for Translational Neuromodeling and Computational Psychiatry",
+  "journal": "Frontiers in Psychiatry",
+  "volume": "12",
+  "issue": "",
+  "page": "",
+  "online": [
+   2021,
+   6,
+   2
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "markiewicz2021",
+  "doi": "10.7554/eLife.71774",
+  "status": "OK",
+  "exp_author": "Markiewicz",
+  "exp_year": "2021",
+  "cr_author": "Markiewicz",
+  "authors": "Markiewicz, Christopher J; Gorgolewski, Krzysztof J; Feingold, Franklin; Blair, Ross; Halchenko, Yaroslav O; Miller, Eric; Hardcastle, Nell; Wexler, Joe; Esteban, Oscar; Goncalves, Mathias; Jwa, Anita; Poldrack, Russell",
+  "years": [
+   2021
+  ],
+  "title": "The OpenNeuro resource for sharing of neuroscience data",
+  "journal": "eLife",
+  "volume": "10",
+  "issue": "",
+  "page": "",
+  "online": [
+   2021,
+   10,
+   18
+  ],
+  "print": [
+   null
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "marek2022",
+  "doi": "10.1038/s41586-022-04492-9",
+  "status": "OK",
+  "exp_author": "Marek",
+  "exp_year": "2022",
+  "cr_author": "Marek",
+  "authors": "Marek, Scott; Tervo-Clemmens, Brenden; Calabro, Finnegan J.; Montez, David F.; Kay, Benjamin P.; Hatoum, Alexander S.; Donohue, Meghan Rose; Foran, William; Miller, Ryland L.; Hendrickson, Timothy J.; Malone, Stephen M.; Kandala, Sridhar; Feczko, Eric; Miranda-Dominguez, Oscar; Graham, Alice M.; Earl, Eric A.; Perrone, Anders J.; Cordova, Michaela; Doyle, Olivia; Moore, Lucille A.; Conan, Gregory M.; Uriarte, Johnny; Snider, Kathy; Lynch, Benjamin J.; Wilgenbusch, James C.; Pengo, Thomas; Tam, Angela; Chen, Jianzhong; Newbold, Dillan J.; Zheng, Annie; Seider, Nicole A.; Van, Andrew N.; Metoki, Athanasia; Chauvin, Roselyne J.; Laumann, Timothy O.; Greene, Deanna J.; Petersen, Steven E.; Garavan, Hugh; Thompson, Wesley K.; Nichols, Thomas E.; Yeo, B. T. Thomas; Barch, Deanna M.; Luna, Beatriz; Fair, Damien A.; Dosenbach, Nico U. F.",
+  "years": [
+   2022
+  ],
+  "title": "Reproducible brain-wide association studies require thousands of individuals",
+  "journal": "Nature",
+  "volume": "603",
+  "issue": "7902",
+  "page": "654-660",
+  "online": [
+   2022,
+   3,
+   16
+  ],
+  "print": [
+   2022,
+   3,
+   24
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "ciric2022",
+  "doi": "10.1038/s41592-022-01681-2",
+  "status": "OK",
+  "exp_author": "Ciric",
+  "exp_year": "2022",
+  "cr_author": "Ciric",
+  "authors": "Ciric, Rastko; Thompson, William H.; Lorenz, Romy; Goncalves, Mathias; MacNicol, Eilidh E.; Markiewicz, Christopher J.; Halchenko, Yaroslav O.; Ghosh, Satrajit S.; Gorgolewski, Krzysztof J.; Poldrack, Russell A.; Esteban, Oscar",
+  "years": [
+   2022
+  ],
+  "title": "TemplateFlow: FAIR-sharing of multi-scale, multi-species brain models",
+  "journal": "Nature Methods",
+  "volume": "19",
+  "issue": "12",
+  "page": "1568-1571",
+  "online": [
+   2022,
+   12,
+   1
+  ],
+  "print": [
+   2022,
+   12
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "zeidman2023",
+  "doi": "10.1016/j.neuroimage.2023.120310",
+  "status": "OK",
+  "exp_author": "Zeidman",
+  "exp_year": "2023",
+  "cr_author": "Zeidman",
+  "authors": "Zeidman, Peter; Friston, Karl; Parr, Thomas",
+  "years": [
+   2023
+  ],
+  "title": "A primer on Variational Laplace (VL)",
+  "journal": "NeuroImage",
+  "volume": "279",
+  "issue": "",
+  "page": "120310",
+  "online": [
+   null
+  ],
+  "print": [
+   2023,
+   10
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "novelli2024",
+  "doi": "10.1162/netn_a_00348",
+  "status": "OK",
+  "exp_author": "Novelli",
+  "exp_year": "2024",
+  "cr_author": "Novelli",
+  "authors": "Novelli, Leonardo; Friston, Karl; Razi, Adeel",
+  "years": [
+   2024
+  ],
+  "title": "Spectral dynamic causal modeling: A didactic introduction and its relationship with functional connectivity",
+  "journal": "Network Neuroscience",
+  "volume": "8",
+  "issue": "1",
+  "page": "178-202",
+  "online": [
+   2024,
+   4,
+   1
+  ],
+  "print": [
+   2024,
+   4,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "aertsen1989",
+  "doi": "10.1152/jn.1989.61.5.900",
+  "status": "OK",
+  "exp_author": "Aertsen",
+  "exp_year": "1989",
+  "cr_author": "Aertsen",
+  "authors": "Aertsen, A. M.; Gerstein, G. L.; Habib, M. K.; Palm, G.",
+  "years": [
+   1989
+  ],
+  "title": "Dynamics of neuronal firing correlation: modulation of \"effective connectivity\"",
+  "journal": "Journal of Neurophysiology",
+  "volume": "61",
+  "issue": "5",
+  "page": "900-917",
+  "online": [
+   null
+  ],
+  "print": [
+   1989,
+   5,
+   1
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "gerstein1969",
+  "doi": "10.1126/science.164.3881.828",
+  "status": "OK",
+  "exp_author": "Gerstein",
+  "exp_year": "1969",
+  "cr_author": "Gerstein",
+  "authors": "Gerstein, George L.; Perkel, Donald H.",
+  "years": [
+   1969
+  ],
+  "title": "Simultaneously Recorded Trains of Action Potentials: Analysis and Functional Interpretation",
+  "journal": "Science",
+  "volume": "164",
+  "issue": "3881",
+  "page": "828-830",
+  "online": [
+   null
+  ],
+  "print": [
+   1969,
+   5,
+   16
+  ],
+  "type": "journal-article"
+ },
+ {
+  "key": "garey1999",
+  "doi": "10.1142/p151",
+  "status": "OK",
+  "exp_author": "Garey",
+  "exp_year": "1999",
+  "cr_author": "J Garey",
+  "authors": "J Garey, Laurence; J Garey, Laurence",
+  "years": [
+   1999,
+   2011
+  ],
+  "title": "Brodmann's ‘Localisation in the Cerebral Cortex’",
+  "journal": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "online": [
+   2011,
+   11,
+   20
+  ],
+  "print": [
+   1999,
+   5
+  ],
+  "type": "book"
+ },
+ {
+  "key": "triarhou2009",
+  "doi": "10.1159/isbn.978-3-8055-9062-4",
+  "status": "OK",
+  "exp_author": "Economo",
+  "exp_year": "2009",
+  "cr_author": "",
+  "authors": "",
+  "years": [
+   2009
+  ],
+  "title": "Cellular Structure of the Human Cerebral Cortex",
+  "journal": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "online": [
+   null
+  ],
+  "print": [
+   2009,
+   7,
+   7
+  ],
+  "type": "monograph"
+ },
+ {
+  "key": "tierney2025",
+  "doi": "10.21105/joss.08103",
+  "status": "OK",
+  "exp_author": "Tierney",
+  "exp_year": "2025",
+  "cr_author": "Tierney",
+  "authors": "Tierney, Tim M.; Alexander, Nicholas A.; Ashburner, John; Avila, Nicole Labra; Balbastre, Yaël; Barnes, Gareth; Bezsudnova, Yulia; Brudfors, Mikael; Eckstein, Korbinian; Flandin, Guillaume; Friston, Karl; Jafarian, Amirhossein; Kowalczyk, Olivia S.; Litvak, Vladimir; Medrano, Johan; Mellor, Stephanie; O’Neill, George; Parr, Thomas; Razi, Adeel; Timms, Ryan; Zeidman, Peter",
+  "years": [
+   2025
+  ],
+  "title": "SPM 25: open source neuroimaging analysis software",
+  "journal": "Journal of Open Source Software",
+  "volume": "10",
+  "issue": "110",
+  "page": "8103",
+  "online": [
+   null
+  ],
+  "print": [
+   2025,
+   6,
+   27
+  ],
+  "type": "journal-article"
+ }
+]

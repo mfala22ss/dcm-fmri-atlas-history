@@ -1,0 +1,26 @@
+{
+  "name": "history-in-four-strands",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/check.mjs && vite build",
+    "capture": "node scripts/capture.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "6.0.1",
+    "@react-spring/web": "10.1.2",
+    "@react-three/fiber": "9.8.1",
+    "motion": "13.4.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.1.1",
+    "puppeteer-core": "25.12.0",
+    "vite": "8.4.6",
+    "vite-plugin-singlefile": "2.3.3"
+  }
+}

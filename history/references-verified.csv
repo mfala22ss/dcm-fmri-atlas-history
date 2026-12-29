@@ -1,0 +1,234 @@
+key,cited_as,doi,crossref_status,first_author,year,title,journal,volume,pages
+abraham2014,"Abraham et al., 2014",10.3389/fninf.2014.00014,OK,Abraham,2014,Machine learning for neuroimaging with scikit-learn,Frontiers in Neuroinformatics,8,
+aertsen1989,"Aertsen et al., 1989",10.1152/jn.1989.61.5.900,OK,Aertsen,1989,"Dynamics of neuronal firing correlation: modulation of ""effective connectivity""",Journal of Neurophysiology,61,900-917
+almgren2018,"Almgren et al., 2018",10.1016/j.neuroimage.2018.08.053,OK,Almgren,2018,Variability and reliability of effective connectivity within the core default mode network: A multi-site longitudinal spectral DCM study,NeuroImage,183,757-768
+amunts2013,"Amunts et al., 2013",10.1126/science.1235381,OK,Amunts,2013,BigBrain: An Ultrahigh-Resolution 3D Human Brain Model,Science,340,1472-1475
+amunts2020,"Amunts et al., 2020",10.1126/science.abb4588,OK,Amunts,2020,Julich-Brain: A 3D probabilistic atlas of the human brain’s cytoarchitecture,Science,369,988-992
+andersson2003,"Andersson et al., 2003",10.1016/S1053-8119(03)00336-7,OK,Andersson,2003,How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging,NeuroImage,20,870-888
+arslan2018,"Arslan et al., 2018",10.1016/j.neuroimage.2017.04.014,OK,Arslan,2018,Human brain mapping: A systematic comparison of parcellation methods for the human cerebral cortex,NeuroImage,170,5-30
+ashburner2005,"Ashburner & Friston, 2005",10.1016/j.neuroimage.2005.02.018,OK,Ashburner,2005,Unified segmentation,NeuroImage,26,839-851
+ashburner2007,"Ashburner, 2007",10.1016/j.neuroimage.2007.07.007,OK,Ashburner,2007,A fast diffeomorphic image registration algorithm,NeuroImage,38,95-113
+ashburner2012,"Ashburner, 2012",10.1016/j.neuroimage.2011.10.025,OK,Ashburner,2012,SPM: A history,NeuroImage,62,791-800
+avants2008,"Avants et al., 2008",10.1016/j.media.2007.06.004,OK,AVANTS,2008,Symmetric diffeomorphic image registration with cross-correlation: Evaluating automated labeling of elderly and neurodegenerative brain,Medical Image Analysis,12,26-41
+bandettini1992,"Bandettini et al., 1992",10.1002/mrm.1910250220,OK,Bandettini,1992,Time course EPI of human brain function during task activation,Magnetic Resonance in Medicine,25,390-397
+bandettini2012,"Bandettini, 2012",10.1016/j.neuroimage.2012.04.026,OK,Bandettini,2012,Twenty years of functional MRI: The science and the stories,NeuroImage,62,575-588
+beckmann2005,"Beckmann et al., 2005",10.1098/rstb.2005.1634,OK,Beckmann,2005,Investigations into resting-state connectivity using independent component analysis,Philosophical Transactions of the Royal Society B: Biological Sciences,360,1001-1013
+behzadi2007,"Behzadi et al., 2007",10.1016/j.neuroimage.2007.04.042,OK,Behzadi,2007,A component based noise correction method (CompCor) for BOLD and perfusion based fMRI,NeuroImage,37,90-101
+belliveau1991,"Belliveau et al., 1991",10.1126/science.1948051,OK,Belliveau,1991,Functional Mapping of the Human Visual Cortex by Magnetic Resonance Imaging,Science,254,716-719
+bianciardi2015,"Bianciardi et al., 2015",10.1089/brain.2015.0347,OK,Bianciardi,2015,"Toward an In Vivo Neuroimaging Template of Human Brainstem Nuclei of the Ascending Arousal, Autonomic, and Motor Systems",Brain Connectivity,5,597-607
+birn2006,"Birn et al., 2006",10.1016/j.neuroimage.2006.02.048,OK,Birn,2006,Separating respiratory-variation-related fluctuations from neuronal-activity-related fluctuations in fMRI,NeuroImage,31,1536-1548
+biswal1995,"Biswal et al., 1995",10.1002/mrm.1910340409,OK,Biswal,1995,Functional connectivity in the motor cortex of resting human brain using echo‐planar mri,Magnetic Resonance in Medicine,34,537-541
+biswal2010,"Biswal et al., 2010",10.1073/pnas.0911855107,OK,Biswal,2010,Toward discovery science of human brain function,Proceedings of the National Academy of Sciences,107,4734-4739
+bloch1946,"Bloch, 1946",10.1103/PhysRev.70.460,OK,Bloch,1946,Nuclear Induction,Physical Review,70,460-474
+bohland2009,"Bohland et al., 2009",10.1371/journal.pone.0007200,OK,Bohland,2009,The Brain Atlas Concordance Problem: Quantitative Comparison of Anatomical Parcellations,PLoS ONE,4,e7200
+botvinik2020,"Botvinik-Nezer et al., 2020",10.1038/s41586-020-2314-9,OK,Botvinik-Nezer,2020,Variability in the analysis of a single neuroimaging dataset by many teams,Nature,582,84-88
+boynton1996,"Boynton et al., 1996",10.1523/JNEUROSCI.16-13-04207.1996,OK,Boynton,1996,Linear Systems Analysis of Functional Magnetic Resonance Imaging in Human V1,The Journal of Neuroscience,16,4207-4221
+brett2002,"Brett et al., 2002",10.1038/nrn756,OK,Brett,2002,The problem of functional localization in the human brain,Nature Reviews Neuroscience,3,243-249
+buchel1997,"Büchel & Friston, 1997",10.1093/cercor/7.8.768,OK,Buchel,1997,Modulation of connectivity in visual pathways by attention: cortical interactions evaluated with structural equation modelling and fMRI,Cerebral Cortex,7,768-778
+buckner1996,"Buckner et al., 1996",10.1073/pnas.93.25.14878,OK,Buckner,1996,Detection of cortical activation during averaged single trials of a cognitive task using functional magnetic resonance imaging,Proceedings of the National Academy of Sciences,93,14878-14883
+buckner2008,"Buckner et al., 2008",10.1196/annals.1440.011,OK,Buckner,2008,The Brain's Default Network,Annals of the New York Academy of Sciences,1124,1-38
+buckner2011,"Buckner et al., 2011",10.1152/jn.00339.2011,OK,Buckner,2011,The organization of the human cerebellum estimated by intrinsic functional connectivity,Journal of Neurophysiology,106,2322-2345
+buxton1998,"Buxton et al., 1998",10.1002/mrm.1910390602,OK,Buxton,1998,Dynamics of blood flow and oxygenation changes during brain activation: The balloon model,Magnetic Resonance in Medicine,39,855-864
+chang2010,"Chang & Glover, 2010",10.1016/j.neuroimage.2009.12.011,OK,Chang,2010,Time-frequency dynamics of resting-state brain connectivity measured with fMRI,NeuroImage,50,81-98
+choi2012,"Choi et al., 2012",10.1152/jn.00270.2012,OK,Choi,2012,The organization of the human striatum estimated by intrinsic functional connectivity,Journal of Neurophysiology,108,2242-2263
+ciric2017,"Ciric et al., 2017",10.1016/j.neuroimage.2017.03.020,OK,Ciric,2017,Benchmarking of participant-level confound regression strategies for the control of motion artifact in studies of functional connectivity,NeuroImage,154,174-187
+ciric2022,"Ciric et al., 2022",10.1038/s41592-022-01681-2,OK,Ciric,2022,"TemplateFlow: FAIR-sharing of multi-scale, multi-species brain models",Nature Methods,19,1568-1571
+collins1994,"Collins et al., 1994",10.1097/00004728-199403000-00005,OK,Collins,1994,Automatic 3D Intersubject Registration of MR Volumetric Data in Standardized Talairach Space,Journal of Computer Assisted Tomography,18,192-205
+cox1996,"Cox, 1996",10.1006/cbmr.1996.0014,OK,Cox,1996,AFNI: Software for Analysis and Visualization of Functional Magnetic Resonance Neuroimages,Computers and Biomedical Research,29,162-173
+cox2012,"Cox, 2012",10.1016/j.neuroimage.2011.08.056,OK,Cox,2012,AFNI: What a long strange trip it's been,NeuroImage,62,743-747
+craddock2012,"Craddock et al., 2012",10.1002/hbm.21333,OK,Craddock,2012,A whole brain fMRI atlas generated via spatially constrained spectral clustering,Human Brain Mapping,33,1914-1928
+dadi2020,"Dadi et al., 2020",10.1016/j.neuroimage.2020.117126,OK,Dadi,2020,Fine-grain atlases of functional modes for fMRI analysis,NeuroImage,221,117126
+dale1999,"Dale et al., 1999",10.1006/nimg.1998.0395,OK,Dale,1999,Cortical Surface-Based Analysis,NeuroImage,9,179-194
+damadian1971,"Damadian, 1971",10.1126/science.171.3976.1151,OK,Damadian,1971,Tumor Detection by Nuclear Magnetic Resonance,Science,171,1151-1153
+damoiseaux2006,"Damoiseaux et al., 2006",10.1073/pnas.0601417103,OK,Damoiseaux,2006,Consistent resting-state networks across healthy subjects,Proceedings of the National Academy of Sciences,103,13848-13853
+daunizeau2011,"Daunizeau et al., 2011",10.1016/j.neuroimage.2009.11.062,OK,Daunizeau,2011,Dynamic causal modelling: A critical review of the biophysical and statistical foundations,NeuroImage,58,312-322
+daunizeau2012,"Daunizeau et al., 2012",10.1016/j.neuroimage.2012.04.061,OK,Daunizeau,2012,Stochastic dynamic causal modelling of fMRI data: Should we care about neural noise?,NeuroImage,62,464-481
+david2003,"David & Friston, 2003",10.1016/j.neuroimage.2003.07.015,OK,David,2003,A neural mass model for MEG/EEG:,NeuroImage,20,1743-1755
+david2006,"David et al., 2006",10.1016/j.neuroimage.2005.10.045,OK,David,2006,Dynamic causal modeling of evoked responses in EEG and MEG,NeuroImage,30,1255-1272
+desikan2006,"Desikan et al., 2006",10.1016/j.neuroimage.2006.01.021,OK,Desikan,2006,An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest,NeuroImage,31,968-980
+destrieux2010,"Destrieux et al., 2010",10.1016/j.neuroimage.2010.06.010,OK,Destrieux,2010,Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature,NeuroImage,53,1-15
+di2014,"Di & Biswal, 2014",10.1016/j.neuroimage.2013.07.071,OK,Di,2014,Identifying the default mode network structure using dynamic causal modeling on resting-state functional magnetic resonance imaging,NeuroImage,86,53-59
+diedrichsen2006,"Diedrichsen, 2006",10.1016/j.neuroimage.2006.05.056,OK,Diedrichsen,2006,A spatially unbiased atlas template of the human cerebellum,NeuroImage,33,127-138
+diedrichsen2009,"Diedrichsen et al., 2009",10.1016/j.neuroimage.2009.01.045,OK,Diedrichsen,2009,A probabilistic MR atlas of the human cerebellum,NeuroImage,46,39-46
+ding2016,"Ding et al., 2016",10.1002/cne.24080,OK,Ding,2016,Comprehensive cellular‐resolution atlas of the adult human brain,Journal of Comparative Neurology,524,3127-3481
+dosenbach2010,"Dosenbach et al., 2010",10.1126/science.1194144,OK,Dosenbach,2010,Prediction of Individual Brain Maturity Using fMRI,Science,329,1358-1361
+eickhoff2005,"Eickhoff et al., 2005",10.1016/j.neuroimage.2004.12.034,OK,Eickhoff,2005,A new SPM toolbox for combining probabilistic cytoarchitectonic maps and functional imaging data,NeuroImage,25,1325-1335
+eickhoff2018,"Eickhoff et al., 2018",10.1038/s41583-018-0071-7,OK,Eickhoff,2018,Imaging-based parcellations of the human brain,Nature Reviews Neuroscience,19,672-686
+eklund2016,"Eklund et al., 2016",10.1073/pnas.1602413113,OK,Eklund,2016,Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates,Proceedings of the National Academy of Sciences,113,7900-7905
+esteban2019,"Esteban et al., 2019",10.1038/s41592-018-0235-4,OK,Esteban,2019,fMRIPrep: a robust preprocessing pipeline for functional MRI,Nature Methods,16,111-116
+evans1993,"Evans et al., 1993",10.1109/NSSMIC.1993.373602,MISMATCH,Evans,1993,3D statistical neuroanatomical models from 305 MRI volumes,1993 IEEE Conference Record Nuclear Science Symposium and Medical Imaging Conference,,1813-1817
+evans2012,"Evans et al., 2012",10.1016/j.neuroimage.2012.01.024,OK,Evans,2012,Brain templates and atlases,NeuroImage,62,911-922
+ewert2018,"Ewert et al., 2018",10.1016/j.neuroimage.2017.05.015,OK,Ewert,2018,"Toward defining deep brain stimulation targets in MNI space: A subcortical atlas based on multimodal MRI, histology and structural connectivity",NeuroImage,170,271-282
+fan2016,"Fan et al., 2016",10.1093/cercor/bhw157,OK,Fan,2016,The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture,Cerebral Cortex,26,3508-3526
+feinberg2010,"Feinberg et al., 2010",10.1371/journal.pone.0015710,OK,Feinberg,2010,Multiplexed Echo Planar Imaging for Sub-Second Whole Brain FMRI and Fast Diffusion Imaging,PLoS ONE,5,e15710
+fischl2004,"Fischl, 2004",10.1093/cercor/bhg087,OK,Fischl,2004,Automatically Parcellating the Human Cerebral Cortex,Cerebral Cortex,14,11-22
+fischl2012,"Fischl, 2012",10.1016/j.neuroimage.2012.01.021,OK,Fischl,2012,FreeSurfer,NeuroImage,62,774-781
+fonov2009,"Fonov et al., 2009",10.1016/S1053-8119(09)70884-5,OK,Fonov,2009,Unbiased nonlinear average age-appropriate brain templates from birth to adulthood,NeuroImage,47,S102
+fonov2011,"Fonov et al., 2011",10.1016/j.neuroimage.2010.07.033,OK,Fonov,2011,Unbiased average age-appropriate atlases for pediatric studies,NeuroImage,54,313-327
+fox1986,"Fox & Raichle, 1986",10.1073/pnas.83.4.1140,OK,Fox,1986,Focal physiological uncoupling of cerebral blood flow and oxidative metabolism during somatosensory stimulation in human subjects.,Proceedings of the National Academy of Sciences,83,1140-1144
+fox1988,"Fox et al., 1988",10.1126/science.3260686,OK,Fox,1988,Nonoxidative Glucose Consumption During Focal Physiologic Neural Activity,Science,241,462-464
+fox2005,"Fox et al., 2005",10.1073/pnas.0504136102,OK,Fox,2005,"The human brain is intrinsically organized into dynamic, anticorrelated functional networks",Proceedings of the National Academy of Sciences,102,9673-9678
+foxlancaster2002,"Fox & Lancaster, 2002",10.1038/nrn789,OK,Fox,2002,Mapping context and content: the BrainMap model,Nature Reviews Neuroscience,3,319-321
+frassle2017,"Frässle et al., 2017",10.1016/j.neuroimage.2017.02.090,OK,Frässle,2017,Regression DCM for fMRI,NeuroImage,155,406-421
+frassle2021rdcm,"Frässle et al., 2021a",10.1016/j.neuroimage.2020.117491,OK,Frässle,2021,Whole-brain estimates of directed connectivity for human connectomics,NeuroImage,225,117491
+frassle2021tapas,"Frässle et al., 2021b",10.3389/fpsyt.2021.680811,OK,Frässle,2021,TAPAS: An Open-Source Software Package for Translational Neuromodeling and Computational Psychiatry,Frontiers in Psychiatry,12,
+frazier2005,"Frazier et al., 2005",10.1176/appi.ajp.162.7.1256,OK,Frazier,2005,Structural Brain Magnetic Resonance Imaging of Limbic and Thalamic Volumes in Pediatric Bipolar Disorder,American Journal of Psychiatry,162,1256-1265
+friston1991,"Friston et al., 1991",10.1038/jcbfm.1991.122,OK,Friston,1991,Comparing Functional (PET) Images: The Assessment of Significant Change,Journal of Cerebral Blood Flow & Metabolism,11,690-699
+friston1994fc,"Friston, 1994",10.1002/hbm.460020107,OK,Friston,1994,Functional and effective connectivity in neuroimaging: A synthesis,Human Brain Mapping,2,56-78
+friston1994spm,"Friston et al., 1994",10.1002/hbm.460020402,OK,Friston,1994,Statistical parametric maps in functional imaging: A general linear approach,Human Brain Mapping,2,189-210
+friston1995reg,"Friston et al., 1995a",10.1002/hbm.460030303,OK,Friston,1995,Spatial registration and normalization of images,Human Brain Mapping,3,165-189
+friston1995ts,"Friston et al., 1995b",10.1006/nimg.1995.1007,OK,Friston,1995,Analysis of fMRI Time-Series Revisited,NeuroImage,2,45-53
+friston1996mov,"Friston et al., 1996",10.1002/mrm.1910350312,OK,Friston,1996,Movement‐Related effects in fMRI time‐series,Magnetic Resonance in Medicine,35,346-355
+friston1997ppi,"Friston et al., 1997",10.1006/nimg.1997.0291,OK,Friston,1997,Psychophysiological and Modulatory Interactions in Neuroimaging,NeuroImage,6,218-229
+friston1998dis,(not cited),10.1016/S0920-9964(97)00140-0,OK,Friston,1998,The disconnection hypothesis,Schizophrenia Research,30,115-125
+friston1998erf,"Friston et al., 1998",10.1006/nimg.1997.0306,OK,Friston,1998,Event-Related fMRI: Characterizing Differential Responses,NeuroImage,7,30-40
+friston2000balloon,"Friston et al., 2000",10.1006/nimg.2000.0630,OK,Friston,2000,"Nonlinear Responses in fMRI: The Balloon Model, Volterra Kernels, and Other Hemodynamics",NeuroImage,12,466-477
+friston2000pnas,"Friston & Büchel, 2000",10.1073/pnas.97.13.7591,OK,Friston,2000,Attentional modulation of effective connectivity from V2 to V5/MT in humans,Proceedings of the National Academy of Sciences,97,7591-7596
+friston2002bayes,"Friston, 2002",10.1006/nimg.2001.1044,OK,Friston,2002,Bayesian Estimation of Dynamical Systems: An Application to fMRI,NeuroImage,16,513-530
+friston2003dcm,"Friston et al., 2003",10.1016/S1053-8119(03)00202-7,OK,Friston,2003,Dynamic causal modelling,NeuroImage,19,1273-1302
+friston2007vl,"Friston et al., 2007",10.1016/j.neuroimage.2006.08.035,OK,Friston,2007,Variational free energy and the Laplace approximation,NeuroImage,34,220-234
+friston2008dem,"Friston et al., 2008",10.1016/j.neuroimage.2008.02.054,OK,Friston,2008,DEM: A variational treatment of dynamic systems,NeuroImage,41,849-885
+friston2009plos,"Friston, 2009",10.1371/journal.pbio.1000033,OK,Friston,2009,Causal Modelling and Brain Connectivity in Functional Magnetic Resonance Imaging,PLoS Biology,7,e1000033
+friston2011disc,"Friston et al., 2011",10.1016/j.neuroimage.2010.12.039,OK,Friston,2011,Network discovery with DCM,NeuroImage,56,1202-1221
+friston2011post,"Friston & Penny, 2011",10.1016/j.neuroimage.2011.03.062,OK,Friston,2011,Post hoc Bayesian model selection,NeuroImage,56,2089-2099
+friston2011rev,(not cited),10.1089/brain.2011.0008,OK,Friston,2011,Functional and Effective Connectivity: A Review,Brain Connectivity,1,13-36
+friston2012csd,"Friston et al., 2012",10.1016/j.neuroimage.2011.07.048,OK,Friston,2012,"DCM for complex-valued data: Cross-spectra, coherence and phase-delays",NeuroImage,59,439-455
+friston2013gc,"Friston et al., 2013",10.1016/j.conb.2012.11.010,OK,Friston,2013,Analysing connectivity with Granger causality and dynamic causal modelling,Current Opinion in Neurobiology,23,172-178
+friston2014nodes,"Friston et al., 2014a",10.1016/j.neuroimage.2014.05.056,OK,Friston,2014,On nodes and modes in resting state fMRI,NeuroImage,99,533-547
+friston2014spdcm,"Friston et al., 2014b",10.1016/j.neuroimage.2013.12.009,OK,Friston,2014,A DCM for resting state fMRI,NeuroImage,94,396-407
+friston2016peb,"Friston et al., 2016",10.1016/j.neuroimage.2015.11.015,OK,Friston,2016,Bayesian model reduction and empirical Bayes for group (DCM) studies,NeuroImage,128,413-431
+friston2019rev,"Friston et al., 2019",10.1016/j.neuroimage.2017.02.045,OK,Friston,2019,Dynamic causal modelling revisited,NeuroImage,199,730-744
+garey1999,"Brodmann & Garey, 1999",10.1142/p151,OK,J Garey,1999,Brodmann's ‘Localisation in the Cerebral Cortex’ (1909 original; English translation by L. J. Garey),,,
+gerstein1969,(not cited),10.1126/science.164.3881.828,OK,Gerstein,1969,Simultaneously Recorded Trains of Action Potentials: Analysis and Functional Interpretation,Science,164,828-830
+gilson2016,"Gilson et al., 2016",10.1371/journal.pcbi.1004762,OK,Gilson,2016,Estimation of Directed Effective Connectivity from fMRI Functional Connectivity Hints at Asymmetries of Cortical Connectome,PLOS Computational Biology,12,e1004762
+glasser2013,"Glasser et al., 2013",10.1016/j.neuroimage.2013.04.127,OK,Glasser,2013,The minimal preprocessing pipelines for the Human Connectome Project,NeuroImage,80,105-124
+glasser2016,"Glasser et al., 2016",10.1038/nature18933,OK,Glasser,2016,A multi-modal parcellation of human cerebral cortex,Nature,536,171-178
+glover1999,"Glover, 1999",10.1006/nimg.1998.0419,OK,Glover,1999,Deconvolution of Impulse Response in Event-Related BOLD fMRI1,NeuroImage,9,416-429
+glover2000,"Glover et al., 2000",10.1002/1522-2594(200007)44:1<162::AID-MRM23>3.0.CO;2-E,OK,Glover,2000,Image-based method for retrospective correction of physiological motion effects in fMRI: RETROICOR,Magnetic Resonance in Medicine,44,162-167
+goldstein2007,"Goldstein et al., 2007",10.1016/j.biopsych.2006.06.027,OK,Goldstein,2007,Hypothalamic Abnormalities in Schizophrenia: Sex Effects and Genetic Vulnerability,Biological Psychiatry,61,935-945
+gordon2016,"Gordon et al., 2016",10.1093/cercor/bhu239,OK,Gordon,2016,Generation and Evaluation of a Cortical Area Parcellation from Resting-State Correlations,Cerebral Cortex,26,288-303
+gorgolewski2011,"Gorgolewski et al., 2011",10.3389/fninf.2011.00013,OK,Gorgolewski,2011,"Nipype: A Flexible, Lightweight and Extensible Neuroimaging Data Processing Framework in Python",Frontiers in Neuroinformatics,5,
+gorgolewski2016,"Gorgolewski et al., 2016",10.1038/sdata.2016.44,OK,Gorgolewski,2016,"The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments",Scientific Data,3,
+gorgolewski2017,"Gorgolewski et al., 2017",10.12688/f1000research.11964.2,OK,Gorgolewski,2017,Preprocessed Consortium for Neuropsychiatric Phenomics dataset,F1000Research,6,1262
+grabner2006,"Grabner et al., 2006",10.1007/11866763_8,OK,Grabner,2006,Symmetric Atlasing and Model Based Segmentation: An Application to the Hippocampus in Older Adults,Lecture Notes in Computer Science,,58-66
+greicius2003,"Greicius et al., 2003",10.1073/pnas.0135058100,OK,Greicius,2003,Functional connectivity in the resting brain: A network analysis of the default mode hypothesis,Proceedings of the National Academy of Sciences,100,253-258
+greve2009,"Greve & Fischl, 2009",10.1016/j.neuroimage.2009.06.060,OK,Greve,2009,Accurate and robust brain image alignment using boundary-based registration,NeuroImage,48,63-72
+griffanti2014,"Griffanti et al., 2014",10.1016/j.neuroimage.2014.03.034,OK,Griffanti,2014,ICA-based artefact removal and accelerated fMRI acquisition for improved resting state network imaging,NeuroImage,95,232-247
+griswold2002,"Griswold et al., 2002",10.1002/mrm.10171,OK,Griswold,2002,Generalized autocalibrating partially parallel acquisitions (GRAPPA),Magnetic Resonance in Medicine,47,1202-1210
+hagmann2008,(not cited),10.1371/journal.pbio.0060159,OK,Hagmann,2008,Mapping the Structural Core of Human Cerebral Cortex,PLoS Biology,6,e159
+havlicek2015,"Havlicek et al., 2015",10.1016/j.neuroimage.2015.07.078,OK,Havlicek,2015,Physiologically informed dynamic causal modeling of fMRI data,NeuroImage,122,355-372
+hawrylycz2012,"Hawrylycz et al., 2012",10.1038/nature11405,OK,Hawrylycz,2012,An anatomically comprehensive atlas of the adult human brain transcriptome,Nature,489,391-399
+holmes1998,"Holmes et al., 1998",10.1097/00004728-199803000-00032,OK,Holmes,1998,Enhancement of MR Images Using Registration for Signal Averaging,Journal of Computer Assisted Tomography,22,324-333
+hutchison2013,"Hutchison et al., 2013",10.1016/j.neuroimage.2013.05.079,OK,Hutchison,2013,"Dynamic functional connectivity: Promise, issues, and interpretations",NeuroImage,80,360-378
+iglesias2018,"Iglesias et al., 2018",10.1016/j.neuroimage.2018.08.012,OK,Iglesias,2018,A probabilistic atlas of the human thalamic nuclei combining ex vivo MRI and histology,NeuroImage,183,314-326
+jenkinson2001,"Jenkinson & Smith, 2001",10.1016/S1361-8415(01)00036-6,OK,Jenkinson,2001,A global optimisation method for robust affine registration of brain images,Medical Image Analysis,5,143-156
+jenkinson2002,"Jenkinson et al., 2002",10.1006/nimg.2002.1132,OK,Jenkinson,2002,Improved Optimization for the Robust and Accurate Linear Registration and Motion Correction of Brain Images,NeuroImage,17,825-841
+jenkinson2012,"Jenkinson et al., 2012",10.1016/j.neuroimage.2011.09.015,OK,Jenkinson,2012,FSL,NeuroImage,62,782-790
+jezzard1995,"Jezzard & Balaban, 1995",10.1002/mrm.1910340111,OK,Jezzard,1995,Correction for geometric distortion in echo planar images from B0 field variations,Magnetic Resonance in Medicine,34,65-73
+josephs1997,"Josephs et al., 1997",10.1002/(SICI)1097-0193(1997)5:4<243::AID-HBM7>3.0.CO;2-3,OK,Josephs,1997,Event-related f MRI,Human Brain Mapping,5,243-248
+kahan2013,"Kahan & Foltynie, 2013",10.1016/j.neuroimage.2013.07.008,OK,Kahan,2013,Understanding DCM: Ten simple rules for the clinician,NeuroImage,83,542-549
+kasper2017,"Kasper et al., 2017",10.1016/j.jneumeth.2016.10.019,OK,Kasper,2017,The PhysIO Toolbox for Modeling Physiological Noise in fMRI Data,Journal of Neuroscience Methods,276,56-72
+kiebel2006,"Kiebel et al., 2006",10.1016/j.neuroimage.2005.12.055,OK,Kiebel,2006,Dynamic causal modelling of evoked responses in EEG/MEG with lead field parameterization,NeuroImage,30,1273-1284
+klein2012,"Klein & Tourville, 2012",10.3389/fnins.2012.00171,OK,Klein,2012,101 Labeled Brain Images and a Consistent Human Cortical Labeling Protocol,Frontiers in Neuroscience,6,
+kong2019,"Kong et al., 2019",10.1093/cercor/bhy123,OK,Kong,2019,"Spatial Topography of Individual-Specific Cortical Networks Predicts Human Cognition, Personality, and Emotion",Cerebral Cortex,29,2533-2551
+krauth2010,"Krauth et al., 2010",10.1016/j.neuroimage.2009.10.042,OK,Krauth,2010,A mean three-dimensional atlas of the human thalamus: Generation from multiple histological data,NeuroImage,49,2053-2062
+kumar1975,"Kumar et al., 1975",10.1016/0022-2364(75)90224-3,OK,Kumar,1975,NMR Fourier zeugmatography,Journal of Magnetic Resonance (1969),18,69-83
+kundu2012,"Kundu et al., 2012",10.1016/j.neuroimage.2011.12.028,OK,Kundu,2012,Differentiating BOLD and non-BOLD signals in fMRI time series using multi-echo EPI,NeuroImage,60,1759-1770
+kwong1992,"Kwong et al., 1992",10.1073/pnas.89.12.5675,OK,Kwong,1992,Dynamic magnetic resonance imaging of human brain activity during primary sensory stimulation.,Proceedings of the National Academy of Sciences,89,5675-5679
+kwong2012,"Kwong, 2012",10.1016/j.neuroimage.2011.07.089,OK,Kwong,2012,Record of a single fMRI experiment in May of 1991,NeuroImage,62,610-612
+lancaster2000,"Lancaster et al., 2000",10.1002/1097-0193(200007)10:3<120::AID-HBM30>3.0.CO;2-8,OK,Lancaster,2000,Automated Talairach Atlas labels for functional brain mapping,Human Brain Mapping,10,120-131
+lancaster2007,"Lancaster et al., 2007",10.1002/hbm.20345,OK,Lancaster,2007,Bias between MNI and Talairach coordinates analyzed using the ICBM‐152 brain template,Human Brain Mapping,28,1194-1205
+larkman2001,"Larkman et al., 2001",10.1002/1522-2586(200102)13:2<313::AID-JMRI1045>3.0.CO;2-W,OK,Larkman,2001,Use of multicoil arrays for separation of signal from multiple slices simultaneously excited,Journal of Magnetic Resonance Imaging,13,313-317
+lauterbur1973,"Lauterbur, 1973",10.1038/242190a0,OK,LAUTERBUR,1973,Image Formation by Induced Local Interactions: Examples Employing Nuclear Magnetic Resonance,Nature,242,190-191
+li2011,"Li et al., 2011",10.1016/j.neuroimage.2011.01.085,OK,Li,2011,Generalised filtering and stochastic DCM for fMRI,NeuroImage,58,442-457
+logothetis2001,"Logothetis et al., 2001",10.1038/35084005,OK,Logothetis,2001,Neurophysiological investigation of the basis of the fMRI signal,Nature,412,150-157
+lohmann2012,"Lohmann et al., 2012",10.1016/j.neuroimage.2011.09.025,OK,Lohmann,2012,Critical comments on dynamic causal modelling,NeuroImage,59,2322-2329
+makris2006,"Makris et al., 2006",10.1016/j.schres.2005.11.020,OK,Makris,2006,Decreased volume of left and total anterior insular lobule in schizophrenia,Schizophrenia Research,83,155-171
+mansfield1973,"Mansfield & Grannell, 1973",10.1088/0022-3719/6/22/007,OK,Mansfield,1973,NMR 'diffraction' in solids?,Journal of Physics C: Solid State Physics,6,L422-L426
+mansfield1977,"Mansfield, 1977",10.1088/0022-3719/10/3/004,OK,Mansfield,1977,Multi-planar image formation using NMR spin echoes,Journal of Physics C: Solid State Physics,10,L55-L58
+marek2022,"Marek et al., 2022",10.1038/s41586-022-04492-9,OK,Marek,2022,Reproducible brain-wide association studies require thousands of individuals,Nature,603,654-660
+markiewicz2021,"Markiewicz et al., 2021",10.7554/eLife.71774,OK,Markiewicz,2021,The OpenNeuro resource for sharing of neuroscience data,eLife,10,
+marreiros2008,"Marreiros et al., 2008",10.1016/j.neuroimage.2007.08.019,OK,Marreiros,2008,Dynamic causal modelling for fMRI: A two-state model,NeuroImage,39,269-278
+mazziotta1995,"Mazziotta et al., 1995",10.1006/nimg.1995.1012,OK,Mazziotta,1995,A Probabilistic Atlas of the Human Brain: Theory and Rationale for Its Development,NeuroImage,2,89-101
+mazziotta2001,"Mazziotta et al., 2001",10.1098/rstb.2001.0915,OK,Mazziotta,2001,A probabilistic atlas and reference system for the human brain: International Consortium for Brain Mapping (ICBM),Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences,356,1293-1322
+mcintosh1994,"McIntosh & Gonzalez‐Lima, 1994",10.1002/hbm.460020104,MISMATCH,McLntosh,1994,Structural equation modeling and its application to network analysis in functional brain imaging,Human Brain Mapping,2,2-22
+mckeown1998,"Mckeown et al., 1998",10.1002/(SICI)1097-0193(1998)6:3<160::AID-HBM5>3.0.CO;2-1,OK,Mckeown,1998,Analysis of fMRI data by blind separation into independent spatial components,Human Brain Mapping,6,160-188
+moeller2010,"Moeller et al., 2010",10.1002/mrm.22361,OK,Moeller,2010,"Multiband multislice GE‐EPI at 7 tesla, with 16‐fold acceleration using partial parallel imaging with application to high spatial and temporal whole‐brain fMRI",Magnetic Resonance in Medicine,63,1144-1153
+moran2009,"Moran et al., 2009",10.1016/j.neuroimage.2008.09.048,OK,Moran,2009,Dynamic causal models of steady-state responses,NeuroImage,44,796-811
+murphy2009,"Murphy et al., 2009",10.1016/j.neuroimage.2008.09.036,OK,Murphy,2009,The impact of global signal regression on resting state correlations: Are anti-correlated networks introduced?,NeuroImage,44,893-905
+novelli2024,"Novelli et al., 2024",10.1162/netn_a_00348,OK,Novelli,2024,Spectral dynamic causal modeling: A didactic introduction and its relationship with functional connectivity,Network Neuroscience,8,178-202
+ogawa1990a,"Ogawa et al., 1990a",10.1073/pnas.87.24.9868,OK,Ogawa,1990,Brain magnetic resonance imaging with contrast dependent on blood oxygenation.,Proceedings of the National Academy of Sciences,87,9868-9872
+ogawa1990b,"Ogawa et al., 1990b",10.1002/mrm.1910140108,OK,Ogawa,1990,Oxygenation‐sensitive contrast in magnetic resonance image of rodent brain at high magnetic fields,Magnetic Resonance in Medicine,14,68-78
+ogawa1990c,"Ogawa & Lee, 1990",10.1002/mrm.1910160103,OK,Ogawa,1990,Magnetic resonance imaging of blood vessels at high fields: In vivo and in vitro measurements and image simulation,Magnetic Resonance in Medicine,16,9-18
+ogawa1992,"Ogawa et al., 1992",10.1073/pnas.89.13.5951,OK,Ogawa,1992,Intrinsic signal changes accompanying sensory stimulation: functional brain mapping with magnetic resonance imaging.,Proceedings of the National Academy of Sciences,89,5951-5955
+ogawa2012,"Ogawa, 2012",10.1016/j.neuroimage.2012.01.091,OK,Ogawa,2012,Finding the BOLD effect in brain images,NeuroImage,62,608-609
+parkes2018,"Parkes et al., 2018",10.1016/j.neuroimage.2017.12.073,OK,Parkes,2018,"An evaluation of the efficacy, reliability, and sensitivity of motion correction strategies for resting-state functional MRI",NeuroImage,171,415-436
+pauli2018,"Pauli et al., 2018",10.1038/sdata.2018.63,OK,Pauli,2018,A high-resolution probabilistic in vivo atlas of human subcortical brain nuclei,Scientific Data,5,
+pauling1936,"Pauling & Coryell, 1936",10.1073/pnas.22.4.210,OK,Pauling,1936,"The Magnetic Properties and Structure of Hemoglobin, Oxyhemoglobin and Carbonmonoxyhemoglobin",Proceedings of the National Academy of Sciences,22,210-216
+penny2004,"Penny et al., 2004",10.1016/j.neuroimage.2004.03.026,OK,Penny,2004,Comparing dynamic causal models,NeuroImage,22,1157-1172
+penny2010,"Penny et al., 2010",10.1371/journal.pcbi.1000709,OK,Penny,2010,Comparing Families of Dynamic Causal Models,PLoS Computational Biology,6,e1000709
+poldrack2013,"Poldrack et al., 2013",10.3389/fninf.2013.00012,OK,Poldrack,2013,Toward open sharing of task-based fMRI data: the OpenfMRI project,Frontiers in Neuroinformatics,7,
+poldrack2016,"Poldrack et al., 2016",10.1038/sdata.2016.110,OK,Poldrack,2016,A phenome-wide examination of neural and cognitive function,Scientific Data,3,
+poldrack2017,"Poldrack et al., 2017",10.1038/nrn.2016.167,OK,Poldrack,2017,Scanning the horizon: towards transparent and reproducible neuroimaging research,Nature Reviews Neuroscience,18,115-126
+power2011,"Power et al., 2011",10.1016/j.neuron.2011.09.006,OK,Power,2011,Functional Network Organization of the Human Brain,Neuron,72,665-678
+power2012,"Power et al., 2012",10.1016/j.neuroimage.2011.10.018,OK,Power,2012,Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion,NeuroImage,59,2142-2154
+power2014,"Power et al., 2014",10.1016/j.neuroimage.2013.08.048,OK,Power,2014,"Methods to detect, characterize, and remove motion artifact in resting state fMRI",NeuroImage,84,320-341
+prando2020,"Prando et al., 2020",10.1016/j.neuroimage.2019.116367,OK,Prando,2020,Sparse DCM for whole-brain effective connectivity from resting-state fMRI data,NeuroImage,208,116367
+pruessmann1999,"Pruessmann et al., 1999",10.1002/(SICI)1522-2594(199911)42:5<952::AID-MRM16>3.0.CO;2-S,OK,Pruessmann,1999,SENSE: Sensitivity encoding for fast MRI,Magnetic Resonance in Medicine,42,952-962
+pruim2015,"Pruim et al., 2015",10.1016/j.neuroimage.2015.02.064,OK,Pruim,2015,ICA-AROMA: A robust ICA-based strategy for removing motion artifacts from fMRI data,NeuroImage,112,267-277
+purcell1946,"Purcell et al., 1946",10.1103/PhysRev.69.37,OK,Purcell,1946,Resonance Absorption by Nuclear Magnetic Moments in a Solid,Physical Review,69,37-38
+raichle2001,"Raichle et al., 2001",10.1073/pnas.98.2.676,OK,Raichle,2001,A default mode of brain function,Proceedings of the National Academy of Sciences,98,676-682
+ramsey2010,"Ramsey et al., 2010",10.1016/j.neuroimage.2009.08.065,OK,Ramsey,2010,Six problems for causal inference from fMRI,NeuroImage,49,1545-1558
+razi2015,"Razi et al., 2015",10.1016/j.neuroimage.2014.11.027,OK,Razi,2015,Construct validation of a DCM for resting state fMRI,NeuroImage,106,1-14
+razi2017,"Razi et al., 2017",10.1162/NETN_a_00015,OK,Razi,2017,Large-scale DCMs for resting-state fMRI,Network Neuroscience,1,222-241
+rigoux2014,(not cited),10.1016/j.neuroimage.2013.08.065,OK,Rigoux,2014,Bayesian model selection for group studies : Revisited,NeuroImage,84,971-985
+robinson2014,"Robinson et al., 2014",10.1016/j.neuroimage.2014.05.069,OK,Robinson,2014,MSM: A new flexible framework for Multimodal Surface Matching,NeuroImage,100,414-426
+roebroeck2005,"Roebroeck et al., 2005",10.1016/j.neuroimage.2004.11.017,OK,Roebroeck,2005,Mapping directed influence over the brain using Granger causality and fMRI,NeuroImage,25,230-242
+rolls2015,"Rolls et al., 2015",10.1016/j.neuroimage.2015.07.075,OK,Rolls,2015,Implementation of a new parcellation of the orbitofrontal cortex in the automated anatomical labeling atlas,NeuroImage,122,1-5
+rolls2020,"Rolls et al., 2020",10.1016/j.neuroimage.2019.116189,OK,Rolls,2020,Automated anatomical labelling atlas 3,NeuroImage,206,116189
+roy1890,"Roy & Sherrington, 1890",10.1113/jphysiol.1890.sp000321,OK,Roy,1890,On the Regulation of the Blood‐supply of the Brain,The Journal of Physiology,11,85-158
+salimi2014,"Salimi-Khorshidi et al., 2014",10.1016/j.neuroimage.2013.11.046,OK,Salimi-Khorshidi,2014,Automatic denoising of functional MRI data: Combining independent component analysis and hierarchical fusion of classifiers,NeuroImage,90,449-468
+sanchez2019,"Sanchez-Romero et al., 2019",10.1162/netn_a_00061,OK,Sanchez-Romero,2019,Estimating feedforward and feedback effective connections from fMRI time series: Assessments of statistical methods,Network Neuroscience,3,274-306
+satterthwaite2012,"Satterthwaite et al., 2012",10.1016/j.neuroimage.2011.12.063,OK,Satterthwaite,2012,Impact of in-scanner head motion on multiple measures of functional connectivity: Relevance for studies of neurodevelopment in youth,NeuroImage,60,623-632
+satterthwaite2013,"Satterthwaite et al., 2013",10.1016/j.neuroimage.2012.08.052,OK,Satterthwaite,2013,An improved framework for confound regression and filtering for control of motion artifact in the preprocessing of resting-state functional connectivity data,NeuroImage,64,240-256
+schaefer2018,"Schaefer et al., 2018",10.1093/cercor/bhx179,OK,Schaefer,2018,Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI,Cerebral Cortex,28,3095-3114
+seghier2013,"Seghier & Friston, 2013",10.1016/j.neuroimage.2012.12.005,OK,Seghier,2013,Network discovery with large DCMs,NeuroImage,68,181-191
+seitzman2020,"Seitzman et al., 2020",10.1016/j.neuroimage.2019.116290,OK,Seitzman,2020,A set of functionally-defined brain regions with improved representation of the subcortex and cerebellum,NeuroImage,206,116290
+seth2015,"Seth et al., 2015",10.1523/JNEUROSCI.4399-14.2015,OK,Seth,2015,Granger Causality Analysis in Neuroscience and Neuroimaging,The Journal of Neuroscience,35,3293-3297
+setsompop2012,"Setsompop et al., 2012",10.1002/mrm.23097,OK,Setsompop,2012,Blipped‐controlled aliasing in parallel imaging for simultaneous multislice echo planar imaging with reduced g ‐factor penalty,Magnetic Resonance in Medicine,67,1210-1224
+sharaev2016,"Sharaev et al., 2016",10.3389/fnhum.2016.00014,OK,Sharaev,2016,Effective Connectivity within the Default Mode Network: Dynamic Causal Modeling of Resting-State fMRI Data,Frontiers in Human Neuroscience,10,
+shen2013,"Shen et al., 2013",10.1016/j.neuroimage.2013.05.081,OK,Shen,2013,Groupwise whole-brain parcellation from resting-state fMRI data for network node identification,NeuroImage,82,403-415
+shulman1997,"Shulman et al., 1997",10.1162/jocn.1997.9.5.648,OK,Shulman,1997,Common Blood Flow Changes across Visual Tasks: II. Decreases in Cerebral Cortex,Journal of Cognitive Neuroscience,9,648-663
+sladky2011,"Sladky et al., 2011",10.1016/j.neuroimage.2011.06.078,OK,Sladky,2011,Slice-timing effects and their correction in functional MRI,NeuroImage,58,588-594
+smith2004,"Smith et al., 2004",10.1016/j.neuroimage.2004.07.051,OK,Smith,2004,Advances in functional and structural MR image analysis and implementation as FSL,NeuroImage,23,S208-S219
+smith2009,"Smith et al., 2009",10.1073/pnas.0905267106,OK,Smith,2009,Correspondence of the brain's functional architecture during activation and rest,Proceedings of the National Academy of Sciences,106,13040-13045
+smith2011,"Smith et al., 2011",10.1016/j.neuroimage.2010.08.063,OK,Smith,2011,Network modelling methods for FMRI,NeuroImage,54,875-891
+sporns2005,(not cited),10.1371/journal.pcbi.0010042,OK,Sporns,2005,The Human Connectome: A Structural Description of the Human Brain,PLoS Computational Biology,1,e42
+stehling1991,"Stehling et al., 1991",10.1126/science.1925560,OK,Stehling,1991,Echo-Planar Imaging: Magnetic Resonance Imaging in a Fraction of a Second,Science,254,43-50
+stephan2007,"Stephan et al., 2007",10.1016/j.neuroimage.2007.07.040,OK,Stephan,2007,Comparing hemodynamic models with DCM,NeuroImage,38,387-401
+stephan2008,"Stephan et al., 2008",10.1016/j.neuroimage.2008.04.262,OK,Stephan,2008,Nonlinear dynamic causal models for fMRI,NeuroImage,42,649-662
+stephan2009bms,"Stephan et al., 2009",10.1016/j.neuroimage.2009.03.025,OK,Stephan,2009,Bayesian model selection for group studies,NeuroImage,46,1004-1017
+stephan2009schz,(not cited),10.1093/schbul/sbn176,OK,Stephan,2009,Dysconnection in Schizophrenia: From Abnormal Synaptic Plasticity to Failures of Self-monitoring,Schizophrenia Bulletin,35,509-527
+stephan2010,"Stephan et al., 2010",10.1016/j.neuroimage.2009.11.015,OK,Stephan,2010,Ten simple rules for dynamic causal modeling,NeuroImage,49,3099-3109
+thulborn1982,"Thulborn et al., 1982",10.1016/0304-4165(82)90333-6,OK,Thulborn,1982,Oxygenation dependence of the transverse relaxation time of water protons in whole blood at high field,Biochimica et Biophysica Acta (BBA) - General Subjects,714,265-270
+tian2020,"Tian et al., 2020",10.1038/s41593-020-00711-6,OK,Tian,2020,Topographic organization of the human subcortex unveiled with functional connectivity gradients,Nature Neuroscience,23,1421-1432
+tierney2025,"Tierney et al., 2025",10.21105/joss.08103,OK,Tierney,2025,SPM 25: open source neuroimaging analysis software,Journal of Open Source Software,10,8103
+triarhou2009,"von Economo et al., 2009",10.1159/isbn.978-3-8055-9062-4,OK,,2009,Cellular Structure of the Human Cerebral Cortex (1925 original; English translation edited by L. C. Triarhou),,,
+turner1991,"Turner et al., 1991",10.1002/mrm.1910220117,OK,Turner,1991,Echo‐planar time course MRI of cat brain oxygenation changes,Magnetic Resonance in Medicine,22,159-166
+tzourio2002,"Tzourio-Mazoyer et al., 2002",10.1006/nimg.2001.0978,OK,Tzourio-Mazoyer,2002,Automated Anatomical Labeling of Activations in SPM Using a Macroscopic Anatomical Parcellation of the MNI MRI Single-Subject Brain,NeuroImage,15,273-289
+vandijk2012,"Van Dijk et al., 2012",10.1016/j.neuroimage.2011.07.044,OK,Van Dijk,2012,The influence of head motion on intrinsic functional connectivity MRI,NeuroImage,59,431-438
+vanessen2005,"Van Essen, 2005",10.1016/j.neuroimage.2005.06.058,OK,Van Essen,2005,"A Population-Average, Landmark- and Surface-based (PALS) atlas of human cerebral cortex",NeuroImage,28,635-662
+vanessen2012,"Van Essen et al., 2012",10.1093/cercor/bhr291,OK,Van Essen,2012,Parcellations and Hemispheric Asymmetries of Human Cerebral Cortex Analyzed on Surface-Based Atlases,Cerebral Cortex,22,2241-2262
+vanessen2013,"Van Essen et al., 2013",10.1016/j.neuroimage.2013.05.041,OK,Van Essen,2013,The WU-Minn Human Connectome Project: An overview,NeuroImage,80,62-79
+whitfield2012,"Whitfield-Gabrieli & Nieto-Castanon, 2012",10.1089/brain.2012.0073,OK,Whitfield-Gabrieli,2012,Conn : A Functional Connectivity Toolbox for Correlated and Anticorrelated Brain Networks,Brain Connectivity,2,125-141
+woolrich2001,"Woolrich et al., 2001",10.1006/nimg.2001.0931,OK,Woolrich,2001,Temporal Autocorrelation in Univariate Linear Modeling of FMRI Data,NeuroImage,14,1370-1386
+worsley1995,"Worsley & Friston, 1995",10.1006/nimg.1995.1023,OK,Worsley,1995,Analysis of fMRI Time-Series Revisited: Again,NeuroImage,2,173-181
+worsley2002,"Worsley et al., 2002",10.1006/nimg.2001.0933,OK,Worsley,2002,A General Statistical Analysis for fMRI Data,NeuroImage,15,1-15
+yan2010,"Yan, 2010",10.3389/fnsys.2010.00013,OK,Yan,2010,DPARSF: a MATLAB toolbox for “pipeline” data analysis of resting-state fMRI,Frontiers in System Neuroscience,,
+yarkoni2011,"Yarkoni et al., 2011",10.1038/nmeth.1635,OK,Yarkoni,2011,Large-scale automated synthesis of human functional neuroimaging data,Nature Methods,8,665-670
+yeo2011,"Thomas Yeo et al., 2011",10.1152/jn.00338.2011,OK,Thomas Yeo,2011,The organization of the human cerebral cortex estimated by intrinsic functional connectivity,Journal of Neurophysiology,106,1125-1165
+zang2004,"Zang et al., 2004",10.1016/j.neuroimage.2003.12.030,OK,Zang,2004,Regional homogeneity approach to fMRI data analysis,NeuroImage,22,394-400
+zang2007,"Zang et al., 2007",10.1016/j.braindev.2006.07.002,MISMATCH,Yu-Feng,2007,Altered baseline brain activity in children with ADHD revealed by resting-state functional MRI,Brain and Development,29,83-91
+zeidman2019a,"Zeidman et al., 2019a",10.1016/j.neuroimage.2019.06.031,OK,Zeidman,2019,"A guide to group effective connectivity analysis, part 1: First level analysis with DCM for fMRI",NeuroImage,200,174-190
+zeidman2019b,"Zeidman et al., 2019b",10.1016/j.neuroimage.2019.06.032,OK,Zeidman,2019,"A guide to group effective connectivity analysis, part 2: Second level analysis with PEB",NeuroImage,200,12-25
+zeidman2023,"Zeidman et al., 2023",10.1016/j.neuroimage.2023.120310,OK,Zeidman,2023,A primer on Variational Laplace (VL),NeuroImage,279,120310

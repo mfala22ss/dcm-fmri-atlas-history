@@ -1,0 +1,21 @@
+// Real-time motion frames, notes drawer, back key, click and phone width. Usage: node scripts/extra.mjs <output folder>
+import { pathToFileURL } from "node:url";
+import puppeteer from "puppeteer-core";
+const out = process.argv[2];
+const b = await puppeteer.launch({ executablePath: process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", headless: "new", args: ["--use-gl=angle", "--enable-webgl", "--ignore-gpu-blocklist"], defaultViewport: { width: 1600, height: 900 } });
+const p = await b.newPage(); await p.setOfflineMode(true);
+const errors = []; p.on("pageerror", (e) => errors.push(e.message)); p.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const url = pathToFileURL("dist/index.html").href;
+const at = () => p.evaluate(() => location.hash);
+await p.goto(`${url}#1`); await wait(2500);
+let n = 0; const shot = async (name) => p.screenshot({ path: `${out}/${String(n++).padStart(2, "0")}-${name}.png` });
+await p.keyboard.press("ArrowRight"); await wait(250); await shot("1to2");
+await p.keyboard.press("ArrowRight"); await wait(250); await shot("2to3"); await wait(2200); await shot("3rest");
+await p.keyboard.press("ArrowLeft"); await wait(200); console.log("back key ->", await at());
+await p.goto(`${url}#24.1`); await p.reload(); await wait(1500); await p.keyboard.press("ArrowRight"); await wait(500); await shot("abc-mid"); await wait(2500);
+await p.keyboard.press("ArrowRight"); await wait(2500); await shot("abc-rest");
+await p.mouse.click(1200, 500); await wait(400); console.log("click ->", await at());
+await p.keyboard.press("n"); await wait(1500); await shot("notes"); await p.keyboard.press("n");
+await p.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true }); await p.goto(`${url}#24.3`); await p.reload(); await wait(2500); await shot("phone");
+await b.close(); console.log(errors.length ? errors : "no errors"); process.exit(errors.length ? 1 : 0);

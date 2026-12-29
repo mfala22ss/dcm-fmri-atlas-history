@@ -1,0 +1,21 @@
+\usepackage{fancyhdr}
+\usepackage{etoolbox}
+\usepackage{ragged2e}
+\AtEndDocument{\label{LastPage}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{gray} DCM, spDCM, fMRI and atlases: a history}
+\fancyhead[R]{\sffamily\footnotesize\color{gray} Meshaal Alenezi, 2026}
+\fancyfoot[C]{\sffamily\footnotesize Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\sffamily\footnotesize Page \thepage\ of \pageref{LastPage}}\renewcommand{\headrulewidth}{0pt}}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3ex \@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}{\sffamily\Large\bfseries\color{NavyBlue}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-2.5ex\@plus -1ex \@minus -.2ex}{1ex \@plus .2ex}{\sffamily\large\bfseries}}
+\makeatother
+\setcounter{secnumdepth}{0}
+\AtBeginEnvironment{longtable}{\footnotesize\RaggedRight}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\sloppy

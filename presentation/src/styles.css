@@ -1,0 +1,48 @@
+:root { --paper: #f1f4fa; --ink: #14183d; --soft: #474d74; --line: #cfd6e6; --card: #ffffff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; width: 100%; position: fixed; background: var(--paper); overflow: hidden; }
+body { font-family: "Schibsted Grotesk Variable", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+#root { height: 100%; }
+.viewport { position: fixed; inset: 0; display: grid; place-items: center; overflow: hidden; transition: background .7s; }
+.stage { position: absolute; left: 50%; top: 50%; width: 1600px; height: 900px; transform-origin: 0 0; cursor: pointer; }
+.layer { position: absolute; inset: 0; pointer-events: none; }
+.slide { position: absolute; inset: 0; }
+.abs { position: absolute; }
+h1, h2, h3, p, dl, dd, dt { margin: 0; }
+h1 { font-weight: 800; font-size: 104px; line-height: .98; letter-spacing: -.035em; text-wrap: balance; }
+h2 { font-weight: 800; font-size: 60px; line-height: 1.04; letter-spacing: -.028em; text-wrap: balance; }
+h3 { font-weight: 750; font-size: 32px; line-height: 1.14; letter-spacing: -.015em; }
+.lead { font-size: 28px; line-height: 1.38; color: var(--soft); text-wrap: pretty; }
+.p { font-size: 23px; line-height: 1.42; color: var(--soft); text-wrap: pretty; }
+.p b, .lead b { color: var(--ink); font-weight: 700; }
+.small { font-size: 19px; line-height: 1.4; color: var(--soft); }
+.num { font-weight: 850; letter-spacing: -.045em; line-height: .9; }
+.head { position: absolute; left: 90px; top: 92px; }
+.cite { position: absolute; left: 90px; bottom: 26px; width: 1150px; font-size: 15px; line-height: 1.35; color: #5a6088; }
+.foot { position: absolute; right: 60px; bottom: 20px; display: flex; align-items: center; gap: 6px; font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.foot button { all: unset; cursor: pointer; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; }
+.foot button:hover { background: rgba(20, 24, 61, .1); }
+.foot button:focus-visible { outline: 3px solid currentColor; }
+.foot .count { min-width: 74px; text-align: center; }
+.region { position: absolute; left: 0; top: 0; padding: 3px 11px 4px; border-radius: 8px; background: var(--ink); color: #fff; font-weight: 700; font-size: 20px; white-space: nowrap; }
+.card { background: var(--card); border-radius: 18px; padding: 26px 30px; }
+.tick { position: absolute; left: 0; font-size: 18px; font-weight: 600; color: #5a6088; }
+.lab { position: absolute; width: 290px; font-size: 26px; line-height: 1.2; color: var(--ink); }
+.lab b { display: block; font-weight: 800; font-size: 28px; }
+.lab.big { font-weight: 650; }
+.notes { position: absolute; left: 0; right: 0; bottom: 0; max-height: 520px; overflow: auto; padding: 32px 90px 36px; background: var(--ink); color: #fff; display: grid; grid-template-columns: 1.3fr 1fr; gap: 60px; cursor: default; }
+.notes p { font-size: 24px; line-height: 1.45; }
+.notes h4 { margin: 0 0 10px; font-size: 18px; font-weight: 600; color: #b9c2ee; }
+.notes dt { font-weight: 700; font-size: 19px; }
+.notes dd { font-size: 18px; line-height: 1.35; margin-bottom: 12px; color: #d9def8; }
+.gloss { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 50px; }
+.gloss dt { font-weight: 800; font-size: 29px; }
+.gloss dd { font-size: 23px; line-height: 1.35; color: var(--soft); }
+@media print { @page { size: 1600px 900px; margin: 0; } }
+.lab { background: var(--paper); padding: 0 6px 2px; }
+a { color: inherit; text-decoration: underline; text-underline-offset: .16em; text-decoration-thickness: 1.5px; }
+a:hover { color: #1d3bd1; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+.refs { left: 90px; top: 182px; width: 1420px; height: 670px; margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 50px; column-fill: auto; font-size: 17px; line-height: 1.32; color: var(--soft); }
+.refs li { break-inside: avoid; margin-bottom: 11px; overflow-wrap: anywhere; }
+.refs b { color: var(--ink); font-weight: 650; }

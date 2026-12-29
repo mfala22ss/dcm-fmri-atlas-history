@@ -1,0 +1,716 @@
+[
+ {
+  "who": "Aertsen, A. M., Gerstein, G. L., Habib, M. K., et al.",
+  "year": "1989",
+  "title": "Dynamics of neuronal firing correlation: modulation of \"effective connectivity\"",
+  "where": "Journal of Neurophysiology 61, 900-917",
+  "doi": "10.1152/jn.1989.61.5.900"
+ },
+ {
+  "who": "Almgren, H., Van de Steen, F., Kühn, S., et al.",
+  "year": "2018",
+  "title": "Variability and reliability of effective connectivity within the core default mode network: A multi-site longitudinal spectral DCM study",
+  "where": "NeuroImage 183, 757-768",
+  "doi": "10.1016/j.neuroimage.2018.08.053"
+ },
+ {
+  "who": "Amunts, K., Lepage, C., Borgeat, L., et al.",
+  "year": "2013",
+  "title": "BigBrain: An Ultrahigh-Resolution 3D Human Brain Model",
+  "where": "Science 340, 1472-1475",
+  "doi": "10.1126/science.1235381"
+ },
+ {
+  "who": "Andersson, J. L. R., Skare, S., Ashburner, J.",
+  "year": "2003",
+  "title": "How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging",
+  "where": "NeuroImage 20, 870-888",
+  "doi": "10.1016/S1053-8119(03)00336-7"
+ },
+ {
+  "who": "Ashburner, J., Friston, K. J.",
+  "year": "2005",
+  "title": "Unified segmentation",
+  "where": "NeuroImage 26, 839-851",
+  "doi": "10.1016/j.neuroimage.2005.02.018"
+ },
+ {
+  "who": "Ashburner, J.",
+  "year": "2012",
+  "title": "SPM: A history",
+  "where": "NeuroImage 62, 791-800",
+  "doi": "10.1016/j.neuroimage.2011.10.025"
+ },
+ {
+  "who": "Bandettini, P. A., Wong, E. C., Hinks, R. S., et al.",
+  "year": "1992",
+  "title": "Time course EPI of human brain function during task activation",
+  "where": "Magnetic Resonance in Medicine 25, 390-397",
+  "doi": "10.1002/mrm.1910250220"
+ },
+ {
+  "who": "Behzadi, Y., Restom, K., Liau, J., et al.",
+  "year": "2007",
+  "title": "A component based noise correction method (CompCor) for BOLD and perfusion based fMRI",
+  "where": "NeuroImage 37, 90-101",
+  "doi": "10.1016/j.neuroimage.2007.04.042"
+ },
+ {
+  "who": "Belliveau, J. W., Kennedy, D. N., McKinstry, R. C., et al.",
+  "year": "1991",
+  "title": "Functional Mapping of the Human Visual Cortex by Magnetic Resonance Imaging",
+  "where": "Science 254, 716-719",
+  "doi": "10.1126/science.1948051"
+ },
+ {
+  "who": "Bianciardi, M., Toschi, N., Edlow, B. L., et al.",
+  "year": "2015",
+  "title": "Toward an In Vivo Neuroimaging Template of Human Brainstem Nuclei of the Ascending Arousal, Autonomic, and Motor Systems",
+  "where": "Brain Connectivity 5, 597-607",
+  "doi": "10.1089/brain.2015.0347"
+ },
+ {
+  "who": "Biswal, B., Zerrin Yetkin, F., Haughton, V. M., et al.",
+  "year": "1995",
+  "title": "Functional connectivity in the motor cortex of resting human brain using echo‐planar mri",
+  "where": "Magnetic Resonance in Medicine 34, 537-541",
+  "doi": "10.1002/mrm.1910340409"
+ },
+ {
+  "who": "Biswal, B. B., Mennes, M., Zuo, X., et al.",
+  "year": "2010",
+  "title": "Toward discovery science of human brain function",
+  "where": "Proceedings of the National Academy of Sciences 107, 4734-4739",
+  "doi": "10.1073/pnas.0911855107"
+ },
+ {
+  "who": "Bloch, F.",
+  "year": "1946",
+  "title": "Nuclear Induction",
+  "where": "Physical Review 70, 460-474",
+  "doi": "10.1103/PhysRev.70.460"
+ },
+ {
+  "who": "Botvinik-Nezer, R., Holzmeister, F., Camerer, C. F., et al.",
+  "year": "2020",
+  "title": "Variability in the analysis of a single neuroimaging dataset by many teams",
+  "where": "Nature 582, 84-88",
+  "doi": "10.1038/s41586-020-2314-9"
+ },
+ {
+  "who": "Brett, M., Johnsrude, I. S., Owen, A. M.",
+  "year": "2002",
+  "title": "The problem of functional localization in the human brain",
+  "where": "Nature Reviews Neuroscience 3, 243-249",
+  "doi": "10.1038/nrn756"
+ },
+ {
+  "who": "Brodmann, K., Garey, L. J.",
+  "year": "1999",
+  "title": "Brodmann's ‘Localisation in the Cerebral Cortex’ (1909 original; English translation by L. J. Garey)",
+  "where": "",
+  "doi": "10.1142/p151"
+ },
+ {
+  "who": "Buxton, R. B., Wong, E. C., Frank, L. R.",
+  "year": "1998",
+  "title": "Dynamics of blood flow and oxygenation changes during brain activation: The balloon model",
+  "where": "Magnetic Resonance in Medicine 39, 855-864",
+  "doi": "10.1002/mrm.1910390602"
+ },
+ {
+  "who": "Büchel, C., Friston, K. J.",
+  "year": "1997",
+  "title": "Modulation of connectivity in visual pathways by attention: cortical interactions evaluated with structural equation modelling and fMRI",
+  "where": "Cerebral Cortex 7, 768-778",
+  "doi": "10.1093/cercor/7.8.768"
+ },
+ {
+  "who": "Cox, R. W.",
+  "year": "1996",
+  "title": "AFNI: Software for Analysis and Visualization of Functional Magnetic Resonance Neuroimages",
+  "where": "Computers and Biomedical Research 29, 162-173",
+  "doi": "10.1006/cbmr.1996.0014"
+ },
+ {
+  "who": "Daunizeau, J., David, O., Stephan, K. E.",
+  "year": "2011",
+  "title": "Dynamic causal modelling: A critical review of the biophysical and statistical foundations",
+  "where": "NeuroImage 58, 312-322",
+  "doi": "10.1016/j.neuroimage.2009.11.062"
+ },
+ {
+  "who": "David, O., Kiebel, S. J., Harrison, L. M., et al.",
+  "year": "2006",
+  "title": "Dynamic causal modeling of evoked responses in EEG and MEG",
+  "where": "NeuroImage 30, 1255-1272",
+  "doi": "10.1016/j.neuroimage.2005.10.045"
+ },
+ {
+  "who": "Desikan, R. S., Ségonne, F., Fischl, B., et al.",
+  "year": "2006",
+  "title": "An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest",
+  "where": "NeuroImage 31, 968-980",
+  "doi": "10.1016/j.neuroimage.2006.01.021"
+ },
+ {
+  "who": "Diedrichsen, J.",
+  "year": "2006",
+  "title": "A spatially unbiased atlas template of the human cerebellum",
+  "where": "NeuroImage 33, 127-138",
+  "doi": "10.1016/j.neuroimage.2006.05.056"
+ },
+ {
+  "who": "Eklund, A., Nichols, T. E., Knutsson, H.",
+  "year": "2016",
+  "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+  "where": "Proceedings of the National Academy of Sciences 113, 7900-7905",
+  "doi": "10.1073/pnas.1602413113"
+ },
+ {
+  "who": "Esteban, O., Markiewicz, C. J., Blair, R. W., et al.",
+  "year": "2019",
+  "title": "fMRIPrep: a robust preprocessing pipeline for functional MRI",
+  "where": "Nature Methods 16, 111-116",
+  "doi": "10.1038/s41592-018-0235-4"
+ },
+ {
+  "who": "Evans, A. C., Collins, D. L., Mills, S. R., et al.",
+  "year": "1993",
+  "title": "3D statistical neuroanatomical models from 305 MRI volumes",
+  "where": "1993 IEEE Conference Record Nuclear Science Symposium and Medical Imaging Conference, 1813-1817",
+  "doi": "10.1109/NSSMIC.1993.373602"
+ },
+ {
+  "who": "Fan, L., Li, H., Zhuo, J., et al.",
+  "year": "2016",
+  "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+  "where": "Cerebral Cortex 26, 3508-3526",
+  "doi": "10.1093/cercor/bhw157"
+ },
+ {
+  "who": "Fonov, V., Evans, A., McKinstry, R., et al.",
+  "year": "2009",
+  "title": "Unbiased nonlinear average age-appropriate brain templates from birth to adulthood",
+  "where": "NeuroImage 47, S102",
+  "doi": "10.1016/S1053-8119(09)70884-5"
+ },
+ {
+  "who": "Fox, P. T., Raichle, M. E.",
+  "year": "1986",
+  "title": "Focal physiological uncoupling of cerebral blood flow and oxidative metabolism during somatosensory stimulation in human subjects",
+  "where": "Proceedings of the National Academy of Sciences 83, 1140-1144",
+  "doi": "10.1073/pnas.83.4.1140"
+ },
+ {
+  "who": "Friston, K. J., Holmes, A. P., Worsley, K. J., et al.",
+  "year": "1994",
+  "title": "Statistical parametric maps in functional imaging: A general linear approach",
+  "where": "Human Brain Mapping 2, 189-210",
+  "doi": "10.1002/hbm.460020402"
+ },
+ {
+  "who": "Friston, K. J., Williams, S., Howard, R., et al.",
+  "year": "1996",
+  "title": "Movement‐Related effects in fMRI time‐series",
+  "where": "Magnetic Resonance in Medicine 35, 346-355",
+  "doi": "10.1002/mrm.1910350312"
+ },
+ {
+  "who": "Friston, K. J., Buechel, C., Fink, G. R., et al.",
+  "year": "1997",
+  "title": "Psychophysiological and Modulatory Interactions in Neuroimaging",
+  "where": "NeuroImage 6, 218-229",
+  "doi": "10.1006/nimg.1997.0291"
+ },
+ {
+  "who": "Friston, K. J., Mechelli, A., Turner, R., et al.",
+  "year": "2000",
+  "title": "Nonlinear Responses in fMRI: The Balloon Model, Volterra Kernels, and Other Hemodynamics",
+  "where": "NeuroImage 12, 466-477",
+  "doi": "10.1006/nimg.2000.0630"
+ },
+ {
+  "who": "Friston, K. J., Harrison, L., Penny, W.",
+  "year": "2003",
+  "title": "Dynamic causal modelling",
+  "where": "NeuroImage 19, 1273-1302",
+  "doi": "10.1016/S1053-8119(03)00202-7"
+ },
+ {
+  "who": "Friston, K., Mattout, J., Trujillo-Barreto, N., et al.",
+  "year": "2007",
+  "title": "Variational free energy and the Laplace approximation",
+  "where": "NeuroImage 34, 220-234",
+  "doi": "10.1016/j.neuroimage.2006.08.035"
+ },
+ {
+  "who": "Friston, K. J., Li, B., Daunizeau, J., et al.",
+  "year": "2011",
+  "title": "Network discovery with DCM",
+  "where": "NeuroImage 56, 1202-1221",
+  "doi": "10.1016/j.neuroimage.2010.12.039"
+ },
+ {
+  "who": "Friston, K. J., Kahan, J., Biswal, B., et al.",
+  "year": "2014b",
+  "title": "A DCM for resting state fMRI",
+  "where": "NeuroImage 94, 396-407",
+  "doi": "10.1016/j.neuroimage.2013.12.009"
+ },
+ {
+  "who": "Friston, K. J., Litvak, V., Oswal, A., et al.",
+  "year": "2016",
+  "title": "Bayesian model reduction and empirical Bayes for group (DCM) studies",
+  "where": "NeuroImage 128, 413-431",
+  "doi": "10.1016/j.neuroimage.2015.11.015"
+ },
+ {
+  "who": "Friston, K. J.",
+  "year": "1994",
+  "title": "Functional and effective connectivity in neuroimaging: A synthesis",
+  "where": "Human Brain Mapping 2, 56-78",
+  "doi": "10.1002/hbm.460020107"
+ },
+ {
+  "who": "Friston, K. J.",
+  "year": "2002",
+  "title": "Bayesian Estimation of Dynamical Systems: An Application to fMRI",
+  "where": "NeuroImage 16, 513-530",
+  "doi": "10.1006/nimg.2001.1044"
+ },
+ {
+  "who": "Frässle, S., Lomakina, E. I., Razi, A., et al.",
+  "year": "2017",
+  "title": "Regression DCM for fMRI",
+  "where": "NeuroImage 155, 406-421",
+  "doi": "10.1016/j.neuroimage.2017.02.090"
+ },
+ {
+  "who": "Frässle, S., Manjaly, Z. M., Do, C. T., et al.",
+  "year": "2021a",
+  "title": "Whole-brain estimates of directed connectivity for human connectomics",
+  "where": "NeuroImage 225, 117491",
+  "doi": "10.1016/j.neuroimage.2020.117491"
+ },
+ {
+  "who": "Gilson, M., Moreno-Bote, R., Ponce-Alvarez, A., et al.",
+  "year": "2016",
+  "title": "Estimation of Directed Effective Connectivity from fMRI Functional Connectivity Hints at Asymmetries of Cortical Connectome",
+  "where": "PLOS Computational Biology 12, e1004762",
+  "doi": "10.1371/journal.pcbi.1004762"
+ },
+ {
+  "who": "Glasser, M. F., Coalson, T. S., Robinson, E. C., et al.",
+  "year": "2016",
+  "title": "A multi-modal parcellation of human cerebral cortex",
+  "where": "Nature 536, 171-178",
+  "doi": "10.1038/nature18933"
+ },
+ {
+  "who": "Glover, G. H., Li, T., Ress, D.",
+  "year": "2000",
+  "title": "Image-based method for retrospective correction of physiological motion effects in fMRI: RETROICOR",
+  "where": "Magnetic Resonance in Medicine 44, 162-167",
+  "doi": "10.1002/1522-2594(200007)44:1<162::AID-MRM23>3.0.CO;2-E"
+ },
+ {
+  "who": "Gordon, E. M., Laumann, T. O., Adeyemo, B., et al.",
+  "year": "2016",
+  "title": "Generation and Evaluation of a Cortical Area Parcellation from Resting-State Correlations",
+  "where": "Cerebral Cortex 26, 288-303",
+  "doi": "10.1093/cercor/bhu239"
+ },
+ {
+  "who": "Greicius, M. D., Krasnow, B., Reiss, A. L., et al.",
+  "year": "2003",
+  "title": "Functional connectivity in the resting brain: A network analysis of the default mode hypothesis",
+  "where": "Proceedings of the National Academy of Sciences 100, 253-258",
+  "doi": "10.1073/pnas.0135058100"
+ },
+ {
+  "who": "Greve, D. N., Fischl, B.",
+  "year": "2009",
+  "title": "Accurate and robust brain image alignment using boundary-based registration",
+  "where": "NeuroImage 48, 63-72",
+  "doi": "10.1016/j.neuroimage.2009.06.060"
+ },
+ {
+  "who": "Holmes, C. J., Hoge, R., Collins, L., et al.",
+  "year": "1998",
+  "title": "Enhancement of MR Images Using Registration for Signal Averaging",
+  "where": "Journal of Computer Assisted Tomography 22, 324-333",
+  "doi": "10.1097/00004728-199803000-00032"
+ },
+ {
+  "who": "Iglesias, J. E., Insausti, R., Lerma-Usabiaga, G., et al.",
+  "year": "2018",
+  "title": "A probabilistic atlas of the human thalamic nuclei combining ex vivo MRI and histology",
+  "where": "NeuroImage 183, 314-326",
+  "doi": "10.1016/j.neuroimage.2018.08.012"
+ },
+ {
+  "who": "Jenkinson, M., Smith, S.",
+  "year": "2001",
+  "title": "A global optimisation method for robust affine registration of brain images",
+  "where": "Medical Image Analysis 5, 143-156",
+  "doi": "10.1016/S1361-8415(01)00036-6"
+ },
+ {
+  "who": "Jenkinson, M., Bannister, P., Brady, M., et al.",
+  "year": "2002",
+  "title": "Improved Optimization for the Robust and Accurate Linear Registration and Motion Correction of Brain Images",
+  "where": "NeuroImage 17, 825-841",
+  "doi": "10.1006/nimg.2002.1132"
+ },
+ {
+  "who": "Jezzard, P., Balaban, R. S.",
+  "year": "1995",
+  "title": "Correction for geometric distortion in echo planar images from B0 field variations",
+  "where": "Magnetic Resonance in Medicine 34, 65-73",
+  "doi": "10.1002/mrm.1910340111"
+ },
+ {
+  "who": "Kasper, L., Bollmann, S., Diaconescu, A. O., et al.",
+  "year": "2017",
+  "title": "The PhysIO Toolbox for Modeling Physiological Noise in fMRI Data",
+  "where": "Journal of Neuroscience Methods 276, 56-72",
+  "doi": "10.1016/j.jneumeth.2016.10.019"
+ },
+ {
+  "who": "Kwong, K. K., Belliveau, J. W., Chesler, D. A., et al.",
+  "year": "1992",
+  "title": "Dynamic magnetic resonance imaging of human brain activity during primary sensory stimulation",
+  "where": "Proceedings of the National Academy of Sciences 89, 5675-5679",
+  "doi": "10.1073/pnas.89.12.5675"
+ },
+ {
+  "who": "Kwong, K. K.",
+  "year": "2012",
+  "title": "Record of a single fMRI experiment in May of 1991",
+  "where": "NeuroImage 62, 610-612",
+  "doi": "10.1016/j.neuroimage.2011.07.089"
+ },
+ {
+  "who": "Lancaster, J. L., Tordesillas‐Gutiérrez, D., Martinez, M., et al.",
+  "year": "2007",
+  "title": "Bias between MNI and Talairach coordinates analyzed using the ICBM‐152 brain template",
+  "where": "Human Brain Mapping 28, 1194-1205",
+  "doi": "10.1002/hbm.20345"
+ },
+ {
+  "who": "Lauterbur, P. C.",
+  "year": "1973",
+  "title": "Image Formation by Induced Local Interactions: Examples Employing Nuclear Magnetic Resonance",
+  "where": "Nature 242, 190-191",
+  "doi": "10.1038/242190a0"
+ },
+ {
+  "who": "Li, B., Daunizeau, J., Stephan, K. E., et al.",
+  "year": "2011",
+  "title": "Generalised filtering and stochastic DCM for fMRI",
+  "where": "NeuroImage 58, 442-457",
+  "doi": "10.1016/j.neuroimage.2011.01.085"
+ },
+ {
+  "who": "Lohmann, G., Erfurth, K., Müller, K., et al.",
+  "year": "2012",
+  "title": "Critical comments on dynamic causal modelling",
+  "where": "NeuroImage 59, 2322-2329",
+  "doi": "10.1016/j.neuroimage.2011.09.025"
+ },
+ {
+  "who": "Mansfield, P.",
+  "year": "1977",
+  "title": "Multi-planar image formation using NMR spin echoes",
+  "where": "Journal of Physics C: Solid State Physics 10, L55-L58",
+  "doi": "10.1088/0022-3719/10/3/004"
+ },
+ {
+  "who": "Marek, S., Tervo-Clemmens, B., Calabro, F. J., et al.",
+  "year": "2022",
+  "title": "Reproducible brain-wide association studies require thousands of individuals",
+  "where": "Nature 603, 654-660",
+  "doi": "10.1038/s41586-022-04492-9"
+ },
+ {
+  "who": "Markiewicz, C. J., Gorgolewski, K. J., Feingold, F., et al.",
+  "year": "2021",
+  "title": "The OpenNeuro resource for sharing of neuroscience data",
+  "where": "eLife 10",
+  "doi": "10.7554/eLife.71774"
+ },
+ {
+  "who": "Mazziotta, J., Toga, A., Evans, A., et al.",
+  "year": "2001",
+  "title": "A probabilistic atlas and reference system for the human brain: International Consortium for Brain Mapping (ICBM)",
+  "where": "Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences 356, 1293-1322",
+  "doi": "10.1098/rstb.2001.0915"
+ },
+ {
+  "who": "McIntosh, A. R., Gonzalez‐Lima, F.",
+  "year": "1994",
+  "title": "Structural equation modeling and its application to network analysis in functional brain imaging",
+  "where": "Human Brain Mapping 2, 2-22",
+  "doi": "10.1002/hbm.460020104"
+ },
+ {
+  "who": "Moran, R. J., Stephan, K. E., Seidenbecher, T., et al.",
+  "year": "2009",
+  "title": "Dynamic causal models of steady-state responses",
+  "where": "NeuroImage 44, 796-811",
+  "doi": "10.1016/j.neuroimage.2008.09.048"
+ },
+ {
+  "who": "Novelli, L., Friston, K., Razi, A.",
+  "year": "2024",
+  "title": "Spectral dynamic causal modeling: A didactic introduction and its relationship with functional connectivity",
+  "where": "Network Neuroscience 8, 178-202",
+  "doi": "10.1162/netn_a_00348"
+ },
+ {
+  "who": "Ogawa, S., Lee, T. M., Kay, A. R., et al.",
+  "year": "1990a",
+  "title": "Brain magnetic resonance imaging with contrast dependent on blood oxygenation",
+  "where": "Proceedings of the National Academy of Sciences 87, 9868-9872",
+  "doi": "10.1073/pnas.87.24.9868"
+ },
+ {
+  "who": "Ogawa, S., Tank, D. W., Menon, R., et al.",
+  "year": "1992",
+  "title": "Intrinsic signal changes accompanying sensory stimulation: functional brain mapping with magnetic resonance imaging",
+  "where": "Proceedings of the National Academy of Sciences 89, 5951-5955",
+  "doi": "10.1073/pnas.89.13.5951"
+ },
+ {
+  "who": "Pauli, W. M., Nili, A. N., Tyszka, J. M.",
+  "year": "2018",
+  "title": "A high-resolution probabilistic in vivo atlas of human subcortical brain nuclei",
+  "where": "Scientific Data 5",
+  "doi": "10.1038/sdata.2018.63"
+ },
+ {
+  "who": "Pauling, L., Coryell, C. D.",
+  "year": "1936",
+  "title": "The Magnetic Properties and Structure of Hemoglobin, Oxyhemoglobin and Carbonmonoxyhemoglobin",
+  "where": "Proceedings of the National Academy of Sciences 22, 210-216",
+  "doi": "10.1073/pnas.22.4.210"
+ },
+ {
+  "who": "Penny, W. D., Stephan, K. E., Mechelli, A., et al.",
+  "year": "2004",
+  "title": "Comparing dynamic causal models",
+  "where": "NeuroImage 22, 1157-1172",
+  "doi": "10.1016/j.neuroimage.2004.03.026"
+ },
+ {
+  "who": "Poldrack, R. A., Barch, D. M., Mitchell, J. P., et al.",
+  "year": "2013",
+  "title": "Toward open sharing of task-based fMRI data: the OpenfMRI project",
+  "where": "Frontiers in Neuroinformatics 7",
+  "doi": "10.3389/fninf.2013.00012"
+ },
+ {
+  "who": "Poldrack, R. A., Congdon, E., Triplett, W., et al.",
+  "year": "2016",
+  "title": "A phenome-wide examination of neural and cognitive function",
+  "where": "Scientific Data 3",
+  "doi": "10.1038/sdata.2016.110"
+ },
+ {
+  "who": "Power, J. D., Cohen, A. L., Nelson, S. M., et al.",
+  "year": "2011",
+  "title": "Functional Network Organization of the Human Brain",
+  "where": "Neuron 72, 665-678",
+  "doi": "10.1016/j.neuron.2011.09.006"
+ },
+ {
+  "who": "Power, J. D., Barnes, K. A., Snyder, A. Z., et al.",
+  "year": "2012",
+  "title": "Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion",
+  "where": "NeuroImage 59, 2142-2154",
+  "doi": "10.1016/j.neuroimage.2011.10.018"
+ },
+ {
+  "who": "Prando, G., Zorzi, M., Bertoldo, A., et al.",
+  "year": "2020",
+  "title": "Sparse DCM for whole-brain effective connectivity from resting-state fMRI data",
+  "where": "NeuroImage 208, 116367",
+  "doi": "10.1016/j.neuroimage.2019.116367"
+ },
+ {
+  "who": "Pruim, R. H. R., Mennes, M., van Rooij, D., et al.",
+  "year": "2015",
+  "title": "ICA-AROMA: A robust ICA-based strategy for removing motion artifacts from fMRI data",
+  "where": "NeuroImage 112, 267-277",
+  "doi": "10.1016/j.neuroimage.2015.02.064"
+ },
+ {
+  "who": "Purcell, E. M., Torrey, H. C., Pound, R. V.",
+  "year": "1946",
+  "title": "Resonance Absorption by Nuclear Magnetic Moments in a Solid",
+  "where": "Physical Review 69, 37-38",
+  "doi": "10.1103/PhysRev.69.37"
+ },
+ {
+  "who": "Raichle, M. E., MacLeod, A. M., Snyder, A. Z., et al.",
+  "year": "2001",
+  "title": "A default mode of brain function",
+  "where": "Proceedings of the National Academy of Sciences 98, 676-682",
+  "doi": "10.1073/pnas.98.2.676"
+ },
+ {
+  "who": "Ramsey, J. D., Hanson, S. J., Hanson, C., et al.",
+  "year": "2010",
+  "title": "Six problems for causal inference from fMRI",
+  "where": "NeuroImage 49, 1545-1558",
+  "doi": "10.1016/j.neuroimage.2009.08.065"
+ },
+ {
+  "who": "Razi, A., Kahan, J., Rees, G., et al.",
+  "year": "2015",
+  "title": "Construct validation of a DCM for resting state fMRI",
+  "where": "NeuroImage 106, 1-14",
+  "doi": "10.1016/j.neuroimage.2014.11.027"
+ },
+ {
+  "who": "Razi, A., Seghier, M. L., Zhou, Y., et al.",
+  "year": "2017",
+  "title": "Large-scale DCMs for resting-state fMRI",
+  "where": "Network Neuroscience 1, 222-241",
+  "doi": "10.1162/NETN_a_00015"
+ },
+ {
+  "who": "Roebroeck, A., Formisano, E., Goebel, R.",
+  "year": "2005",
+  "title": "Mapping directed influence over the brain using Granger causality and fMRI",
+  "where": "NeuroImage 25, 230-242",
+  "doi": "10.1016/j.neuroimage.2004.11.017"
+ },
+ {
+  "who": "Roy, C. S., Sherrington, C. S.",
+  "year": "1890",
+  "title": "On the Regulation of the Blood‐supply of the Brain",
+  "where": "The Journal of Physiology 11, 85-158",
+  "doi": "10.1113/jphysiol.1890.sp000321"
+ },
+ {
+  "who": "Satterthwaite, T. D., Wolf, D. H., Loughead, J., et al.",
+  "year": "2012",
+  "title": "Impact of in-scanner head motion on multiple measures of functional connectivity: Relevance for studies of neurodevelopment in youth",
+  "where": "NeuroImage 60, 623-632",
+  "doi": "10.1016/j.neuroimage.2011.12.063"
+ },
+ {
+  "who": "Smith, S. M., Jenkinson, M., Woolrich, M. W., et al.",
+  "year": "2004",
+  "title": "Advances in functional and structural MR image analysis and implementation as FSL",
+  "where": "NeuroImage 23, S208-S219",
+  "doi": "10.1016/j.neuroimage.2004.07.051"
+ },
+ {
+  "who": "Smith, S. M., Miller, K. L., Salimi-Khorshidi, G., et al.",
+  "year": "2011",
+  "title": "Network modelling methods for FMRI",
+  "where": "NeuroImage 54, 875-891",
+  "doi": "10.1016/j.neuroimage.2010.08.063"
+ },
+ {
+  "who": "Stephan, K. E., Weiskopf, N., Drysdale, P. M., et al.",
+  "year": "2007",
+  "title": "Comparing hemodynamic models with DCM",
+  "where": "NeuroImage 38, 387-401",
+  "doi": "10.1016/j.neuroimage.2007.07.040"
+ },
+ {
+  "who": "Stephan, K. E., Kasper, L., Harrison, L. M., et al.",
+  "year": "2008",
+  "title": "Nonlinear dynamic causal models for fMRI",
+  "where": "NeuroImage 42, 649-662",
+  "doi": "10.1016/j.neuroimage.2008.04.262"
+ },
+ {
+  "who": "Stephan, K. E., Penny, W. D., Daunizeau, J., et al.",
+  "year": "2009",
+  "title": "Bayesian model selection for group studies",
+  "where": "NeuroImage 46, 1004-1017",
+  "doi": "10.1016/j.neuroimage.2009.03.025"
+ },
+ {
+  "who": "Thulborn, K. R., Waterton, J. C., Matthews, P. M., et al.",
+  "year": "1982",
+  "title": "Oxygenation dependence of the transverse relaxation time of water protons in whole blood at high field",
+  "where": "Biochimica et Biophysica Acta (BBA) - General Subjects 714, 265-270",
+  "doi": "10.1016/0304-4165(82)90333-6"
+ },
+ {
+  "who": "Tian, Y., Margulies, D. S., Breakspear, M., et al.",
+  "year": "2020",
+  "title": "Topographic organization of the human subcortex unveiled with functional connectivity gradients",
+  "where": "Nature Neuroscience 23, 1421-1432",
+  "doi": "10.1038/s41593-020-00711-6"
+ },
+ {
+  "who": "Tierney, T. M., Alexander, N. A., Ashburner, J., et al.",
+  "year": "2025",
+  "title": "SPM 25: open source neuroimaging analysis software",
+  "where": "Journal of Open Source Software 10, 8103",
+  "doi": "10.21105/joss.08103"
+ },
+ {
+  "who": "Tzourio-Mazoyer, N., Landeau, B., Papathanassiou, D., et al.",
+  "year": "2002",
+  "title": "Automated Anatomical Labeling of Activations in SPM Using a Macroscopic Anatomical Parcellation of the MNI MRI Single-Subject Brain",
+  "where": "NeuroImage 15, 273-289",
+  "doi": "10.1006/nimg.2001.0978"
+ },
+ {
+  "who": "Van Dijk, K. R. A., Sabuncu, M. R., Buckner, R. L.",
+  "year": "2012",
+  "title": "The influence of head motion on intrinsic functional connectivity MRI",
+  "where": "NeuroImage 59, 431-438",
+  "doi": "10.1016/j.neuroimage.2011.07.044"
+ },
+ {
+  "who": "Van Essen, D. C., Smith, S. M., Barch, D. M., et al.",
+  "year": "2013",
+  "title": "The WU-Minn Human Connectome Project: An overview",
+  "where": "NeuroImage 80, 62-79",
+  "doi": "10.1016/j.neuroimage.2013.05.041"
+ },
+ {
+  "who": "von Economo, C., Koskinas, G., Triarhou, L. C.",
+  "year": "2009",
+  "title": "Cellular Structure of the Human Cerebral Cortex (1925 original; English translation edited by L. C. Triarhou)",
+  "where": "",
+  "doi": "10.1159/isbn.978-3-8055-9062-4"
+ },
+ {
+  "who": "Whitfield-Gabrieli, S., Nieto-Castanon, A.",
+  "year": "2012",
+  "title": "Conn : A Functional Connectivity Toolbox for Correlated and Anticorrelated Brain Networks",
+  "where": "Brain Connectivity 2, 125-141",
+  "doi": "10.1089/brain.2012.0073"
+ },
+ {
+  "who": "Zeidman, P., Jafarian, A., Corbin, N., et al.",
+  "year": "2019a",
+  "title": "A guide to group effective connectivity analysis, part 1: First level analysis with DCM for fMRI",
+  "where": "NeuroImage 200, 174-190",
+  "doi": "10.1016/j.neuroimage.2019.06.031"
+ },
+ {
+  "who": "Zeidman, P., Jafarian, A., Seghier, M. L., et al.",
+  "year": "2019b",
+  "title": "A guide to group effective connectivity analysis, part 2: Second level analysis with PEB",
+  "where": "NeuroImage 200, 12-25",
+  "doi": "10.1016/j.neuroimage.2019.06.032"
+ },
+ {
+  "who": "Zeidman, P., Friston, K., Parr, T.",
+  "year": "2023",
+  "title": "A primer on Variational Laplace (VL)",
+  "where": "NeuroImage 279, 120310",
+  "doi": "10.1016/j.neuroimage.2023.120310"
+ }
+]
