@@ -14,7 +14,7 @@ It runs in the browser. Use the arrow keys to move, N for notes, F for full scre
 >
 > Alenezi, M. (2026). *A history of fMRI, brain atlases and dynamic causal modelling, 1890 to 2025*. GitHub. https://github.com/mfala22ss/dcm-fmri-atlas-history
 >
-> The "Cite this repository" button on GitHub gives APA and BibTeX. What the licences require is set out under [Licence](#7-licence-and-citation).
+> Forms for LaTeX (BibTeX, biblatex), APA, MLA, Chicago, Harvard, IEEE, Vancouver and RIS are ready to copy at the end of [LICENSE](LICENSE). What the licences require is set out under [Licence](#7-licence-and-citation).
 
 ## Contents
 
